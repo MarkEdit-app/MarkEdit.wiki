@@ -1,6 +1,6 @@
 ## Grammarly
 
-In order to send fewer requests, Grammarly is not enabled by default, you can enable it on the `Edit` menu, or pressing ⌥ ⌘ G.
+Grammarly is not enabled by default, you can enable it on the `Edit` menu, or pressing ⌥ ⌘ G.
 
 To use premium features, click on the Grammarly logo and sign in your account.
 
