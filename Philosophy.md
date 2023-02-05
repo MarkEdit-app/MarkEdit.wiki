@@ -1,6 +1,6 @@
 ## Markdown syntax should always be visible, instead of hidden
 
-There're lots of WYSIWYG Markdown editors, but we have no interest to join the party, we want to see every keystroke clearly, [why](https://daringfireball.net/linked/2021/03/05/snell-ios-markdown-editors).
+There're lots of WYSIWYG Markdown editors, but we have no interest in joining the party, we want to see every keystroke clearly, [why](https://daringfireball.net/linked/2021/03/05/snell-ios-markdown-editors).
 
 ## Keep the app dead simple, make settings minimum
 
