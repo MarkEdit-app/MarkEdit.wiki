@@ -19,7 +19,7 @@ MarkEdit supports all native text checking features, you can toggle them by goin
 
 ## Grammarly
 
-Grammarly is not enabled by default, you can enable it on the `Edit` menu, or pressing ⌥ ⌘ G.
+[Grammarly](https://grammarly.com/) is not enabled by default, you can enable it on the `Edit` menu, or pressing ⌥ ⌘ G.
 
 <img width="272" alt="Grammarly" src="https://user-images.githubusercontent.com/6745066/216821432-4df0374e-4315-4887-b585-dcd4040aefda.png">
 
