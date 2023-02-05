@@ -8,11 +8,15 @@ MarkEdit is an opinionated app, please check out the [philosophy](https://github
 
 ## Why Markdown
 
-Surely, we have tons of Markdown apps, why bother making a new one? Please check out [Why MarkEdit](https://github.com/MarkEdit-app/MarkEdit/wiki/Why-MarkEdit).
+Surely, we have tons of Markdown apps, why bother making a new one? Please check out [why MarkEdit](https://github.com/MarkEdit-app/MarkEdit/wiki/Why-MarkEdit).
 
 ## User Manual
 
 MarkEdit is dead simple, you should be able to use it without learning anything. However, we still made a [user manual](https://github.com/MarkEdit-app/MarkEdit/wiki/Manual) in case there are some hidden and nice features that are hard to discover.
+
+## Privacy Policy
+
+MarkEdit doesn't collect anything. For details, refer to [privacy policy](https://github.com/MarkEdit-app/MarkEdit/wiki/Privacy-Policy).
 
 ## Last But Not the Least
 
