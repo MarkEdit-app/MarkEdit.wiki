@@ -1,3 +1,14 @@
+## Making MarkEdit the Default
+
+As a sandboxed app on the Mac App Store, MarkEdit cannot set itself as the default app for opening Markdown files, here's how to do it:
+
+- Select a Markdown file in Finder
+- Press ⌘ I
+- Select MarkEdit in the `Open with:` section
+- Click `Change All...` and confirm
+
+<img width="372" alt="Making MarkEdit the Default" src="https://user-images.githubusercontent.com/6745066/216829538-c08db76b-7251-4347-9d77-3002a14110b9.png">
+
 ## Built-in Text Checker
 
 MarkEdit supports all native text checking features, you can toggle them by going the `Edit` menu and selecting `Spelling and Grammar`.
@@ -18,7 +29,7 @@ To use premium features, click on the Grammarly logo and sign in your account.
 
 ## Pandoc
 
-MarkEdit doesn't support exporting Markdown files to other formats, such as PDF or Microsoft Word. Instead, you can copy `Pandoc` commands in MarkEdit, and paste them into Terminal in order to execute.
+MarkEdit doesn't support exporting Markdown files to other formats, such as PDF or Microsoft Word. Instead, you can copy `Pandoc` commands in MarkEdit, and paste them into `Terminal` in order to execute.
 
 <img width="200" alt="Pandoc" src="https://user-images.githubusercontent.com/6745066/216821457-b2eca000-15e8-4c77-b399-9cab872d2985.png">
 
