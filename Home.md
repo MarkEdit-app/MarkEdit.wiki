@@ -18,6 +18,10 @@ MarkEdit is dead simple, you should be able to use it without learning anything.
 
 MarkEdit doesn't collect anything. For details, refer to [privacy policy](https://github.com/MarkEdit-app/MarkEdit/wiki/Privacy-Policy).
 
+## Plans for Other Platforms
+
+Sorry, no concrete plan yet. Even though most of the code works on both macOS and iOS flawlessly, we wanted to only focus on Mac and bring the best experience there.
+
 ## Last But Not the Least
 
 The code of MarkEdit is free to use anywhere, in any form, with or without modifications, you don't need to let us know but we appreciate it if you could also contribute back to the community.
