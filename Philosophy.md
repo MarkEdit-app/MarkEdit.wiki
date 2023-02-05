@@ -1,0 +1,19 @@
+# Opinionated
+
+MarkEdit is an opinionated app, here's the philosophy we won't change:
+
+## Markdown syntax should always be visible, instead of hidden
+
+There're lots of WYSIWYG Markdown editors, but we have no interest to join the party, we want to see every keystroke clearly, [why](https://daringfireball.net/linked/2021/03/05/snell-ios-markdown-editors).
+
+## Keep the app dead simple, make settings minimum
+
+We wouldn't be adding lots of features in the future, the app you see right now has almost finished its iteration. You don't have lots of ways to customize the app, and this makes people like us conformable.
+
+## Don't do everything, do enough things the correct way
+
+The industry already has way too many unnecessary duplicate efforts, lots of products are doing exactly the same thing again and again, and we hate that. If something can be done better using another app, MarkEdit simply won't do it.
+
+## Be a good macOS citizen
+
+MarkEdit is an open-source project, we can publish it outside the Mac App Store, but we won't. We believe the Mac App Store is part of the ecosystem, it ensures a more solid experience for users. If something cannot be done in a sandboxed environment, we will just give up.
