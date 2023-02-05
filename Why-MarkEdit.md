@@ -77,7 +77,3 @@ A simple fact is that TextKit is not better than contentEditable, the community 
 Also, we don't just wrap a web editor with Electron and publish it as a "macOS app", we use native WebView on macOS and rewrote UI controls to make the app truly delightful. The dev team has more than ten years of experience on Apple platforms and web technologies, you can totally trust that we are doing the right things, check the code and let us know if you think otherwise.
 
 If you still have concerns about performance, try if you can find an editor that uses TextKit and can edit a 10 MB file without burning your computer.
-
-## Plans for Other Platforms
-
-Sorry, no concrete plan yet. Even though most of the code works on both macOS and iOS flawlessly, we wanted to only focus on Mac and bring the best experience there.
