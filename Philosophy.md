@@ -13,3 +13,7 @@ The industry already has way too many unnecessary duplicate efforts, lots of pro
 ## Be a good macOS citizen
 
 MarkEdit is an open-source project, we can publish it outside the Mac App Store, but we won't. We believe the Mac App Store is part of the ecosystem, it ensures a more solid experience for users. If something cannot be done in a sandboxed environment, we will just give up.
+
+## Use technologies correctly
+
+There's no silver bullet, but there're scenarios. MarkEdit uses WebKit for text editing, SwiftUI for settings, and AppKit for all the rest.
