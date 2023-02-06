@@ -13,7 +13,7 @@ As a sandboxed app on the Mac App Store, MarkEdit cannot set itself as the defau
 
 You can easily create multiple selection, just hold ⌘ while selecting the text.
 
-<img width="832" alt="Multi-caret Editing" src="https://user-images.githubusercontent.com/6745066/216883792-24be7e98-1c84-4664-896e-bbceb57e3026.png">
+<img width="624" alt="Multi-caret Editing" src="https://user-images.githubusercontent.com/6745066/216883792-24be7e98-1c84-4664-896e-bbceb57e3026.png">
 
 > By right-clicking, you can also choose `Select All Occurrences` to edit them altogether.
 
