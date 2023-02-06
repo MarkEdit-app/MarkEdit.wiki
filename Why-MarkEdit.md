@@ -44,7 +44,7 @@ MarkEdit has a super clean user interface, we don't have 100 buttons on the scre
 
 ## Multi-caret Editing
 
-This is something we usually don't get from native macOS apps, because of the difficulty of implementing it. In MarkEdit, we can just hold the command key to create multiple carets and select multiple ranges to change altogether.
+This is something we usually don't get from native macOS apps, because of the difficulty of implementing it. In MarkEdit, we can just cmd-click to create multiple carets and select multiple ranges to change altogether.
 
 Commands built for Markdown are all multi-caret aware, they handle multiple carets and ranges perfectly.
 
