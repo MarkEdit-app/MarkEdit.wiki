@@ -17,6 +17,12 @@ You can easily create multiple selection, just hold ⌘ while selecting the text
 
 > By right-clicking, you can also choose `Select All Occurrences` to edit them altogether.
 
+## Code Folding
+
+By hovering on the line number gutter, you can fold section headers, code blocks and so on.
+
+<img width="624" alt="Code Folding" src="https://user-images.githubusercontent.com/6745066/216884345-ac05942a-7f30-4e83-9c79-fc5ca4f672a1.png">
+
 ## Built-in Text Checker
 
 MarkEdit supports all native text checking features, you can toggle them by going the `Edit` menu and selecting `Spelling and Grammar`.
