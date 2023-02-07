@@ -15,7 +15,7 @@ You can easily create multiple selection, just hold ⌘ while selecting the text
 
 <img width="624" alt="Multi-caret Editing" src="https://user-images.githubusercontent.com/6745066/216883792-24be7e98-1c84-4664-896e-bbceb57e3026.png">
 
-MarkEdit also allows you to select text in a rectangle, just press the ⌥ key and start selecting.
+MarkEdit also allows you to select text in a rectangle, just hold the ⌥ key and start selecting.
 
 > By right-clicking, you can also choose `Select All Occurrences` to edit them altogether.
 
