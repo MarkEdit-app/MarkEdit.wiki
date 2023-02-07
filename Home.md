@@ -8,7 +8,7 @@ MarkEdit is a free and **open-source** Markdown editor, for macOS. It's just lik
 
 MarkEdit is an opinionated app, please check out the [Philosophy](https://github.com/MarkEdit-app/MarkEdit/wiki/Philosophy) section regarding the design and values behind the app.
 
-## Why Markdown
+## Why MarkEdit
 
 Surely, we have tons of Markdown apps, why bother making a new one? Please check out [Why MarkEdit](https://github.com/MarkEdit-app/MarkEdit/wiki/Why-MarkEdit).
 
