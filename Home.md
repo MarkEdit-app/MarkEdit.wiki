@@ -24,7 +24,7 @@ MarkEdit doesn't collect anything. For details, refer to [Privacy Policy](https:
 
 Sorry, no concrete plan yet. Even though most of the code works on both macOS and iOS flawlessly, we wanted to only focus on Mac and bring the best experience there.
 
-## Last But Not the Least
+## Last But Not Least
 
 The code of MarkEdit is free to use anywhere, in any form, with or without modifications, you don't need to let us know but we appreciate it if you could also contribute back to the community.
 
