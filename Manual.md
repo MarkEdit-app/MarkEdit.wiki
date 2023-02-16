@@ -9,6 +9,20 @@ As a sandboxed app on the Mac App Store, MarkEdit cannot set itself as the defau
 
 <img width="372" alt="Making MarkEdit the Default" src="https://user-images.githubusercontent.com/6745066/216829538-c08db76b-7251-4347-9d77-3002a14110b9.png">
 
+## Command-line Tool for Opening Files
+
+MarkEdit doesn't have a built-in command-line tool, but you can open a file in terminal with `open -a MarkEdit.app /file/path.md`.
+
+To make a command for it, add this script to `/usr/local/bin/markedit`:
+
+```sh
+#!/bin/bash
+
+open -a MarkEdit.app $1
+```
+
+After running `chmod 755` for this file, you can open a file with `markedit /file/path.md`. [Learn more](https://github.com/MarkEdit-app/MarkEdit/issues/18).
+
 ## Multi-caret Editing
 
 You can easily create multiple selection, just hold ⌘ while selecting the text.
