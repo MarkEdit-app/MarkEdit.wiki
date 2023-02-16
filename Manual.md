@@ -11,7 +11,11 @@ As a sandboxed app on the Mac App Store, MarkEdit cannot set itself as the defau
 
 ## Command-line Tool for Opening Files
 
-MarkEdit doesn't have a built-in command-line tool, but you can open a file in terminal with `open -a MarkEdit.app /file/path.md`.
+MarkEdit doesn't have a built-in command-line tool, but you can open a file in terminal with just:
+
+```sh
+open -a MarkEdit.app /file/path.md
+```
 
 To make a command for it, add this script to `/usr/local/bin/markedit`:
 
@@ -21,7 +25,7 @@ To make a command for it, add this script to `/usr/local/bin/markedit`:
 open -a MarkEdit.app $1
 ```
 
-After running `chmod 755` for this file, you can open a file with `markedit /file/path.md`. [Learn more](https://github.com/MarkEdit-app/MarkEdit/issues/18).
+After running `chmod 755` for this file, you can open a file with `markedit /file/path.md`, [learn more](https://github.com/MarkEdit-app/MarkEdit/issues/18).
 
 ## Multi-caret Editing
 
