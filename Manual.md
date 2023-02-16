@@ -25,7 +25,7 @@ To make a command for it, add this script to `/usr/local/bin/markedit`:
 open -a MarkEdit.app $1
 ```
 
-After running `chmod 755` for this file, you can open a file with `markedit /file/path.md`, [learn more](https://github.com/MarkEdit-app/MarkEdit/issues/18).
+After running `chmod 755` for this file, you can simply run `markedit /file/path.md` to open files, [learn more](https://github.com/MarkEdit-app/MarkEdit/issues/18).
 
 ## Multi-caret Editing
 
