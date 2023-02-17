@@ -49,6 +49,8 @@ MarkEdit supports all native text checking features, you can toggle them by goin
 
 <img width="307" alt="Built-in Text Checker" src="https://user-images.githubusercontent.com/6745066/216821340-d1eec8d8-288d-4d4a-9a9e-99218b18c577.png">
 
+Note that if you heavily rely on automatic spelling correction, it's recommended to turn off `Show Invisibles`.
+
 > Alternatively, right-clicking on the editing area should also show the option.
 
 ## Grammarly
