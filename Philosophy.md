@@ -16,4 +16,4 @@ MarkEdit is an open-source project, we can publish it outside the Mac App Store,
 
 ## Use technologies correctly
 
-There's no silver bullet, but there're scenarios. MarkEdit uses WebKit for text editing, SwiftUI for settings, and AppKit for all the rest. Is code always better than storyboards? Is auto layout the goto solution for all situations? The answer is always `it depends on the scenario`.
+There's no silver bullet, but there're scenarios. MarkEdit uses WebKit for text editing, SwiftUI for settings, and AppKit for all the rest. Is code always better than storyboards? Is auto layout the goto solution for all situations? The answer is always `it depends on the scenario`. For example, frames are much better for animations, and storyboards work way better for menu creation.
