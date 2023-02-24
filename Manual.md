@@ -27,6 +27,16 @@ open -a MarkEdit.app $1
 
 After running `chmod 755` for this file, you can simply run `markedit /file/path.md` to open files, [learn more](https://github.com/MarkEdit-app/MarkEdit/issues/18).
 
+## Navigating Table of Contents
+
+When you're working on some large documents, you can navigate between the section headers using handy keyboard shortcuts:
+
+- ⇧ ⌘ O to open the menu
+- ⌥ ⌘ ↑ to select the previous section
+- ⌥ ⌘ ↓ to select the previous section
+
+> Note that, ⇧ ⌘ O requires the `Table of Contents` item available on the toolbar to work.
+
 ## Multi-caret Editing
 
 You can easily create multiple selection, just hold ⌘ while selecting the text.
