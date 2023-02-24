@@ -85,7 +85,7 @@ For detailed usage of Pandoc, please refer to their official user manual.
 
 ## Customizing The Editor
 
-To keep the UI clean while leave an opportunity to let some users customize the app, MarkEdit offers a "shy" way to do that.
+MarkEdit offers a "shy" way to keep the UI clean while leave an opportunity to let some users customize the app.
 
 Just open `~/Library/Containers/app.cyan.markedit/Data/Documents/editor.css` and put your custom style sheets there.
 
