@@ -93,7 +93,11 @@ For example, this style sheet enables "readable width" for the editor, it looks 
 
 ```css
 .cm-line {
-  margin: 0 auto;
-  max-width: 800px;
+  margin: 0 auto !important;
+  max-width: 800px !important;
 }
 ```
+
+You can check https://codemirror.net/examples/styling/ to learn selectors used in CodeMirror.
+
+> Please note that this is not intended to replace the theming system, and there are situations that this approach cannot help with.
