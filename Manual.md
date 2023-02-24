@@ -83,6 +83,8 @@ The reason behind this is that we cannot do any better than Pandoc, if you write
 
 For detailed usage of Pandoc, please refer to their official user manual.
 
+> MarkEdit specifies [ConTeXt](https://wiki.contextgarden.net/Installation) as the engine for generating PDF files.
+
 ## Customizing The Editor
 
 MarkEdit offers a "shy" way to keep the UI clean while leave an opportunity to let some users customize the app.
