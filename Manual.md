@@ -82,3 +82,18 @@ MarkEdit doesn't support exporting Markdown files to other formats, such as PDF 
 The reason behind this is that we cannot do any better than Pandoc, if you write Markdown on macOS, you should really check it out: [Pandoc](https://pandoc.org/).
 
 For detailed usage of Pandoc, please refer to their official user manual.
+
+## Customizing The Editor
+
+To keep the UI clean while leave an opportunity to let some users customize the app, MarkEdit offers a "shy" way to do that.
+
+Just open `~/Library/Containers/app.cyan.markedit/Data/Documents/editor.css` and put your custom style sheets there.
+
+For example, this style sheet enables "readable width" for the editor, it looks nicer when you prefer to edit files in full screen.
+
+```css
+.cm-line {
+  margin: 0 auto;
+  max-width: 800px;
+}
+```
