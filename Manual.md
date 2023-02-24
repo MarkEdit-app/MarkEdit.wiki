@@ -31,7 +31,7 @@ After running `chmod 755` for this file, you can simply run `markedit /file/path
 
 When you're working on some large documents, you can navigate between the section headers using handy keyboard shortcuts:
 
-- ⇧ ⌘ O to open the menu
+- ⇧ ⌘ O to open the menu (and arrow keys to navigate)
 - ⌥ ⌘ ↑ to select the previous section
 - ⌥ ⌘ ↓ to select the previous section
 
