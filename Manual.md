@@ -100,6 +100,15 @@ For example, this style sheet enables "readable width" for the editor, it looks 
 }
 ```
 
+If you like more margins when line numbers are off, try this one:
+
+```css
+.cm-content {
+  margin-left: 20px !important;
+  margin-right: 20px !important;
+}
+```
+
 You can check https://codemirror.net/examples/styling/ to learn selectors used in CodeMirror.
 
 > Please note that this is not intended to replace the theming system, and there are situations that this approach cannot help with.
