@@ -59,7 +59,7 @@ MarkEdit supports text completion, you can complete the input by pressing `optio
 
 <img width="624" alt="Text Completion" src="https://user-images.githubusercontent.com/6745066/222957391-2f38da6d-7270-4404-a387-991327265679.png">
 
-In this mode, use `arrow` keys (or `ctrl-n`, `ctrl-p`) to navigate between items, use `enter` or `tab` to accept a suggestion.
+In this mode, use `arrow` keys (or `ctrl-n`, `ctrl-p`) to navigate between items, `enter` or `tab` to accept a suggestion, `esc` to dismiss the panel.
 
 If you rely on this feature heavily, it's recommended to enable `Suggest while typing`:
 
