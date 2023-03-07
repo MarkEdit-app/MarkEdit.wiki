@@ -53,6 +53,18 @@ By hovering on the line number gutter, you can fold section headers, code blocks
 
 <img width="624" alt="Code Folding" src="https://user-images.githubusercontent.com/6745066/216884345-ac05942a-7f30-4e83-9c79-fc5ca4f672a1.png">
 
+## Text Completion
+
+MarkEdit supports text completion, you can complete the input by pressing `option-esc` or `fn-F5`:
+
+<img width="624" alt="Text Completion" src="https://user-images.githubusercontent.com/6745066/222957391-2f38da6d-7270-4404-a387-991327265679.png">
+
+In this mode, use `arrow` keys (or `ctrl-n`, `ctrl-p`) to navigate between items, use `enter` or `tab` to accept a suggestion.
+
+If you rely on this feature heavily, it's recommended to enable `Suggest while typing`:
+
+<img width="624" alt="Autocomplete" src="https://user-images.githubusercontent.com/6745066/223158777-7e662241-d9ac-4b30-b4bd-982ea7b0e9be.png">
+
 ## Built-in Text Checker
 
 MarkEdit supports all native text checking features, you can toggle them by going the `Edit` menu and selecting `Spelling and Grammar`.
