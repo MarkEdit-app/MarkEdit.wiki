@@ -1,1 +1,27 @@
-// TODO
+## Using System Services
+
+As a native macOS app, MarkEdit works with system services flawlessly, please check out the official [user manual](https://support.apple.com/en-sg/guide/mac-help/mchlp1012/mac) from Apple. If you're already familiar with this workflow in `TextEdit`, there's no difference.
+
+Note that, this also means that what we learned from this page works for all decent text editing apps on macOS.
+
+## Leveraging Shortcuts
+
+Here we are introducing how could we add services easily by leveraging the [Shortcuts](https://support.apple.com/en-sg/guide/shortcuts-mac/apdf22b0444c/mac) app, taking changing text to upper case as an example:
+
+<img width="862" alt="Shortcuts" src="https://user-images.githubusercontent.com/6745066/224064280-826639a7-93ce-43fe-9711-115e8dc94fc4.png">
+
+By enabling `Service Menu` and `Provide Output`, this shortcut will appear in the system service menu and can replace the selected text, we can also set up a keyboard shortcut so that we don't need to rely on right-click.
+
+This example is extremely simple, the "processing" part is just converting the input to upper case. Luckily, Shortcuts is super powerful, there are tons of advanced actions, such as sending HTTP requests and parsing responses.
+
+## Building Your AI Assistant
+
+As mentioned above, Shortcuts can do lots of things magically, so why not integrate it with some nice [openai](https://openai.com/) APIs to build an AI assistant?
+
+You're the lucky one! The community has built some great ones, such as `Summarize`, `Improve readability`, `Translate`, you can learn more from this post: [How to use Apple Shortcuts to integrate GPT-3 in macOS and iOS](https://www.innoq.com/en/blog/openai-gpt-3-on-macos-ios-apple-shortcuts/).
+
+> Please check the Shortcuts before running, as they send requests to a server, which may cause potential privacy issues.
+
+## Wrapping Up
+
+As a conclusion, we really don't need to build text processing features inside MarkEdit. Instead, we will keep MarkEdit a good macOS citizen, and leverage system services as much as possible.
