@@ -57,7 +57,7 @@ By hovering on the line number gutter, you can fold section headers, code blocks
 
 MarkEdit supports word completion, you can complete the input by pressing `option-esc` or `fn-F5`:
 
-<img width="624" alt="Word Completion" src="https://user-images.githubusercontent.com/6745066/222957391-2f38da6d-7270-4404-a387-991327265679.png">
+<img width="624" alt="Word Completion" src="https://user-images.githubusercontent.com/6745066/224036121-0e675612-d714-4053-a9bb-e1f20d4bbc77.png">
 
 In this mode, use `arrow` keys (or `ctrl-n`, `ctrl-p`) to navigate between items, `enter` or `tab` to accept a suggestion, `esc` to dismiss the panel.
 
