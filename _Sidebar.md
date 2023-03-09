@@ -2,4 +2,5 @@
 ### [Philosophy](https://github.com/MarkEdit-app/MarkEdit/wiki/Philosophy)
 ### [Why MarkEdit](https://github.com/MarkEdit-app/MarkEdit/wiki/Why-MarkEdit)
 ### [User Manual](https://github.com/MarkEdit-app/MarkEdit/wiki/Manual)
+### [Text Processing](https://github.com/MarkEdit-app/MarkEdit/wiki/Text-Processing)
 ### [Privacy Policy](https://github.com/MarkEdit-app/MarkEdit/wiki/Privacy-Policy)
