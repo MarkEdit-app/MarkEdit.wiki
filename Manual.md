@@ -124,3 +124,7 @@ If you like more margins when line numbers are off, try this one:
 You can check https://codemirror.net/examples/styling/ to learn selectors used in CodeMirror.
 
 > Please note that this is not intended to replace the theming system, and there are situations that this approach cannot help with.
+
+## Advanced Topics
+
+If you would like to manipulate text like a Pro, please check out [Text Processing](https://github.com/MarkEdit-app/MarkEdit/wiki/Text-Processing).
