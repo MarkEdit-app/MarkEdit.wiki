@@ -14,6 +14,8 @@ By enabling `Service Menu` and `Provide Output`, this shortcut will appear in th
 
 This example is extremely simple, the "processing" part is just converting the input to upper case. Luckily, Shortcuts is super powerful, there are tons of advanced actions, such as sending HTTP requests and parsing responses. We can even run scripts to further unlock possibilities.
 
+> Note that, you can trigger the Shortcuts from both the contextual menu with text selections, and from the main menu without text selections.
+
 ## Building Your AI Assistant
 
 As mentioned above, Shortcuts can do lots of things magically, so why not integrate it with some nice [openai](https://openai.com/) APIs to build an AI assistant?
