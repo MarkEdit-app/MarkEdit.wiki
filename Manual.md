@@ -125,6 +125,16 @@ You can check https://codemirror.net/examples/styling/ to learn selectors used i
 
 > Please note that this is not intended to replace the theming system, and there are situations that this approach cannot help with.
 
+## Resetting Preferences
+
+If you regret making setting changes and would like to go back to the initial state, simply just remove this file and restart the app:
+
+```
+~/Library/Containers/app.cyan.markedit/Data/Library/Preferences/app.cyan.markedit.plist
+```
+
+> This file will be recreated, and other user data like documents won't be affected.
+
 ## Advanced Topics
 
 If you would like to manipulate text like a Pro, please check out [Text Processing](https://github.com/MarkEdit-app/MarkEdit/wiki/Text-Processing).
