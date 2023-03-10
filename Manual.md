@@ -63,7 +63,7 @@ In this mode, use `arrow` keys (or `ctrl-n`, `ctrl-p`) to navigate between items
 
 If you rely on this feature heavily, it's recommended to enable `Suggest while typing`:
 
-<img width="624" alt="Autocomplete" src="https://user-images.githubusercontent.com/6745066/224238474-165d8a78-3b51-4b60-b57d-c96c788f817a.png">
+<img width="624" alt="Autocomplete" src="https://user-images.githubusercontent.com/6745066/224243002-8a7772e5-fc99-49c4-978f-ea9abc587823.png">
 
 ## Built-in Text Checker
 
