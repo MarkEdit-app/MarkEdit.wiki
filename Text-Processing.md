@@ -12,7 +12,7 @@ Here we are introducing how could we add services easily by leveraging the [Shor
 
 By enabling `Service Menu` and `Provide Output`, this shortcut will appear in the system service menu and can replace the selected text, we can also set up a keyboard shortcut so that we don't need to rely on right-click.
 
-This example is extremely simple, the "processing" part is just converting the input to upper case. Luckily, Shortcuts is super powerful, there are tons of advanced actions, such as sending HTTP requests and parsing responses.
+This example is extremely simple, the "processing" part is just converting the input to upper case. Luckily, Shortcuts is super powerful, there are tons of advanced actions, such as sending HTTP requests and parsing responses. We can even run scripts to further unlock possibilities.
 
 ## Building Your AI Assistant
 
