@@ -133,7 +133,7 @@ If you regret making setting changes and would like to go back to the initial st
 ~/Library/Containers/app.cyan.markedit/Data/Library/Preferences/app.cyan.markedit.plist
 ```
 
-> This file will be recreated, and other user data like documents won't be affected.
+> This file will be recreated and other user data like documents won't be affected.
 
 ## Advanced Topics
 
