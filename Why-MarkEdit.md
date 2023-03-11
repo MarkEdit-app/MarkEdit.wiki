@@ -54,6 +54,12 @@ Other than the default text checker for native macOS app, MarkEdit has also inte
 
 > It's built on top of the Grammarly official SDK, you communicate with their server directly.
 
+## Extensible
+
+As MarkEdit embraces macOS native app conventions, we support [system services](https://support.apple.com/en-sg/guide/mac-help/mchlp1012/mac) fully, which brings lots of possibilities.
+
+In addition to that, you can create your own Shortcuts to manipulate text, as explained in [Text Processing](https://github.com/MarkEdit-app/MarkEdit/wiki/Text-Processing).
+
 ## Feature Poor
 
 You heard me right. Most apps are sold as "feature-rich", MarkEdit is the opposite.
