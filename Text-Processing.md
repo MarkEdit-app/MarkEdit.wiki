@@ -16,6 +16,14 @@ This example is extremely simple, the "processing" part is just converting the i
 
 > Note that, you can trigger the Shortcuts from both the contextual menu with text selections, and from the main menu without text selections.
 
+## MarkEdit Actions
+
+Shortcuts has tons of built-in actions, and it allows third-party apps like MarkEdit to create their own actions, we have done that.
+
+<img width="889" alt="MarkEdit Actions" src="https://user-images.githubusercontent.com/6745066/224459481-4cb25641-8455-46fb-b624-7a918310401d.png">
+
+For the above example, you can preview the current active Markdown document as HTML.
+
 ## Building Your AI Assistant
 
 As mentioned above, Shortcuts can do lots of things magically, so why not integrate it with some nice [openai](https://openai.com/) APIs to build an AI assistant?
