@@ -24,6 +24,8 @@ Shortcuts has tons of built-in actions, and it allows third-party apps like Mark
 
 For the above example, you can preview the current active Markdown document as HTML. Note that this shortcut requires running from the main menu, as it doesn't take the selected text as input.
 
+> Requires macOS 13 or above.
+
 ## Building Your AI Assistant
 
 As mentioned above, Shortcuts can do lots of things magically, so why not integrate it with some nice [openai](https://openai.com/) APIs to build an AI assistant?
