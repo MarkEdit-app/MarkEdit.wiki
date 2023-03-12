@@ -1,18 +1,3 @@
-## Table of Contents
-
-- [Making MarkEdit the Default](#making-markedit-the-default)
-- [Command-line Tool for Opening Files](#command-line-tool-for-opening-files)
-- [Navigating Table of Contents](#navigating-table-of-contents)
-- [Multi-caret Editing](#multi-caret-editing)
-- [Code Folding](#code-folding)
-- [Word Completion](#word-completion)
-- [Built-in Text Checker](#built-in-text-checker)
-- [Grammarly](#grammarly)
-- [Pandoc](#pandoc)
-- [Customizing The Editor](#customizing-the-editor)
-- [Resetting Preferences](#resetting-preferences)
-- [Advanced Topics](#advanced-topics)
-
 ## Making MarkEdit the Default
 
 As a sandboxed app on the Mac App Store, MarkEdit cannot set itself as the default app for opening Markdown files, here's how to do it:
