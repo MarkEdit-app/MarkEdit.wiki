@@ -8,7 +8,7 @@ We wouldn't be adding lots of features in the future, the app you see right now 
 
 ## Don't do everything, do enough things the correct way
 
-The industry already has way too many unnecessary duplicate efforts, lots of products are doing exactly the same thing again and again, and we hate that. If something can be done better using another app, MarkEdit simply won't do it.
+The industry already has way too many unnecessary duplicate efforts, lots of products are doing exactly the same thing again and again, and we hate that. If something can be done better using another app, MarkEdit tries the best to take advantage of it rather than recreate it.
 
 ## Be a good macOS citizen
 
