@@ -24,9 +24,11 @@ Shortcuts has tons of built-in actions, and it allows third-party apps like Mark
 
 For the above example, you can preview the current active Markdown document as HTML. Note that this shortcut requires running from the main menu, as it doesn't take the selected text as input.
 
-You can also implement `Send to MarkEdit` easily with the `Create New Document` action. Here's also a more advanced example based on [Markdeep](https://casual-effects.com/markdeep/), if you prefer preview with style sheets:
+Here's also a more advanced example based on [Markdeep](https://casual-effects.com/markdeep/), if you prefer preview with style sheets:
 
 <img width="1019" alt="Markdeep" src="https://user-images.githubusercontent.com/6745066/224607489-d17bea29-763a-4f88-b909-7798acafc061.png">
+
+MarkEdit has three actions built in, you can also implement `Send to MarkEdit` easily with the `Create New Document` action.
 
 > Requires macOS 13 or above as this feature uses the latest [App Intents](https://developer.apple.com/documentation/appintents) framework.
 
