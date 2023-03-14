@@ -68,7 +68,7 @@ MarkEdit is not a note-taking app or knowledge base, nor is it your second brain
 
 You cannot even, like most other Markdown apps offer, preview Markdown as HTML. We believe Markdown is really intuitive and you don't really need to preview its output, which can be different depending on where you publish.
 
-However, there're several situations we do need to preview, such as tables, embedded LaTex formulas, or Mermaid diagrams, we have built popover previews for that.
+However, there're several situations we do need to preview, such as tables, embedded LaTex formulas, or Mermaid diagrams, we have built popover previews for that. Well, if previewing as HTML is still something you want so badly, it's perfectly to [build your own](https://github.com/MarkEdit-app/MarkEdit/wiki/Text-Processing#markedit-actions).
 
 Another example is that MarkEdit doesn't support converting the document to other formats, such as PDF or HTML. That's because we simply just don't believe we can make this more awesome than [Pandoc](https://pandoc.org/), you should use Pandoc instead and we help you to achieve that more easily.
 
