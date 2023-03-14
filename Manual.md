@@ -99,9 +99,14 @@ For detailed usage of Pandoc, please refer to their official user manual.
 
 ## Customizing The Editor
 
-MarkEdit offers a "shy" way to keep the UI clean while leave an opportunity to let some users customize the app.
+MarkEdit offers a "shy" way to keep the UI clean while leave an opportunity to let some users customize the app, relies on these two files:
 
-Just open `~/Library/Containers/app.cyan.markedit/Data/Documents/editor.css` and put your custom style sheets there (changes require restarting the app to take effect).
+```
+~/Library/Containers/app.cyan.markedit/Data/Documents/editor.css
+~/Library/Containers/app.cyan.markedit/Data/Documents/editor.js
+```
+
+To change the appearance, just open `editor.css` and put your custom style sheets there (changes require restarting the app to take effect).
 
 For example, this style sheet enables "readable width" for the editor, it looks nicer when you prefer to edit files in full screen.
 
@@ -123,9 +128,9 @@ If you like more margins when line numbers are off, try this one:
 
 You can check https://codemirror.net/examples/styling/ to learn selectors used in CodeMirror.
 
-Similarly, you can also change the editor behavior by adding your own script to `~/Library/Containers/app.cyan.markedit/Data/Documents/editor.js`, to check avaiable interfaces exposed to `window`, refer to [bridge](https://github.com/MarkEdit-app/MarkEdit/tree/main/CoreEditor/src/bridge).
+As you can imagine, `editor.js` is used to customize the behavior. To check available interfaces exposed to `window`, refer to [bridge](https://github.com/MarkEdit-app/MarkEdit/tree/main/CoreEditor/src/bridge).
 
-To try your customizations out or debug your changes, you can right click the editor and select `Inspect Element`, which brings up the web inspector.
+To try your customizations out or debug your changes, right click the editor, and select `Inspect Element` to show the web inspector.
 
 > Please note that this is not intended to replace the theming system or extension system, and there are situations that this approach cannot help with.
 
