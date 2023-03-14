@@ -130,7 +130,7 @@ You can check out the [styling guide](https://codemirror.net/examples/styling/) 
 
 Obviously, `editor.js` is similar but for customizing the behavior. To check available interfaces exposed to `window`, refer to [bridge](https://github.com/MarkEdit-app/MarkEdit/tree/main/CoreEditor/src/bridge).
 
-To try your customizations out or debug your changes, right click the editor, and select `Inspect Element` to show the web inspector.
+To debug your customizations, right click the editor, and select `Inspect Element` to show the web inspector.
 
 > Please note that this is not intended to replace the theming system or extension system, and there are situations that this approach cannot help with.
 
