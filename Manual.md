@@ -125,6 +125,8 @@ You can check https://codemirror.net/examples/styling/ to learn selectors used i
 
 Similarly, you can also change the editor behavior by adding your own script to `~/Library/Containers/app.cyan.markedit/Data/Documents/editor.js`, to check avaiable interfaces exposed to `window`, refer to [bridge](https://github.com/MarkEdit-app/MarkEdit/tree/main/CoreEditor/src/bridge).
 
+To try your customizations out or debug your changes, you can right click the editor and select `Inspect Element`, which brings up the web inspector.
+
 > Please note that this is not intended to replace the theming system or extension system, and there are situations that this approach cannot help with.
 
 ## Resetting Preferences
