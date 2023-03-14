@@ -126,7 +126,7 @@ If you like more margins when line numbers are off, try this one:
 }
 ```
 
-You can check https://codemirror.net/examples/styling/ to learn selectors used in CodeMirror.
+You can check out the [styling guide](https://codemirror.net/examples/styling/) to learn selectors used in CodeMirror.
 
 Obviously, `editor.js` is similar but for customizing the behavior. To check available interfaces exposed to `window`, refer to [bridge](https://github.com/MarkEdit-app/MarkEdit/tree/main/CoreEditor/src/bridge).
 
