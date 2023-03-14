@@ -123,7 +123,9 @@ If you like more margins when line numbers are off, try this one:
 
 You can check https://codemirror.net/examples/styling/ to learn selectors used in CodeMirror.
 
-> Please note that this is not intended to replace the theming system, and there are situations that this approach cannot help with.
+Similarly, you can also change the editor behavior by adding your own script to `~/Library/Containers/app.cyan.markedit/Data/Documents/editor.js`, to check avaiable interfaces exposed to `window`, refer to [bridge](https://github.com/MarkEdit-app/MarkEdit/tree/main/CoreEditor/src/bridge).
+
+> Please note that this is not intended to replace the theming system or extension system, and there are situations that this approach cannot help with.
 
 ## Resetting Preferences
 
