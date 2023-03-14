@@ -106,7 +106,7 @@ MarkEdit offers a "shy" way to keep the UI clean while leave an opportunity to l
 ~/Library/Containers/app.cyan.markedit/Data/Documents/editor.js
 ```
 
-To change the appearance, just open `editor.css` and put your custom style sheets there (changes require restarting the app to take effect).
+To change the appearance, just open `editor.css` and put your custom style sheets there (requires restarting the app to take effect).
 
 For example, this style sheet enables "readable width" for the editor, it looks nicer when you prefer to edit files in full screen.
 
@@ -128,7 +128,7 @@ If you like more margins when line numbers are off, try this one:
 
 You can check out the [styling guide](https://codemirror.net/examples/styling/) to learn selectors used in CodeMirror.
 
-Obviously, `editor.js` is similar but for customizing the behavior. To check available interfaces exposed to `window`, refer to [bridge](https://github.com/MarkEdit-app/MarkEdit/tree/main/CoreEditor/src/bridge).
+Obviously, `editor.js` is similar but for customizing the behavior. There's `window.editor` to interact with, to check available interfaces, refer to [index.ts](https://github.com/MarkEdit-app/MarkEdit/blob/main/CoreEditor/index.ts).
 
 To debug your customizations, right click the editor, and select `Inspect Element` to show the web inspector.
 
