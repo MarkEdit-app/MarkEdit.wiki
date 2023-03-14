@@ -20,7 +20,7 @@ This example is extremely simple, the "processing" part is just converting the i
 
 Shortcuts has tons of built-in actions, and it allows third-party apps like MarkEdit to create their own actions, we have done that.
 
-<img width="889" alt="MarkEdit Actions" src="https://user-images.githubusercontent.com/6745066/224459481-4cb25641-8455-46fb-b624-7a918310401d.png">
+<img width="889" alt="MarkEdit Actions" src="https://user-images.githubusercontent.com/6745066/225045593-f7364763-5b5d-4182-b578-5eb5a77745f2.png">
 
 For the above example, you can preview the current active Markdown document as HTML. Note that this shortcut requires running from the main menu, as it doesn't take the selected text as input.
 
