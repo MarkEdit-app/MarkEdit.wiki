@@ -34,7 +34,7 @@ MarkEdit has a few actions built in, you can also implement `Send to MarkEdit` e
 
 ## Evaluating JavaScript
 
-Similar to the way [customize the editor](https://github.com/MarkEdit-app/MarkEdit/wiki/Manual#customizing-the-editor), we can also evaluate JavaScript on the current document and get the result, by using the advanced `Evaluate JavaScript` action.
+Similar to the way we [customize the editor](https://github.com/MarkEdit-app/MarkEdit/wiki/Manual#customizing-the-editor), we can also evaluate JavaScript on the current document and get the result, by using the advanced `Evaluate JavaScript` action.
 
 For example, this shortcut toggles the zoom level of the editor, without changing the actual font size.
 
