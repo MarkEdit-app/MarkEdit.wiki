@@ -54,4 +54,4 @@ You're the lucky one! The community has built some great ones, such as `Summariz
 
 ## Wrapping Up
 
-As a conclusion, we really don't need to build text processing features inside MarkEdit. Instead, we will keep MarkEdit a good macOS citizen, and leverage system services as much as possible.
+As a conclusion, we really don't need to build text processing features inside MarkEdit. Instead, we will keep MarkEdit a good macOS citizen, and make the app programmable to leverage system services.
