@@ -28,9 +28,21 @@ Here's also a more advanced example based on [Markdeep](https://casual-effects.c
 
 <img width="1019" alt="Markdeep" src="https://user-images.githubusercontent.com/6745066/224607489-d17bea29-763a-4f88-b909-7798acafc061.png">
 
-MarkEdit has three actions built in, you can also implement `Send to MarkEdit` easily with the `Create New Document` action.
+MarkEdit has a few actions built in, you can also implement `Send to MarkEdit` easily with the `Create New Document` action.
 
 > Requires macOS 13 or above as this feature uses the latest [App Intents](https://developer.apple.com/documentation/appintents) framework.
+
+## Evaluating JavaScript
+
+Similar to the way [customize the editor](https://github.com/MarkEdit-app/MarkEdit/wiki/Manual#customizing-the-editor), we can also evaluate JavaScript on the current document and get the result, by using the advanced `Evaluate JavaScript` action.
+
+For example, this shortcut toggles the zoom level of the editor, without changing the actual font size.
+
+<img width="862" alt="Evaluate JavaScript" src="https://user-images.githubusercontent.com/6745066/225209564-120296be-e284-4e8b-9708-9a326d447e36.png">
+
+In addition to standard [Web APIs](https://developer.mozilla.org/en-US/docs/Web/API), there's also a `window.editor` object to interact with. Also, you can check all available interfaces by going [index.ts](https://github.com/MarkEdit-app/MarkEdit/blob/main/CoreEditor/index.ts).
+
+> To leverage techniques mentioned in this section, we assume you have basic understanding of frontend development. Please [open issues](https://github.com/MarkEdit-app/MarkEdit/issues/new/choose) if you run into errors or have suggestions.
 
 ## Building Your AI Assistant
 
