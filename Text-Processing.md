@@ -28,7 +28,7 @@ Here's also a more advanced example based on [Markdeep](https://casual-effects.c
 
 <img width="1019" alt="Markdeep" src="https://user-images.githubusercontent.com/6745066/224607489-d17bea29-763a-4f88-b909-7798acafc061.png">
 
-MarkEdit has a few actions built in, you can also implement `Send to MarkEdit` easily with the `Create New Document` action.
+MarkEdit has a few actions built in, you can also implement `Send to MarkEdit` easily with the `Create New Document` action. Also, Shortcuts comes with several actions for Markdown conversion, you can build things like `Paste from HTML` quickly.
 
 > Requires macOS 13 or above as this feature uses the latest [App Intents](https://developer.apple.com/documentation/appintents) framework.
 
