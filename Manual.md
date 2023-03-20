@@ -91,11 +91,9 @@ MarkEdit doesn't support exporting Markdown files to other formats, such as PDF 
 
 <img width="200" alt="Pandoc" src="https://user-images.githubusercontent.com/6745066/216821457-b2eca000-15e8-4c77-b399-9cab872d2985.png">
 
-The reason behind this is that we cannot do any better than Pandoc, if you write Markdown on macOS, you should really check it out: [Pandoc](https://pandoc.org/).
+The reason behind this is that we cannot do any better than Pandoc, if you write Markdown on macOS, you should really check it out: [Pandoc](https://pandoc.org/). For detailed usage of Pandoc, please refer to their official user manual.
 
-For detailed usage of Pandoc, please refer to their official user manual.
-
-> MarkEdit specifies [ConTeXt](https://wiki.contextgarden.net/Installation) as the engine for generating PDF files.
+The Pandoc [default files](https://pandoc.org/MANUAL.html#defaults-files) is located at `~/Library/Containers/app.cyan.markedit/Data/Documents/pandoc.yaml`, MarkEdit specifies [ConTeXt](https://wiki.contextgarden.net/Installation) as the engine for generating PDF files.
 
 ## Customizing The Editor
 
