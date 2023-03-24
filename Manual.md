@@ -14,18 +14,24 @@ As a sandboxed app on the Mac App Store, MarkEdit cannot set itself as the defau
 MarkEdit doesn't have a built-in command-line tool, but you can open a file in terminal with just:
 
 ```sh
-open -a MarkEdit.app /file/path.md
+open -a MarkEdit /file/path.md
 ```
 
-To make a command for it, add this script to `/usr/local/bin/markedit`:
+Obviously, you can make a `shell alias` to use it as `markedit /file/path.md` like this:
+
+```
+alias markedit="open -a MarkEdit"
+```
+
+Alternatively, you could also add this script to `/usr/local/bin/markedit`:
 
 ```sh
 #!/bin/bash
 
-open -a MarkEdit.app $1
+open -a MarkEdit $1
 ```
 
-After running `chmod 755` for this file, you can simply run `markedit /file/path.md` to open files, [learn more](https://github.com/MarkEdit-app/MarkEdit/issues/18).
+After running `chmod 755` for this file, you can also run `markedit /file/path.md` to open files, [learn more](https://github.com/MarkEdit-app/MarkEdit/issues/18).
 
 ## Navigating Table of Contents
 
