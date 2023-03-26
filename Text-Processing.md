@@ -26,7 +26,7 @@ For the above example, you can preview the current active Markdown document as H
 
 Here's also a more advanced example based on [Markdeep](https://casual-effects.com/markdeep/), if you prefer preview with style sheets:
 
-<img width="1019" alt="Markdeep" src="https://user-images.githubusercontent.com/6745066/224607489-d17bea29-763a-4f88-b909-7798acafc061.png">
+<img width="1019" alt="Markdeep" src="https://user-images.githubusercontent.com/6745066/227768706-0e405d62-3a0f-4f4a-bce5-cf86779d9929.png">
 
 MarkEdit has a few actions built in, you can also implement `Send to MarkEdit` easily with the `Create New Document` action. Also, Shortcuts comes with several actions for Markdown conversion, you can build things like `Paste from HTML` quickly.
 
@@ -38,7 +38,7 @@ Similar to the way we [customize the editor](https://github.com/MarkEdit-app/Mar
 
 For example, this shortcut toggles the zoom level of the editor, without changing the actual font size.
 
-<img width="862" alt="Evaluate JavaScript" src="https://user-images.githubusercontent.com/6745066/225209564-120296be-e284-4e8b-9708-9a326d447e36.png">
+<img width="862" alt="Evaluate JavaScript" src="https://user-images.githubusercontent.com/6745066/227768728-347af31d-abd1-4b70-809d-b2c069bc24dd.png">
 
 In addition to standard [Web APIs](https://developer.mozilla.org/en-US/docs/Web/API), there's also a `window.editor` object to interact with. Also, you can check all available interfaces by going [index.ts](https://github.com/MarkEdit-app/MarkEdit/blob/main/CoreEditor/index.ts).
 
