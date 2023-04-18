@@ -12,6 +12,8 @@ Many Markdown apps cannot open a 2 MB file, and cannot smoothly edit a 500 KB fi
 
 In MarkEdit, opening a 10 MB file is eye-blinking (tested on an 8-yo MacBook Pro), editing a few megabytes is just the same as editing a few kilobytes. We make every keystroke as smooth as butter.
 
+> In fact, MarkEdit can handle huge files, as discussed in [#174](https://github.com/MarkEdit-app/MarkEdit/issues/174).
+
 ## Extremely Lightweight
 
 You don't need a 300 MB app to edit Markdown files.
