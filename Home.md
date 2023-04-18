@@ -26,6 +26,10 @@ Please note that we are cautious about adding new features.
 
 MarkEdit doesn't collect anything. For details, refer to [Privacy Policy](https://github.com/MarkEdit-app/MarkEdit/wiki/Privacy-Policy).
 
+## Plans for Older OSes
+
+Sorry, no concrete plan yet. To be focused, we only support latest two major versions. Please check out [#175](https://github.com/MarkEdit-app/MarkEdit/issues/175) for details.
+
 ## Plans for Other Platforms
 
 Sorry, no concrete plan yet. Even though most of the code works on both macOS and iOS flawlessly, we wanted to only focus on Mac and bring the best experience there.
