@@ -81,6 +81,12 @@ Note that if you heavily rely on automatic spelling correction, it's recommended
 
 > Alternatively, right-clicking on the editing area should also show the option.
 
+## Quick Look Extension
+
+MarkEdit has a Quick Look extension to provide syntax highlighting for Markdown files, in the Finder app.
+
+To enable it, go to `System Settings` > `Privacy & Security` > `Extensions` > `Quick Look`, and make sure MarkEdit is checked.
+
 ## Grammarly
 
 [Grammarly](https://grammarly.com/) is not enabled by default, you can enable it on the `Edit` menu, or pressing ⌥ ⌘ G.
