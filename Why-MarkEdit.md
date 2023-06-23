@@ -58,7 +58,7 @@ Other than the default text checker for native macOS app, MarkEdit has also inte
 
 ## Accessible
 
-We believe a great product should be accessible by all people, and we do our best to achieve that. Feel free to open an issue whenever you discover an accessibility bug, this is always a priority for us to improve.
+We believe that a great product should be accessible to all, and we do our best to make that happen. Feel free to open an issue whenever you discover an accessibility bug, this is always a priority for us to improve.
 
 ## Extensible
 
