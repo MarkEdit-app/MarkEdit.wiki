@@ -2,6 +2,10 @@
 
 There're lots of WYSIWYG Markdown editors, but we have no interest in joining the party, we want to see every keystroke clearly, [why](https://daringfireball.net/linked/2021/03/05/snell-ios-markdown-editors).
 
+## Great products should be accessible
+
+Accessibility is not just something nice to have, it is a crucial part of every excellent product, everyone on the planet has equal right to use a service.
+
 ## Keep the app dead simple, make settings minimum
 
 We wouldn't be adding lots of features in the future, the app you see right now has almost finished its iteration. You don't have lots of ways to customize the app, and this makes people like us conformable.
