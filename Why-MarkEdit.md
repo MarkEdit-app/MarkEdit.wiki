@@ -56,6 +56,10 @@ Other than the default text checker for native macOS app, MarkEdit has also inte
 
 > It's built on top of the Grammarly official SDK, you communicate with their server directly.
 
+## Accessible
+
+We believe a great product should be accessible by all people, and we do our best to achieve that. Feel free to open an issue whenever you discover an accessibility bug, this is always a priority for us to improve.
+
 ## Extensible
 
 As MarkEdit embraces macOS native app conventions, we support [system services](https://support.apple.com/en-sg/guide/mac-help/mchlp1012/mac) fully, which brings lots of possibilities.
