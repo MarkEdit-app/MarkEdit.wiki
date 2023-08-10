@@ -34,6 +34,10 @@ Sorry, no concrete plan yet. To be focused, we only support latest two major ver
 
 Sorry, no concrete plan yet. Even though most of the code works on both macOS and iOS flawlessly, we wanted to only focus on Mac and bring the best experience there.
 
+## Plans for RTL
+
+We know CodeMirror supports RTL, but we can only focus on languages we read, and right now we don't have bandwidth to test them, sorry.
+
 ## Last But Not Least
 
 The code of MarkEdit is free to use anywhere, in any form, with or without modifications, you don't need to let us know but we appreciate it if you could also contribute back to the community.
