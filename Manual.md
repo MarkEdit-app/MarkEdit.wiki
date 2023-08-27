@@ -81,6 +81,18 @@ Note that if you heavily rely on automatic spelling correction, it's recommended
 
 > Alternatively, right-clicking on the editing area should also show the option.
 
+## Statistics View
+
+MarkEdit has a built-in statistics view:
+
+<img width="320" alt="Statistics" src="https://github.com/MarkEdit-app/MarkEdit/assets/6745066/0de0fb19-2001-4a1a-a5ac-09cf83892542">
+
+This is not enabled by default, to enable it, right-click on the toolbar to customize:
+
+<img width="280" alt="image" src="https://github.com/MarkEdit-app/MarkEdit/assets/6745066/aaa7aa8c-2f86-4d4e-813f-d21596205187">
+
+Alternatively, you can also open it by pressing ⇧ ⌘ I.
+
 ## Quick Look Extension
 
 MarkEdit has a Quick Look extension to provide syntax highlighting for Markdown files, in the Finder app.
