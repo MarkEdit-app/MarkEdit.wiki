@@ -85,7 +85,7 @@ Note that if you heavily rely on automatic spelling correction, it's recommended
 
 MarkEdit has a built-in statistics view:
 
-<img width="320" alt="Statistics" src="https://github.com/MarkEdit-app/MarkEdit/assets/6745066/0de0fb19-2001-4a1a-a5ac-09cf83892542">
+<img width="320" alt="Statistics" src="https://github.com/MarkEdit-app/MarkEdit/assets/6745066/2e13e923-7b08-42b4-9cf0-55e5bc8cc2bb">
 
 To keep the UI clean, this is not visible by default. To enable it, right-click on the toolbar and select customize:
 
