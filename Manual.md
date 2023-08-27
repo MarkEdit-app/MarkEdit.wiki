@@ -87,11 +87,11 @@ MarkEdit has a built-in statistics view:
 
 <img width="320" alt="Statistics" src="https://github.com/MarkEdit-app/MarkEdit/assets/6745066/0de0fb19-2001-4a1a-a5ac-09cf83892542">
 
-This is not visible by default, to enable it, right-click on the toolbar and select customize:
+To keep the UI clean, this is not visible by default. To enable it, right-click on the toolbar and select customize:
 
 <img width="280" alt="image" src="https://github.com/MarkEdit-app/MarkEdit/assets/6745066/aaa7aa8c-2f86-4d4e-813f-d21596205187">
 
-Alternatively, you can also open it by pressing ⇧ ⌘ I.
+Alternatively, you can also open it by pressing ⇧ ⌘ I (press again to dismiss).
 
 ## Quick Look Extension
 
