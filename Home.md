@@ -28,7 +28,7 @@ MarkEdit doesn't collect anything. For details, refer to [Privacy Policy](https:
 
 ## Plans for Older OSes
 
-Sorry, no concrete plan yet. To be focused, we only support latest two major versions. Please check out [#175](https://github.com/MarkEdit-app/MarkEdit/issues/175) for details.
+Sorry, no concrete plan yet. To be focused, we only support the latest two major macOS releases. Please check out [#175](https://github.com/MarkEdit-app/MarkEdit/issues/175) for details.
 
 Last-compatible version tags: [macOS 12](https://github.com/MarkEdit-app/MarkEdit/releases/tag/macos-12).
 
