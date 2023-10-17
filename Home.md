@@ -38,7 +38,7 @@ Sorry, no concrete plan yet. Even though most of the code works on both macOS an
 
 ## Plans for RTL
 
-We know CodeMirror supports RTL, but we can only focus on languages we read, and right now we don't have bandwidth to test them, sorry.
+We know CodeMirror (the underlying text edit component we use) supports RTL, but we can only focus on languages we read, and right now we don't have bandwidth to test other languages, sorry.
 
 ## Last But Not Least
 
