@@ -1,6 +1,6 @@
 ## Making MarkEdit the Default
 
-As a sandboxed app on the Mac App Store, MarkEdit cannot set itself as the default app for opening Markdown files, here's how to do it:
+As a sandboxed app, MarkEdit cannot set itself as the default app for opening Markdown files, here's how to do it:
 
 - Select a Markdown file in Finder
 - Press ⌘ I
