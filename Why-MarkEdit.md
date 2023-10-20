@@ -30,11 +30,9 @@ You don't need to learn tons of irrelevant concepts just to start writing, and w
 
 ## You Own Your Data
 
-Except for editor settings, MarkEdit doesn't store anything, files created using MarkEdit are absolutely just plain text files on your machine.
+Except for editor settings, MarkEdit doesn't store anything, files created using MarkEdit are absolutely just plain text files on your machine. Also, we don't care about how you sync files, it can be iCloud or any other cloud storage, or versioning tool like Git.
 
-We don't care about how you sync files, it can be iCloud or any other cloud storage, or versioning tool like Git.
-
-The app has zero requests to send to a server, which doesn't exist.
+We don't even run a server for MarkEdit, the only request in the app is the [GitHub releases API](https://api.github.com/repos/MarkEdit-app/MarkEdit/releases/latest), we use it to check app updates, it doesn't track anything.
 
 ## 100% GitHub Flavored Markdown
 
