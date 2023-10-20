@@ -18,7 +18,7 @@ In MarkEdit, opening a 10 MB file is eye-blinking (tested on an 8-yo MacBook Pro
 
 You don't need a 300 MB app to edit Markdown files.
 
-What about 30 MB? Better, but MarkEdit is only 3 MB (installer size shown on Mac App Store), and that's enough.
+What about 30 MB? Better, but MarkEdit is only 3 MB (gzipped installer size), and that's enough.
 
 ## Easy to Learn
 
