@@ -56,7 +56,7 @@ Commands built for Markdown are all multi-caret aware, they handle multiple care
 
 ~> It's built on top of the Grammarly official SDK, you communicate with their server directly.~
 
-Updated: Grammarly retired their SDK for developers. As an alternative, please use [Grammarly for Mac](https://www.grammarly.com/desktop/mac) going forward. It uses accessibility features to integrate into apps and works fine with MarkEdit.
+Updated: [Grammarly retired their SDK for developers](https://developer.grammarly.com/sdk-deprecation). As an alternative, please use [Grammarly for Mac](https://www.grammarly.com/desktop/mac) going forward. It uses accessibility features to integrate into apps and works fine with MarkEdit.
 
 ## Accessible
 
