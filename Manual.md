@@ -101,7 +101,7 @@ To enable it, go to `System Settings` > `Privacy & Security` > `Extensions` > `Q
 
 ## Grammarly
 
-MarkEdit had built-in Grammarly support until July 2023, when Grammarly decided to [discontinue their SDK for developers](https://developer.grammarly.com/sdk-deprecation).
+**MarkEdit had built-in Grammarly support until July 2023, when Grammarly decided to [discontinue their SDK for developers](https://developer.grammarly.com/sdk-deprecation).**
 
 Unfortunately, they are not offering a new solution to replace the existing SDK (we've sent feedback to double check with them), it is completely gone. We are sorry about that, but there is nothing developers can do.
 
