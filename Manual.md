@@ -101,13 +101,11 @@ To enable it, go to `System Settings` > `Privacy & Security` > `Extensions` > `Q
 
 ## Grammarly
 
-[Grammarly](https://grammarly.com/) is not enabled by default, you can enable it on the `Edit` menu, or pressing ⌥ ⌘ G.
+MarkEdit had built-in Grammarly support until July 2023, when Grammarly decided to [discontinue their SDK for developers](https://developer.grammarly.com/sdk-deprecation).
 
-<img width="272" alt="Grammarly" src="https://user-images.githubusercontent.com/6745066/216821432-4df0374e-4315-4887-b585-dcd4040aefda.png">
+Unfortunately, they are not offering a new solution to replace the existing SDK, it is completely gone.
 
-To use premium features, click on the Grammarly logo and sign in your account.
-
-> It's built on top of the official Grammarly SDK and does not send requests to other servers.
+Please consider using [Grammarly for Mac](https://www.grammarly.com/desktop/mac) instead. It uses accessibility features to integrate into apps, and works pretty nicely with MarkEdit.
 
 ## Pandoc
 
