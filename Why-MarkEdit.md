@@ -52,9 +52,11 @@ Commands built for Markdown are all multi-caret aware, they handle multiple care
 
 ## Built-in Grammarly Integration
 
-Other than the default text checker for native macOS app, MarkEdit has also integrated [Grammarly.com](http://grammarly.com/) for proofing, you can even sign in to your account to use premium features.
+~Other than the default text checker for native macOS app, MarkEdit has also integrated [Grammarly.com](http://grammarly.com/) for proofing, you can even sign in to your account to use premium features.~
 
-> It's built on top of the Grammarly official SDK, you communicate with their server directly.
+~> It's built on top of the Grammarly official SDK, you communicate with their server directly.~
+
+Updated: Grammarly retired their SDK for developers. As an alternative, please use [Grammarly for Mac](https://www.grammarly.com/desktop/mac) going forward. It uses accessibility features to integrate into apps and works fine with MarkEdit.
 
 ## Accessible
 
