@@ -1,3 +1,5 @@
+## Notarization
+
 1. Archive and export a signed distribution (*.app), e.g., Developer ID distribution.
 2. Create an installer (*.dmg) with the [create-dmg](https://github.com/sindresorhus/create-dmg) tool.
 3. Notarize the installer (*.dmg) with `notarytool` as below.
