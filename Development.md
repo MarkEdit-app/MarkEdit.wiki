@@ -55,4 +55,6 @@ xcrun notarytool log <request-id> --keychain-profile "notarytool-password" notar
 xcrun stapler staple MarkEdit.dmg
 ```
 
-As a prerequisite, we need to config the credentials with `xcrun notarytool store-credentials`. For more information, see [Customizing the notarization workflow](https://developer.apple.com/documentation/security/notarizing_macos_software_before_distribution/customizing_the_notarization_workflow).
+As a prerequisite, we need to config the credentials with `xcrun notarytool store-credentials`.
+
+For more information, see [Customizing the notarization workflow](https://developer.apple.com/documentation/security/notarizing_macos_software_before_distribution/customizing_the_notarization_workflow).
