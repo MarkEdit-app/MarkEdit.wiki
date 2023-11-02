@@ -4,3 +4,4 @@
 ### [User Manual](https://github.com/MarkEdit-app/MarkEdit/wiki/Manual)
 ### [Text Processing](https://github.com/MarkEdit-app/MarkEdit/wiki/Text-Processing)
 ### [Privacy Policy](https://github.com/MarkEdit-app/MarkEdit/wiki/Privacy-Policy)
+### [Development](https://github.com/MarkEdit-app/MarkEdit/wiki/Development)
