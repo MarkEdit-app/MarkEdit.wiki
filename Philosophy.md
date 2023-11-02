@@ -22,6 +22,8 @@ The industry already has way too many unnecessary duplicate efforts, lots of pro
 
 Don't worry about that too much, the app will be published to [GitHub Releases](https://github.com/MarkEdit-app/MarkEdit/releases/) with [notarization](https://developer.apple.com/documentation/security/notarizing_macos_software_before_distribution) enabled, which means it is still from a trusted developer, in a sandboxed environment.
 
+> The only downside is that you'll need to install updates manually (will be notified), as we don't want to bundle an updater that is much bigger than the app itself.
+
 ## Use technologies correctly
 
 There's no silver bullet, but there're scenarios. MarkEdit uses WebKit for text editing, SwiftUI for settings, and AppKit for all the rest. Is code always better than storyboards? Is auto layout the goto solution for all situations? The answer is always `it depends on the scenario`. For example, frames are much better for animations, and storyboards work way better for menu creation.
