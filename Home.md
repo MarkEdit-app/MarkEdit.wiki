@@ -16,6 +16,10 @@ Surely, we have tons of Markdown apps, why bother making a new one? Please check
 
 MarkEdit is dead simple, you should be able to use it without learning anything. However, we still made a [User Manual](https://github.com/MarkEdit-app/MarkEdit/wiki/Manual) in case there are some hidden and nice features that are hard to discover.
 
+## Development
+
+Would you like to build and customize the app by yourself? Check out [Development](https://github.com/MarkEdit-app/MarkEdit/wiki/Development).
+
 ## Reporting Issues
 
 Please leverage GitHub [issues](https://github.com/MarkEdit-app/MarkEdit/issues), thanks in advance.
