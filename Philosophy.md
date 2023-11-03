@@ -20,7 +20,7 @@ The industry already has way too many unnecessary duplicate efforts, lots of pro
 
 **Things changed as of Oct 2023, we decided to run away from the Mac App Store, see: [#368](https://github.com/MarkEdit-app/MarkEdit/issues/368).**
 
-Don't worry about that too much, releases are published to [GitHub Releases](https://github.com/MarkEdit-app/MarkEdit/releases/) with [notarization](https://developer.apple.com/documentation/security/notarizing_macos_software_before_distribution) enabled, which means it is still from an identified developer, in a sandboxed environment.
+Don't worry about that too much, releases are published to [GitHub Releases](https://github.com/MarkEdit-app/MarkEdit/releases) with [notarization](https://developer.apple.com/documentation/security/notarizing_macos_software_before_distribution) enabled, which means it is still from an identified developer, in a sandboxed environment.
 
 > The only downside is that you'll need to install updates manually (will be notified), as we don't want to bundle an updater that is much bigger than the app itself. Except for critical bug fixes, we'll reduce the release cadence to monthly.
 
