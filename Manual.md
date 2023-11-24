@@ -154,6 +154,14 @@ To debug your customizations, right click the editor, and select `Inspect Elemen
 
 > Please note that this is not intended to replace the theming system or extension system, and there are situations that this approach cannot help with.
 
+## Shortcuts Remapping
+
+By leveraging the `App Shortcuts` feature provided by macOS, you can assign a key combination to a function, as long as it is available as a menu bar item. For example:
+
+<img width="827" alt="App Shortcuts" src="https://github.com/MarkEdit-app/MarkEdit/assets/6745066/8eb915c1-baf1-445d-b1c2-2608a8d90701">
+
+Learn more: [Create keyboard shortcuts for apps on Mac](https://support.apple.com/guide/mac-help/create-keyboard-shortcuts-for-apps-mchlp2271/mac).
+
 ## Resetting Preferences
 
 If you regret making setting changes and would like to go back to the initial state, simply just remove this file and restart the app:
