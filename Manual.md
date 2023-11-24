@@ -150,6 +150,8 @@ You can check out the [styling guide](https://codemirror.net/examples/styling/) 
 
 Obviously, `editor.js` is similar but for customizing the behavior. There's `window.editor` to interact with, to check all available interfaces, refer to [index.ts](https://github.com/MarkEdit-app/MarkEdit/blob/main/CoreEditor/index.ts).
 
+Here is also an advanced example showing us how to add a width guide to the editor: [#416](https://github.com/MarkEdit-app/MarkEdit/issues/416#issuecomment-1825766637).
+
 To debug your customizations, right click the editor, and select `Inspect Element` to show the web inspector.
 
 > Please note that this is not intended to replace the theming system or extension system, and there are situations that this approach cannot help with.
