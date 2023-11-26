@@ -26,7 +26,7 @@ For the above example, you can preview the current active Markdown document as H
 
 Here's also a more advanced example based on [Markdeep](https://casual-effects.com/markdeep/), if you prefer preview with style sheets:
 
-<img width="1019" alt="Markdeep" src="https://user-images.githubusercontent.com/6745066/227768706-0e405d62-3a0f-4f4a-bce5-cf86779d9929.png">
+<img width="1019" alt="Markdeep" src="https://github.com/MarkEdit-app/MarkEdit/assets/6745066/338a348b-b873-4d70-9bd4-9e30603e5558">
 
 MarkEdit has a few actions built in, you can also implement `Send to MarkEdit` easily with the `Create New Document` action. Also, Shortcuts comes with several actions for Markdown conversion, you can build things like `Paste from HTML` quickly.
 
