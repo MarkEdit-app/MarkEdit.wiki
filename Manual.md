@@ -1,6 +1,6 @@
 ## Making MarkEdit the Default
 
-As a sandboxed app, MarkEdit cannot set itself as the default app for opening Markdown files, here's how to do it:
+As a sandboxed app, MarkEdit cannot set itself as the default app to open Markdown files, here's how to do it:
 
 - Select a Markdown file in Finder
 - Press ⌘ I
@@ -9,7 +9,7 @@ As a sandboxed app, MarkEdit cannot set itself as the default app for opening Ma
 
 <img width="372" alt="Making MarkEdit the Default" src="https://user-images.githubusercontent.com/6745066/216829538-c08db76b-7251-4347-9d77-3002a14110b9.png">
 
-## Command-line Tool for Opening Files
+## Command-line Tool to Open Files
 
 MarkEdit doesn't have a built-in command-line tool, but you can open a file in terminal with just:
 
