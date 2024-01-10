@@ -58,3 +58,11 @@ xcrun stapler staple MarkEdit.dmg
 As a prerequisite, we need to config the credentials with `xcrun notarytool store-credentials`.
 
 For more information, see [Customizing the notarization workflow](https://developer.apple.com/documentation/security/notarizing_macos_software_before_distribution/customizing_the_notarization_workflow).
+
+## Submitting Cask Updates
+
+```
+brew bump-cask-pr markedit --version <version>
+```
+
+For more information, see [#447](https://github.com/MarkEdit-app/MarkEdit/issues/447).
