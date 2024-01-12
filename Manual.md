@@ -99,6 +99,8 @@ MarkEdit has a Quick Look extension to provide syntax highlighting for Markdown 
 
 To enable it, go to `System Settings` > `Privacy & Security` > `Extensions` > `Quick Look`, and make sure MarkEdit is checked.
 
+> It may not work in some cases, check [#448](https://github.com/MarkEdit-app/MarkEdit/issues/448) for details.
+
 ## Grammarly
 
 **MarkEdit had built-in Grammarly support until July 2023, when Grammarly decided to [discontinue their SDK for developers](https://developer.grammarly.com/sdk-deprecation).**
