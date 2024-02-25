@@ -2,6 +2,8 @@
 
 There're lots of WYSIWYG Markdown editors, but we have no interest in joining the party, we want to see every keystroke clearly, [why](https://daringfireball.net/linked/2021/03/05/snell-ios-markdown-editors).
 
+> See: [Why MarkEdit](https://github.com/MarkEdit-app/MarkEdit/wiki/Why-MarkEdit#feature-poor) for some solutions.
+
 ## Great products should be accessible
 
 Accessibility is not just something nice to have, it is a crucial part of every excellent product, everyone on the planet has equal right to use a service.
