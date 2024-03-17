@@ -65,7 +65,7 @@ Similar to token level classes with a `tok-` prefix, Markdown elements in MarkEd
 | Table           | cm-md-table                                       |
 | Horizontal Rule | cm-md-horizontalRule                              |
 
-Note, you often need to use the [!important](https://developer.mozilla.org/en-US/docs/Web/CSS/important) syntax to make sure your style sheets have higher priority than built-in ones.
+Note, you often need to use the [!important](https://developer.mozilla.org/en-US/docs/Web/CSS/important) syntax to make sure your style sheets have higher priority than built-in ones (not always the case).
 
 ## Theming Mechanisms
 
