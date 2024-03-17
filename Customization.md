@@ -1,3 +1,12 @@
+## File Paths
+
+```
+~/Library/Containers/app.cyan.markedit/Data/Documents/editor.css
+~/Library/Containers/app.cyan.markedit/Data/Documents/editor.js
+```
+
+You can use these two files to override appearance and behavior.
+
 ## Examples
 
 To change the appearance, just open `editor.css` and put your custom style sheets there (requires restarting the app to take effect).
@@ -20,7 +29,7 @@ If you like more margins when line numbers are off, try this one:
 }
 ```
 
-Similarly, `editor.js` is similar but for customizing the behavior. There's `window.editor` to interact with, to check all available interfaces, refer to [index.ts](https://github.com/MarkEdit-app/MarkEdit/blob/main/CoreEditor/index.ts).
+Similarly, `editor.js` is for customizing the behavior. There's `window.editor` to interact with, to check all available interfaces, refer to [index.ts](https://github.com/MarkEdit-app/MarkEdit/blob/main/CoreEditor/index.ts).
 
 Here is also an advanced example showing us how to add a width guide to the editor: [#416](https://github.com/MarkEdit-app/MarkEdit/issues/416#issuecomment-1825766637).
 
