@@ -9,6 +9,8 @@ MarkEdit doesn't offer a UI entry for customizing the app, we use these files in
 
 You can add your own style sheets and JavaScript code to override appearance and behavior.
 
+> After editing these files, restart the app to make them take effect. To debug customizations, right click the editor, select `Inspect Element` to show the web inspector.
+
 ## Examples
 
 To change the appearance, just open `editor.css` and put your custom style sheets there (requires restarting the app to take effect).
@@ -36,10 +38,6 @@ Similarly, `editor.js` is for customizing the behavior. There's `window.editor` 
 Here is also an advanced example showing us how to add a width guide to the editor: [#416](https://github.com/MarkEdit-app/MarkEdit/issues/416#issuecomment-1825766637).
 
 > After editing these files, we need to restart the app to make them take effect.
-
-## Debugging
-
-To debug your customizations, right click the editor, and select `Inspect Element` to show the web inspector.
 
 ## References
 
