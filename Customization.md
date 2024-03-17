@@ -41,7 +41,7 @@ To leverage both files, here is also an advanced example showing us how to add a
 
 If you are new to front-end development, we recommend documentations from Mozilla: [CSS reference](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference) and [JavaScript reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference).
 
-To have the best experience for both light mode and dark mode, we recommend taking a look [Dark Mode in CSS](https://css-tricks.com/dark-modes-with-css/) and [Dark Mode Support in WebKit](https://webkit.org/blog/8840/dark-mode-support-in-webkit/).
+To have the best experience in both light mode and dark mode, we recommend taking a look [Dark Mode in CSS](https://css-tricks.com/dark-modes-with-css/) and [Dark Mode Support in WebKit](https://webkit.org/blog/8840/dark-mode-support-in-webkit/).
 
 Since we use a CodeMirror editor, you can check out the [styling guide](https://codemirror.net/examples/styling/) to learn selectors used in CodeMirror.
 
