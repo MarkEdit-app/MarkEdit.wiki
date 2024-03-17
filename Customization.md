@@ -5,7 +5,7 @@
 ~/Library/Containers/app.cyan.markedit/Data/Documents/editor.js
 ```
 
-You can use these two files to override appearance and behavior.
+You can add your own style sheets and JavaScript code to override appearance and behavior.
 
 ## Examples
 
