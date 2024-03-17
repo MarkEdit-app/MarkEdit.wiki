@@ -1,4 +1,6 @@
-## File Paths
+## Entries
+
+MarkEdit doesn't offer a UI entry for customizing the app, we use these files instead:
 
 ```
 ~/Library/Containers/app.cyan.markedit/Data/Documents/editor.css
