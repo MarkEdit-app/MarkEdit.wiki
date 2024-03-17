@@ -65,6 +65,8 @@ Here is a quick reference:
 | Table           | cm-md-table                                       |
 | Horizontal Rule | cm-md-horizontalRule                              |
 
+Note, you often need to use the [!important](https://developer.mozilla.org/en-US/docs/Web/CSS/important) syntax to make sure your style sheets have higher priority than built-in ones.
+
 ## Theming Mechanisms
 
 Please note that this is not intended to replace the theming system or extension system, and there are situations that this approach cannot help with.
