@@ -35,11 +35,35 @@ If you like more margins when line numbers are off, try this one:
 
 Similarly, `editor.js` is for customizing the behavior. There's `window.editor` to interact with, to check all available interfaces, refer to [index.ts](https://github.com/MarkEdit-app/MarkEdit/blob/main/CoreEditor/index.ts).
 
-Here is also an advanced example showing us how to add a width guide to the editor: [#416](https://github.com/MarkEdit-app/MarkEdit/issues/416#issuecomment-1825766637).
+To leverage both files, here is also an advanced example showing us how to add a width guide to the editor: [#416](https://github.com/MarkEdit-app/MarkEdit/issues/416#issuecomment-1825766637).
 
 ## References
 
-You can check out the [styling guide](https://codemirror.net/examples/styling/) to learn selectors used in CodeMirror.
+If you are new to front-end development, we recommend documentations from Mozilla: [CSS reference](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference) and [JavaScript reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference).
+
+Since we use a CodeMirror editor, you can check out the [styling guide](https://codemirror.net/examples/styling/) to learn selectors used in CodeMirror.
+
+Also, we enabled [classHighlighter](https://lezer.codemirror.net/docs/ref/#highlight.classHighlighter) to have stable classes for tokens. Please check out the documentation to learn token level customization.
+
+## Markdown Syntax Classes
+
+Similar to token level classes that have a `tok-` prefix, Markdown elements in MarkEdit generally have a class name with a `cm-md-` prefix.
+
+Here is a quick reference:
+
+| Element         | Classes                                           |
+|-----------------|---------------------------------------------------|
+| Heading         | cm-md-header, cm-md-heading1, cm-md-heading2, ... |
+| Bold            | cm-md-bold                                        |
+| Italic          | cm-md-italic                                      |
+| Strikethrough   | cm-md-strikethrough                               |
+| Blockquote      | cm-md-quote, cm-md-quoteMark                      |
+| List Mark       | cm-md-listMark                                    |
+| URL             | cm-md-url                                         |
+| Link            | cm-md-link, cm-md-linkMark                        |
+| Code            | cm-md-inlineCode, cm-md-codeBlock                 |
+| Table           | cm-md-table                                       |
+| Horizontal Rule | cm-md-horizontalRule                              |
 
 ## Theming Mechanisms
 
