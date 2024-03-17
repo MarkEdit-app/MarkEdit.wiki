@@ -49,7 +49,7 @@ Also, we enabled [classHighlighter](https://lezer.codemirror.net/docs/ref/#highl
 
 ## Markdown Syntax Classes
 
-Similar to token level classes that have a `tok-` prefix, Markdown elements in MarkEdit generally have a class name with a `cm-md-` prefix. Here is a quick reference:
+Similar to token level classes with a `tok-` prefix, Markdown elements in MarkEdit generally have a class name with a `cm-md-` prefix. Here is a quick reference:
 
 | Element         | Classes                                           |
 |-----------------|---------------------------------------------------|
