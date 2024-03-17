@@ -43,4 +43,8 @@ To debug your customizations, right click the editor, and select `Inspect Elemen
 
 You can check out the [styling guide](https://codemirror.net/examples/styling/) to learn selectors used in CodeMirror.
 
-> Please note that this is not intended to replace the theming system or extension system, and there are situations that this approach cannot help with.
+## Theming Mechanisms
+
+Please note that this is not intended to replace the theming system or extension system, and there are situations that this approach cannot help with.
+
+To keep the app simple, we are not going to add more themes or theming mechanisms, check out [#486](https://github.com/MarkEdit-app/MarkEdit/issues/486) to learn more.
