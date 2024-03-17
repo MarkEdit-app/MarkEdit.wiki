@@ -13,7 +13,7 @@ You can add your own style sheets and JavaScript code to override appearance and
 
 ## Examples
 
-To change the appearance, just open `editor.css` and put your custom style sheets there (requires restarting the app to take effect).
+To change the appearance, just open `editor.css` and put your custom style sheets there.
 
 For example, this style sheet enables "readable width" for the editor, it looks nicer when you prefer to edit files in full screen.
 
@@ -36,8 +36,6 @@ If you like more margins when line numbers are off, try this one:
 Similarly, `editor.js` is for customizing the behavior. There's `window.editor` to interact with, to check all available interfaces, refer to [index.ts](https://github.com/MarkEdit-app/MarkEdit/blob/main/CoreEditor/index.ts).
 
 Here is also an advanced example showing us how to add a width guide to the editor: [#416](https://github.com/MarkEdit-app/MarkEdit/issues/416#issuecomment-1825766637).
-
-> After editing these files, we need to restart the app to make them take effect.
 
 ## References
 
