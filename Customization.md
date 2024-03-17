@@ -45,11 +45,11 @@ To have the best experience in both light mode and dark mode, we recommend takin
 
 Since we use a CodeMirror editor, you can check out the [styling guide](https://codemirror.net/examples/styling/) to learn selectors used in CodeMirror.
 
-Also, we enabled [classHighlighter](https://lezer.codemirror.net/docs/ref/#highlight.classHighlighter) to have stable classes for tokens. Please check out the documentation to learn token level customization.
+Also, we enabled [classHighlighter](https://lezer.codemirror.net/docs/ref/#highlight.classHighlighter) to have stable classes for tokens, prefixed with `tok-`. Please check out the documentation to learn details.
 
 ## Markdown Syntax Classes
 
-Similar to token level classes with a `tok-` prefix, Markdown elements in MarkEdit generally have a class name with a `cm-md-` prefix. Here is a quick reference:
+Markdown elements in MarkEdit generally have a class name with a `cm-md-` prefix. Here is a quick reference:
 
 | Element         | Classes                                           |
 |-----------------|---------------------------------------------------|
