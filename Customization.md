@@ -9,6 +9,8 @@ MarkEdit doesn't offer a UI entry for customizing the app, we use these files in
 
 You can add your own style sheets and JavaScript code to override appearance and behavior.
 
+Note they only affect the main app, the appearance and behavior of the [Quick Look extension](https://github.com/MarkEdit-app/MarkEdit/wiki/Manual#quick-look-extension) is not customizable.
+
 > After editing these files, restart the app to make them take effect. To debug customizations, right click the editor, select `Inspect Element` to show the web inspector.
 
 ## Examples
