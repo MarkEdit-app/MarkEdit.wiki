@@ -9,6 +9,14 @@ As a sandboxed app, MarkEdit cannot set itself as the default app to open Markdo
 
 <img width="372" alt="Making MarkEdit the Default" src="https://user-images.githubusercontent.com/6745066/216829538-c08db76b-7251-4347-9d77-3002a14110b9.png">
 
+## Inline Predictive Text
+
+MarkEdit perfectly supports [inline predictions](https://support.apple.com/guide/mac-help/mchlp2299/mac) in macOS Sonoma.
+
+<img width="240" alt="Inline Predictive Text" src="https://github.com/MarkEdit-app/MarkEdit/assets/6745066/7a8e8cdf-ed3c-49b1-ba21-60296d640813">
+
+In addition to that, you can press the right option key to accept the suggestion without **adding any punctuations**.
+
 ## Command-line Tool to Open Files
 
 MarkEdit doesn't have a built-in command-line tool, but you can open a file in terminal with just:
