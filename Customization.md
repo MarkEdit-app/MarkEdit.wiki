@@ -74,3 +74,19 @@ Note, you often need to use the [!important](https://developer.mozilla.org/en-US
 Please note that this is not intended to replace the theming system or extension system, and there are situations that this approach cannot help with.
 
 To keep the app simple, we are not going to add more themes or theming mechanisms, check out [#486](https://github.com/MarkEdit-app/MarkEdit/issues/486) to learn more.
+
+## Using Symbolic Links
+
+The customization files mentioned above can be symbolic linked. For example, you can create a symbolic link like this:
+
+```
+ln -s ~/Library/Mobile\ Documents/com~apple~CloudDocs/MarkEdit/editor.css ~/Library/Containers/app.cyan.markedit/Data/Documents/editor.css
+```
+
+In that case, these files can be synced across devices via iCloud. After creating the symbolic link, you will need to grant access to the folder, because MarkEdit is sandboxed and only has access to user selected folders:
+
+<img alt="Grant Folder Access" width="540" src="https://github.com/MarkEdit-app/MarkEdit/assets/6745066/914cd8bb-c2e9-44ba-b55b-61748d6389c4">
+
+It requires restarting the app to take effect, check out [#537](https://github.com/MarkEdit-app/MarkEdit/issues/537) for more details.
+
+> Note, you will have to use `ln -s`, creating an alias in Finder would not work the same way.
