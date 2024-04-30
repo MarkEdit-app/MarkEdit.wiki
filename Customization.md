@@ -87,6 +87,8 @@ In that case, these files can be synced across devices via iCloud. After creatin
 
 <img alt="Grant Folder Access" width="540" src="https://github.com/MarkEdit-app/MarkEdit/assets/6745066/914cd8bb-c2e9-44ba-b55b-61748d6389c4">
 
-It requires restarting the app to take effect, check out [#537](https://github.com/MarkEdit-app/MarkEdit/issues/537) for more details.
+Select the folder that contains the original file and restart the app to take effect. In our example, it should be the folder in the iCloud container.
+
+For more details, please check out [#537](https://github.com/MarkEdit-app/MarkEdit/issues/537).
 
 > Note, you will have to use `ln -s`, creating an alias in Finder would not work the same way.
