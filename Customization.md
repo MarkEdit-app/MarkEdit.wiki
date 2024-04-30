@@ -75,7 +75,7 @@ Please note that this is not intended to replace the theming system or extension
 
 To keep the app simple, we are not going to add more themes or theming mechanisms, check out [#486](https://github.com/MarkEdit-app/MarkEdit/issues/486) to learn more.
 
-## Using Symbolic Links
+## Leveraging Symbolic Links
 
 The customization files mentioned above can be symbolic linked. For example, you can create a symbolic link like this:
 
