@@ -85,7 +85,7 @@ ln -s ~/Library/Mobile\ Documents/com~apple~CloudDocs/MarkEdit/editor.css ~/Libr
 
 In that case, these files can be synced across devices via iCloud. After creating the symbolic link, you will need to grant access to the folder, because MarkEdit is sandboxed and only has access to user selected folders:
 
-<img alt="Grant Folder Access" width="540" src="https://github.com/MarkEdit-app/MarkEdit/assets/6745066/914cd8bb-c2e9-44ba-b55b-61748d6389c4">
+<img alt="Grant Folder Access" width="540" src="https://github.com/MarkEdit-app/MarkEdit/assets/6745066/b965d6b4-2315-416f-9156-43f8aa22549c">
 
 Select the folder that contains the original file and restart the app to take effect. In our example, it should be the folder in the iCloud container.
 
