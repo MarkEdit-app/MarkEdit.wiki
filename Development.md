@@ -41,6 +41,13 @@ MarkEditMac consists of several targets, here's an example of testing `MarkEditC
 xcodebuild test -project MarkEdit.xcodeproj -scheme MarkEditCoreTests -destination 'platform=macOS'
 ```
 
+## Updating Dependencies
+
+- NPM packages: `CoreEditor/package.json`
+- Other 3rd-party code: `CoreEditor/src/@vendor`
+- JavaScript libraries: `MarkEditMac/Modules/Sources/Previewer/Resources`
+- SwiftLint: `MarkEditTools/Plugins/SwiftLint`
+
 ## Notarization
 
 1. Archive and export a signed distribution (*.app), e.g., Developer ID distribution.
