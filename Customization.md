@@ -1,17 +1,22 @@
 ## Entries
 
-MarkEdit doesn't offer a UI entry for customizing the app, we use these files instead:
+MarkEdit relies on these files to customize some behaviors, including the editor and some advanced settings:
 
 ```
 ~/Library/Containers/app.cyan.markedit/Data/Documents/editor.css
 ~/Library/Containers/app.cyan.markedit/Data/Documents/editor.js
+~/Library/Containers/app.cyan.markedit/Data/Documents/settings.json
 ```
 
 You can add your own style sheets and JavaScript code to override appearance and behavior.
 
+These files live in the `Documents` folder of MarkEdit, you can also open the folder from the main menu:
+
+<img alt="Open Documents Folder" width="540" src="https://github.com/user-attachments/assets/3471c38c-bdd7-433f-919e-5741b5744f1c">
+
 Note they only affect the main app, the appearance and behavior of the [Quick Look extension](https://github.com/MarkEdit-app/MarkEdit/wiki/Manual#quick-look-extension) is not customizable.
 
-> After editing these files, restart the app to make them take effect. To debug customizations, right click the editor, select `Inspect Element` to show the web inspector (or press `Option-Command-I`).
+> After editing these files, restart the app to make them take effect. To debug editor customizations, right click the editor, select `Inspect Element` to show the web inspector (or press `Option-Command-I`).
 
 ## Examples
 
