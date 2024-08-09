@@ -18,7 +18,7 @@ Note they only affect the main app, the appearance and behavior of the [Quick Lo
 
 > After editing these files, restart the app to make them take effect. To debug editor customizations, right click the editor, select `Inspect Element` to show the web inspector (or press `Option-Command-I`).
 
-## Examples
+## Editor Appearance and Behavior
 
 To change the appearance, just open `editor.css` and put your custom style sheets there.
 
@@ -44,6 +44,64 @@ Similarly, `editor.js` is for customizing the behavior. There's `window.editor` 
 
 To leverage both files, here is also an advanced example showing us how to add a width guide to the editor: [#416](https://github.com/MarkEdit-app/MarkEdit/issues/416#issuecomment-1825766637).
 
+## Advanced Settings
+
+As [mentioned](https://github.com/MarkEdit-app/MarkEdit/wiki/Philosophy#keep-the-app-dead-simple-make-settings-minimum), we would like to keep settings clean, but we have noticed an increasing demand for more settings.
+
+The `settings.json` file was introduced for that purpose, these settings are for Pro users and are not visible in the Settings panel. For example:
+
+```json
+{
+  "editor.autoCharacterPairs" : true,
+  "editor.indentParagraphs" : false,
+  "general.mainWindowHotKey" : {
+    "key" : "M",
+    "modifiers" : [
+      "Shift",
+      "Command",
+      "Option"
+    ]
+  }
+}
+```
+
+All keys are optional, but the file must be a valid JSON format.
+
+### editor.autoCharacterPairs
+
+Whether to automatically wrap selections with characters like `[]`, `**`, etc.
+
+> If not provided, the default behavior is to wrap.
+
+### editor.indentParagraphs
+
+Whether to indent all paragraphs and blocks, similar to list items.
+
+> If not provided, the default behavior is not to do that.
+
+### general.mainWindowHotKey
+
+Define a hotkey to toggle the visibility of the main window. It must be in the following format (letter case matters):
+
+```json
+{
+  "key" : "M",
+  "modifiers" : [
+    "Shift",
+    "Command",
+    "Option"
+  ]
+}
+```
+
+For printable characters, use only their uppercase form. For example, `M`, `F`, `=`, `.`, etc.
+
+For non-printable characters, user their names. For example, `Tab`, `Return`, `F1` etc. (Check [here](https://github.com/MarkEdit-app/MarkEdit/blob/main/MarkEditMac/Sources/Main/AppHotKeys.swift#L144) for a list of all valid keys.)
+
+Valid modifiers are `Shift`, `Control`, `Command`, and `Option`; the order does not matter.
+
+> If not provided, the app will not register a global hotkey.
+
 ## References
 
 If you are new to front-end development, we recommend documentations from Mozilla: [CSS reference](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference) and [JavaScript reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference).
@@ -54,7 +112,7 @@ Since we use a CodeMirror editor, you can check out the [styling guide](https://
 
 Also, we enabled [classHighlighter](https://lezer.codemirror.net/docs/ref/#highlight.classHighlighter) to have stable classes for tokens, prefixed with `tok-`. Please check out the documentation to learn details.
 
-## Markdown Syntax Classes
+### Markdown Syntax Classes
 
 Markdown elements in MarkEdit generally have a class name with a `cm-md-` prefix. Here is a quick reference:
 
@@ -74,7 +132,7 @@ Markdown elements in MarkEdit generally have a class name with a `cm-md-` prefix
 
 Note, you often need to use the [!important](https://developer.mozilla.org/en-US/docs/Web/CSS/important) syntax to make sure your style sheets have higher priority than built-in ones (not always the case).
 
-## Theming Mechanisms
+### Theming Mechanisms
 
 Please note that this is not intended to replace the theming system or extension system, and there are situations that this approach cannot help with.
 
