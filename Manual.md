@@ -131,11 +131,12 @@ The Pandoc [default file](https://pandoc.org/MANUAL.html#defaults-files) is loca
 
 ## Customizing The Editor
 
-MarkEdit offers a "shy" way to keep the UI clean while leave an opportunity to let some users customize the app, relies on these two files:
+MarkEdit offers a "shy" way to keep the UI clean while leave an opportunity to let some users customize the app, relies on these files:
 
 ```
 ~/Library/Containers/app.cyan.markedit/Data/Documents/editor.css
 ~/Library/Containers/app.cyan.markedit/Data/Documents/editor.js
+~/Library/Containers/app.cyan.markedit/Data/Documents/settings.json
 ```
 
 For details, please check out [Customization](https://github.com/MarkEdit-app/MarkEdit/wiki/Customization).
