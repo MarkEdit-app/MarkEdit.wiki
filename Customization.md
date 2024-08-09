@@ -94,7 +94,7 @@ Define a hotkey to toggle the visibility of the main window. It must be in the f
 }
 ```
 
-For printable characters, use only their uppercase form. For example, `M`, `F`, `=`, `.`, etc.
+For printable characters, just use their uppercase form. For example, `M`, `F`, `=`, `.`, etc.
 
 For non-printable characters, user their names. For example, `Tab`, `Return`, `F1` etc. (Check [here](https://github.com/MarkEdit-app/MarkEdit/blob/main/MarkEditMac/Sources/Main/AppHotKeys.swift#L144) for a list of all valid keys.)
 
