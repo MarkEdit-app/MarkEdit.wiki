@@ -15,6 +15,12 @@ MarkEdit perfectly supports [inline predictions](https://support.apple.com/guide
 
 <img width="240" alt="Inline Predictive Text" src="https://github.com/MarkEdit-app/MarkEdit/assets/6745066/7a8e8cdf-ed3c-49b1-ba21-60296d640813">
 
+## Writing Tools
+
+MarkEdit also perfectly supports [Writing Tools](https://www.apple.com/apple-intelligence/) in macOS Sonoma.
+
+<img width="680" alt="Writing Tools" src="https://github.com/user-attachments/assets/2107517b-906e-4c4e-b3f0-039cc90da628">
+
 In addition to that, you can press the right option key to accept the suggestion without **adding any punctuations**.
 
 ## Command-line Tool to Open Files
@@ -118,6 +124,8 @@ Note that the Quick Look extension is intentionally kept simple, it is much smal
 Unfortunately, they are not offering a new solution to replace the existing SDK (we've sent feedback to double check with them), it is completely gone. We are sorry about that, but there is nothing developers can do.
 
 Please consider using [Grammarly for Mac](https://www.grammarly.com/desktop/mac) instead. It uses accessibility features to integrate into apps, and works pretty nicely with MarkEdit.
+
+> If you're using macOS Sequoia or higher, [Writing Tools](https://www.apple.com/apple-intelligence/) also has a great proofing tool.
 
 ## Pandoc
 
