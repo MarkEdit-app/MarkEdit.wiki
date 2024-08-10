@@ -19,7 +19,7 @@ In addition to that, you can press the right option key to accept the suggestion
 
 ## Writing Tools
 
-MarkEdit also perfectly supports [Writing Tools](https://www.apple.com/apple-intelligence/) in macOS Sonoma.
+MarkEdit also perfectly supports [Writing Tools](https://www.apple.com/apple-intelligence/) in macOS Sequoia.
 
 <img width="680" alt="Writing Tools" src="https://github.com/user-attachments/assets/2107517b-906e-4c4e-b3f0-039cc90da628">
 
