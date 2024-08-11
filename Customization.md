@@ -54,6 +54,7 @@ The `settings.json` file was introduced for that purpose, these settings are for
 {
   "editor.autoCharacterPairs" : true,
   "editor.indentParagraphs" : false,
+  "editor.writingToolsBehavior" : "complete",
   "general.mainWindowHotKey" : {
     "key" : "M",
     "modifiers" : [
@@ -78,6 +79,14 @@ Whether to automatically wrap selections with characters like `[]`, `**`, etc.
 Whether to indent all paragraphs and blocks, similar to list items.
 
 > If not provided, the default behavior is not to do that.
+
+### editor.writingToolsBehavior
+
+For macOS Sequoia and higher, controls the [Writing Tools](https://www.apple.com/apple-intelligence/) behavior.
+
+Possible values are: `complete` for an inline experience, `limited` for a panel experience, and `none` to opt it out.
+
+> If not provided, the default behavior respects the system decision.
 
 ### general.mainWindowHotKey
 
