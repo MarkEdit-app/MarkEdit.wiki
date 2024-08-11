@@ -48,7 +48,7 @@ To leverage both files, here is also an advanced example showing us how to add a
 
 As [mentioned](https://github.com/MarkEdit-app/MarkEdit/wiki/Philosophy#keep-the-app-dead-simple-make-settings-minimum), we would like to keep settings clean, but we have noticed an increasing demand for more settings.
 
-The `settings.json` file was introduced for that purpose, these settings are for Pro users and are not visible in the Settings panel. For example:
+The `~/Library/Containers/app.cyan.markedit/Data/Documents/settings.json` file was introduced for that purpose, these settings are for Pro users and are not visible in the Settings panel. For example:
 
 ```json
 {
