@@ -84,7 +84,7 @@ Whether to indent all paragraphs and blocks, similar to list items.
 
 For macOS Sequoia and higher, controls the [Writing Tools](https://www.apple.com/apple-intelligence/) behavior.
 
-Possible values are: `complete` for an inline experience, `limited` for a panel experience, and `none` to opt it out.
+Possible values are (letter case matters): `complete` for an inline experience, `limited` for a panel experience, and `none` to opt it out.
 
 > If not provided, the default behavior respects the system decision.
 
