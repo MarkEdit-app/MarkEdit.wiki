@@ -66,7 +66,16 @@ The `~/Library/Containers/app.cyan.markedit/Data/Documents/settings.json` file w
 }
 ```
 
-All keys are optional, but the file must be a valid JSON format.
+The file must be a valid JSON format and follow the spec strictly.
+
+Key values are all optional, but if they exist, they must follow the specification. Here are two examples of invalid key values in `settings.json`:
+
+```
+"editor.autoCharacterPairs" : 10    // The value type is not boolean
+"editor.doesNotExist" : true        // We don't have this option
+```
+
+Invalid key values will cause the entire `settings.json` file to be invalid.
 
 ### editor.autoCharacterPairs
 
