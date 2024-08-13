@@ -72,10 +72,10 @@ Key values are all optional, but if they exist, they must follow the specificati
 
 ```
 "editor.autoCharacterPairs" : 10    // The value type is not boolean
-"editor.doesNotExist" : true        // We don't have this option
+"editor.doesNotExist" : true        // The key does not exist
 ```
 
-Invalid key values will cause the entire `settings.json` file to be invalid.
+We don't like error-tolerant design, invalid key values will cause the entire `settings.json` file to be invalid.
 
 ### editor.autoCharacterPairs
 
