@@ -25,6 +25,10 @@ MarkEdit also perfectly supports [Writing Tools](https://www.apple.com/apple-int
 
 It is available on all ARM Macs (Apple Silicon), please check out documentations written by Apple to learn more.
 
+The system already offers several ways to show Writing Tools, you can also customize the toolbar like this:
+
+<img width="295" alt="Customized Toolbar" src="https://github.com/user-attachments/assets/86deaba5-0152-4df8-b3c7-1891e507f3af">
+
 ## Command-line Tool to Open Files
 
 MarkEdit doesn't have a built-in command-line tool, but you can open a file in terminal with just:
