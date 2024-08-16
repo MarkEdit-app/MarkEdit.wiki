@@ -23,7 +23,7 @@ MarkEdit also perfectly supports [Writing Tools](https://www.apple.com/apple-int
 
 <img width="680" alt="Writing Tools" src="https://github.com/user-attachments/assets/2107517b-906e-4c4e-b3f0-039cc90da628">
 
-The system already offers several ways to show Writing Tools, you can also customize the toolbar like this:
+The system already provides several ways to display the Writing Tool, and you can also customize the toolbar like this:
 
 <img width="295" alt="Customized Toolbar" src="https://github.com/user-attachments/assets/86deaba5-0152-4df8-b3c7-1891e507f3af">
 
