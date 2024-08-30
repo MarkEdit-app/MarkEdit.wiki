@@ -54,7 +54,7 @@ The `~/Library/Containers/app.cyan.markedit/Data/Documents/settings.json` file w
 {
   "editor.autoCharacterPairs" : true,
   "editor.indentParagraphs" : false,
-  "editor.writingToolsBehavior" : "limited",
+  "editor.writingToolsBehavior" : "complete",
   "general.mainWindowHotKey" : {
     "key" : "M",
     "modifiers" : [
