@@ -44,6 +44,15 @@ Similarly, `editor.js` is for customizing the behavior. There's `window.editor` 
 
 To leverage both files, here is also an advanced example showing us how to add a width guide to the editor: [#416](https://github.com/MarkEdit-app/MarkEdit/issues/416#issuecomment-1825766637).
 
+If you have lots of customizations and would like to manage them separately, there are now two folders:
+
+```
+~/Library/Containers/app.cyan.markedit/Data/Documents/styles
+~/Library/Containers/app.cyan.markedit/Data/Documents/scripts
+```
+
+Put your `.css` and `.js` files in there and you're done. Please note that the order of code injection is not guaranteed.
+
 ## Advanced Settings
 
 As [mentioned](https://github.com/MarkEdit-app/MarkEdit/wiki/Philosophy#keep-the-app-dead-simple-make-settings-minimum), we would like to keep settings clean, but we have noticed an increasing demand for more settings.
