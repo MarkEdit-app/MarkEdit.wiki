@@ -53,6 +53,14 @@ If you have lots of customizations and would like to manage them separately, the
 
 Put your `.css` and `.js` files in there and you're done. Please note that the order of code injection is not guaranteed.
 
+## MarkEdit-api
+
+Inspired by [#627](https://github.com/MarkEdit-app/MarkEdit/issues/627), MarkEdit now supports programmable interfaces as [MarkEdit-api](https://github.com/MarkEdit-app/MarkEdit-api).
+
+There is a global object called `MarkEdit` that offers many interfaces. You can take control of the editor by leveraging [CodeMirror extensions](https://codemirror.net/docs/extensions/).
+
+[Example (Markdown Table Editor)](https://github.com/MarkEdit-app/MarkEdit-mte).
+
 ## Advanced Settings
 
 As [mentioned](https://github.com/MarkEdit-app/MarkEdit/wiki/Philosophy#keep-the-app-dead-simple-make-settings-minimum), we would like to keep settings clean, but we have noticed an increasing demand for more settings.
