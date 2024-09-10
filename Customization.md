@@ -57,9 +57,26 @@ Put your `.css` and `.js` files in there and you're done. Please note that the o
 
 Inspired by [#627](https://github.com/MarkEdit-app/MarkEdit/issues/627), MarkEdit now supports programmable interfaces as [MarkEdit-api](https://github.com/MarkEdit-app/MarkEdit-api).
 
-There is a global object called `MarkEdit` that offers many interfaces. You can take control of the editor by leveraging [CodeMirror extensions](https://codemirror.net/docs/extensions/).
+There is a global object called `MarkEdit` that offers many interfaces:
 
-[Example (Markdown Table Editor)](https://github.com/MarkEdit-app/MarkEdit-mte).
+```ts
+interface MarkEdit {
+  // CodeMirror EditorView instance of the current editor.
+  editorView: EditorView;
+  // Convenient text editing interfaces.
+  editorAPI: TextEditable;
+  // Add an extension to MarkEdit.
+  addExtension: (extension: Extension) => void;
+  // CodeMirror modules used by MarkEdit.
+  codemirror: { view, state, language, commands, search };
+  // Lezer modules used by MarkEdit.
+  lezer: { common, highlight, lr },
+}
+```
+
+You can take control of the editor by leveraging [CodeMirror extensions](https://codemirror.net/docs/extensions/).
+
+For a complete example, refer to [Example (Markdown Table Editor)](https://github.com/MarkEdit-app/MarkEdit-mte).
 
 ## Advanced Settings
 
