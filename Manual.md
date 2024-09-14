@@ -165,10 +165,10 @@ Learn more: [Create keyboard shortcuts for apps on Mac](https://support.apple.co
 
 ## Resetting Preferences
 
-If you regret making setting changes and would like to go back to the initial state, simply just remove this file and restart the app:
+If you regret making setting changes and would like to go back to the initial state, simply run this command and restart the app:
 
 ```
-~/Library/Containers/app.cyan.markedit/Data/Library/Preferences/app.cyan.markedit.plist
+defaults delete app.cyan.markedit
 ```
 
 > This file will be recreated and other user data like documents won't be affected.
