@@ -11,7 +11,7 @@ As a sandboxed app, MarkEdit cannot set itself as the default app to open Markdo
 
 ## Inline Predictive Text
 
-MarkEdit perfectly supports [inline predictions](https://support.apple.com/guide/mac-help/mchlp2299/mac) in macOS Sonoma.
+MarkEdit perfectly supports [inline predictions](https://support.apple.com/guide/mac-help/mchlp2299/mac) on macOS Sonoma.
 
 <img width="240" alt="Inline Predictive Text" src="https://github.com/MarkEdit-app/MarkEdit/assets/6745066/7a8e8cdf-ed3c-49b1-ba21-60296d640813">
 
@@ -19,7 +19,7 @@ In addition to that, you can press the right option key to accept the suggestion
 
 ## Writing Tools
 
-MarkEdit also perfectly supports [Writing Tools](https://www.apple.com/apple-intelligence/) in macOS Sequoia.
+MarkEdit also perfectly supports [Writing Tools](https://www.apple.com/apple-intelligence/) on macOS Sequoia.
 
 <img width="680" alt="Writing Tools" src="https://github.com/user-attachments/assets/2107517b-906e-4c4e-b3f0-039cc90da628">
 
