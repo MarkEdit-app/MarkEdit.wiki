@@ -12,7 +12,7 @@ You can add your own style sheets and JavaScript code to override appearance and
 
 These files live in the `Documents` folder of MarkEdit, you can also open the folder from the main menu:
 
-<img alt="Open Documents Folder" width="540" src="https://github.com/user-attachments/assets/3471c38c-bdd7-433f-919e-5741b5744f1c">
+<img alt="Open Documents Folder" width="510" src="https://github.com/user-attachments/assets/4d0b0621-355f-469b-b5b5-2a9c23721444">
 
 Note they only affect the main app, the appearance and behavior of the [Quick Look extension](https://github.com/MarkEdit-app/MarkEdit/wiki/Manual#quick-look-extension) is not customizable.
 
@@ -200,7 +200,7 @@ ln -s ~/Library/Mobile\ Documents/com~apple~CloudDocs/MarkEdit/editor.css ~/Libr
 
 In that case, these files can be synced across devices via iCloud. After creating the symbolic link, you will need to grant access to the folder, because MarkEdit is sandboxed and only has access to user selected folders:
 
-<img alt="Grant Folder Access" width="540" src="https://github.com/MarkEdit-app/MarkEdit/assets/6745066/b965d6b4-2315-416f-9156-43f8aa22549c">
+<img alt="Grant Folder Access" width="510" src="https://github.com/user-attachments/assets/4ad9ffbb-d346-4d5d-b257-cd13657365fd">
 
 Select the folder that contains the original file and restart the app to take effect. In our example, it should be the folder in the iCloud container.
 
