@@ -123,16 +123,6 @@ Note that the Quick Look extension is intentionally kept simple, it is much smal
 
 > It may not work in some cases, check [#448](https://github.com/MarkEdit-app/MarkEdit/issues/448) for details.
 
-## Grammarly
-
-**MarkEdit had built-in Grammarly support until July 2023, when Grammarly decided to [discontinue their SDK for developers](https://developer.grammarly.com/sdk-deprecation).**
-
-Unfortunately, they are not offering a new solution to replace the existing SDK (we've sent feedback to double check with them), it is completely gone. We are sorry about that, but there is nothing developers can do.
-
-Please consider using [Grammarly for Mac](https://www.grammarly.com/desktop/mac) instead. It uses accessibility features to integrate into apps, and works pretty nicely with MarkEdit.
-
-> If you're using macOS Sequoia or higher, [Writing Tools](https://www.apple.com/apple-intelligence/) also has a great proofing tool.
-
 ## Pandoc
 
 MarkEdit doesn't support exporting Markdown files to other formats, such as PDF or Microsoft Word. Instead, you can copy `Pandoc` commands in MarkEdit, and paste them into `Terminal` in order to execute.
