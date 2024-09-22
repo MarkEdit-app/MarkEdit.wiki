@@ -50,16 +50,6 @@ This is something we usually don't get from native macOS apps, because of the di
 
 Commands built for Markdown are all multi-caret aware, they handle multiple carets and ranges perfectly.
 
-## Built-in Grammarly Integration
-
-~Other than the default text checker for native macOS app, MarkEdit has also integrated [Grammarly.com](http://grammarly.com/) for proofing, you can even sign in to your account to use premium features.~
-
-~> It's built on top of the Grammarly official SDK, you communicate with their server directly.~
-
-**Updated: [Grammarly retired their SDK for developers](https://developer.grammarly.com/sdk-deprecation), we are sorry about that but there is nothing developers can do.**
-
-As an alternative, please use [Grammarly for Mac](https://www.grammarly.com/desktop/mac) going forward. It uses accessibility features to integrate into apps and works fine with MarkEdit.
-
 ## Accessible
 
 We believe that a great product should be accessible to all, and we do our best to make that happen. Feel free to open an issue whenever you discover an accessibility bug, this is always a priority for us to improve.
@@ -67,6 +57,8 @@ We believe that a great product should be accessible to all, and we do our best 
 ## Extensible
 
 As MarkEdit embraces macOS native app conventions, we support [system services](https://support.apple.com/en-sg/guide/mac-help/mchlp1012/mac) fully, which brings lots of possibilities.
+
+With the [v1.19.0](https://github.com/MarkEdit-app/MarkEdit/releases/tag/v1.19.0) release, we introduced [MarkEdit-api](https://github.com/MarkEdit-app/MarkEdit-api), taking extensibility to the next level.
 
 In addition to that, you can create your own Shortcuts to manipulate text, as explained in [Text Processing](https://github.com/MarkEdit-app/MarkEdit/wiki/Text-Processing).
 
