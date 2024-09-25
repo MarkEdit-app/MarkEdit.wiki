@@ -66,6 +66,15 @@ As a prerequisite, we need to config the credentials with `xcrun notarytool stor
 
 For more information, see [Customizing the notarization workflow](https://developer.apple.com/documentation/security/notarizing_macos_software_before_distribution/customizing_the_notarization_workflow).
 
+## GitHub Release Checklist
+
+- [ ] Bump [version number](https://github.com/MarkEdit-app/MarkEdit/blob/main/Build.xcconfig) to something like `1.20.0`
+- [ ] Tag the main branch with name `v1.20.0` (w/ `v`)
+- [ ] Name the release `1.20.0` (w/o `v`)
+- [ ] Upload `MarkEdit-1.20.0.dmg` and `ReleaseInfo.json` to assets
+- [ ] Provide a concise description, avoid using bullets
+- [ ] Publish and test upgrading from an old build
+
 ## Submitting Cask Updates
 
 ```
