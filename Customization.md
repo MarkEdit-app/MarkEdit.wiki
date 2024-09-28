@@ -89,6 +89,7 @@ The `~/Library/Containers/app.cyan.markedit/Data/Documents/settings.json` file w
   "editor.autoCharacterPairs" : true,
   "editor.indentParagraphs" : false,
   "editor.writingToolsBehavior" : "complete",
+  "editor.headerFontSizeDiffs" : [5, 3, 1],
   "general.mainWindowHotKey" : {
     "key" : "M",
     "modifiers" : [
@@ -130,6 +131,12 @@ For macOS Sequoia and higher, controls the [Writing Tools](https://www.apple.com
 Possible values are (letter case matters): `complete` for an inline experience, `limited` for a panel experience, and `none` to opt it out.
 
 > If not provided, the default behavior respects the system decision.
+
+### editor.headerFontSizeDiffs
+
+An array of numbers to dynamically increase the font size of headers (from heading 1 to heading 6).
+
+> If not provided, the default values are [5, 3, 1]. For example, if the body text is 15px, heading 1 will be 20px.
 
 ### general.mainWindowHotKey
 
