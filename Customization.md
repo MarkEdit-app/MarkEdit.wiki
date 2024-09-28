@@ -25,7 +25,7 @@ To change the appearance, just open `editor.css` and put your custom style sheet
 For example, this style sheet enables "readable width" for the editor, it looks nicer when you prefer to edit files in full screen.
 
 ```css
-.cm-line {
+.cm-content {
   margin: 0 auto !important;
   max-width: 800px !important;
 }
