@@ -200,11 +200,21 @@ Markdown elements in MarkEdit generally have a class name with a `cm-md-` prefix
 
 Note, you often need to use the [!important](https://developer.mozilla.org/en-US/docs/Web/CSS/important) syntax to make sure your style sheets have higher priority than built-in ones (not always the case).
 
+For example, to customize the font used for code blocks:
+
+```css
+.cm-md-codeBlock, .cm-md-codeBlock * {
+  font-family: Menlo !important;
+}
+```
+
 ### Theming Mechanisms
 
 Please note that this is not intended to replace the theming system or extension system, and there are situations that this approach cannot help with.
 
 To keep the app simple, we are not going to add more themes or theming mechanisms, check out [#486](https://github.com/MarkEdit-app/MarkEdit/issues/486) to learn more.
+
+> If you really want to build your own themes, the best way to do it is to rely on [markedit-api](https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#markedit-api).
 
 ## Leveraging Symbolic Links
 
