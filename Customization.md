@@ -123,7 +123,7 @@ Whether to automatically wrap selections with characters like `[]`, `**`, etc.
 
 Basically "Ask to keep changes when closing documents" in system settings, except that this is for MarkEdit only.
 
-> If not provided, the default behavior is to save changes automatically.
+> If not provided, the default behavior respects the system decision.
 
 ### editor.indentBehavior
 
