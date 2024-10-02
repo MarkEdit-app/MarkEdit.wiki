@@ -106,8 +106,8 @@ The file must be a valid JSON format and follow the spec strictly.
 Key values are all optional, but if they exist, they must follow the specification. Here are two examples of invalid key values in `settings.json`:
 
 ```
-"editor.autoCharacterPairs" : 10    // The value type is not boolean
-"editor.indentBehavior" : "none"    // The value is not recognized
+"editor.autoCharacterPairs" : "yes" // The value type is not boolean
+"editor.indentBehavior" : "all"     // The value is not recognized
 ```
 
 We don't like error-tolerant design, invalid key values will cause the entire `settings.json` file to be invalid.
