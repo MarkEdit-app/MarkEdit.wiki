@@ -130,7 +130,7 @@ Possible values are (letter case matters): `paragraph` to indent all paragraphs,
 
 For macOS Sequoia and higher, controls the [Writing Tools](https://www.apple.com/apple-intelligence/) behavior.
 
-Possible values are (letter case matters): `complete` for an inline experience, `limited` for a panel experience, and `never` to opt it out.
+Possible values are (letter case matters): `complete` for an inline experience, `limited` for a panel experience, and `none` to opt it out.
 
 > If not provided, the default behavior respects the system decision.
 
