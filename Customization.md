@@ -87,7 +87,7 @@ The `~/Library/Containers/app.cyan.markedit/Data/Documents/settings.json` file w
 ```json
 {
   "editor.autoCharacterPairs" : true,
-  "editor.indentParagraphs" : false,
+  "editor.indentBehavior" : "never",
   "editor.writingToolsBehavior" : "limited",
   "editor.headerFontSizeDiffs" : [5, 3, 1],
   "general.mainWindowHotKey" : {
@@ -118,9 +118,11 @@ Whether to automatically wrap selections with characters like `[]`, `**`, etc.
 
 > If not provided, the default behavior is to wrap.
 
-### editor.indentParagraphs
+### editor.indentBehavior
 
-Whether to indent all paragraphs and blocks, similar to list items.
+Whether to indent paragraphs or lines, similar to list items.
+
+Possible values are (letter case matters): `paragraph` to indent all paragraphs, `line` to indent all lines, and `never` to opt it out.
 
 > If not provided, the default behavior is not to do that.
 
@@ -128,7 +130,7 @@ Whether to indent all paragraphs and blocks, similar to list items.
 
 For macOS Sequoia and higher, controls the [Writing Tools](https://www.apple.com/apple-intelligence/) behavior.
 
-Possible values are (letter case matters): `complete` for an inline experience, `limited` for a panel experience, and `none` to opt it out.
+Possible values are (letter case matters): `complete` for an inline experience, `limited` for a panel experience, and `never` to opt it out.
 
 > If not provided, the default behavior respects the system decision.
 
