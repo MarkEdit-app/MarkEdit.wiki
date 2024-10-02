@@ -87,6 +87,7 @@ The `~/Library/Containers/app.cyan.markedit/Data/Documents/settings.json` file w
 ```json
 {
   "editor.autoCharacterPairs" : true,
+  "editor.closeAlwaysConfirmsChanges" : true,
   "editor.indentBehavior" : "never",
   "editor.writingToolsBehavior" : "limited",
   "editor.headerFontSizeDiffs" : [5, 3, 1],
@@ -117,6 +118,12 @@ We don't like error-tolerant design, invalid key values will cause the entire `s
 Whether to automatically wrap selections with characters like `[]`, `**`, etc.
 
 > If not provided, the default behavior is to wrap.
+
+### editor.closeAlwaysConfirmsChanges
+
+Basically "Ask to keep changes when closing documents" in system settings, except that this is for MarkEdit only.
+
+> If not provided, the default behavior is to save changes automatically.
 
 ### editor.indentBehavior
 
