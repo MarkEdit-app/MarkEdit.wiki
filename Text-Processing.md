@@ -1,6 +1,6 @@
 ## Using System Services
 
-As a native macOS app, MarkEdit works with system services seamlessly, please check out the official [user manual](https://support.apple.com/en-sg/guide/mac-help/mchlp1012/mac) from Apple. If you're already familiar with similar workflows in `TextEdit`, there's no difference.
+As a native macOS app, MarkEdit works with system services seamlessly, please check out the official [user manual](https://support.apple.com/en/guide/mac-help/mchlp1012/mac) from Apple. If you're already familiar with similar workflows in `TextEdit`, there's no difference.
 
 Note that, this also means that what we learned from this page works for all decent text editing apps on macOS.
 
