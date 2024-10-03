@@ -6,7 +6,7 @@ Note that, this also means that what we learned from this page works for all dec
 
 ## Leveraging Shortcuts
 
-Here we are introducing how could we add services easily by leveraging the [Shortcuts](https://support.apple.com/en-sg/guide/shortcuts-mac/apdf22b0444c/mac) app, taking changing text to upper case as an example:
+Here we are introducing how could we add services easily by leveraging the [Shortcuts](https://support.apple.com/en/guide/shortcuts-mac/apdf22b0444c/mac) app, taking changing text to upper case as an example:
 
 <img width="862" alt="Shortcuts" src="https://user-images.githubusercontent.com/6745066/224064280-826639a7-93ce-43fe-9711-115e8dc94fc4.png">
 
