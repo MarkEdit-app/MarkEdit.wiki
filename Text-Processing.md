@@ -48,7 +48,7 @@ In addition to standard [Web APIs](https://developer.mozilla.org/en-US/docs/Web/
 
 As mentioned above, Shortcuts can do lots of things magically, so why not integrate it with some nice [openai](https://openai.com/) APIs to build an AI assistant?
 
-You're the lucky one! The community has built some great ones, such as `Summarize`, `Improve readability`, `Translate`, you can learn more from this post: [How to use Apple Shortcuts to integrate GPT-3 in macOS and iOS](https://www.innoq.com/en/blog/openai-gpt-3-on-macos-ios-apple-shortcuts/).
+You're the lucky one! The community has built some great ones, such as `Summarize`, `Improve readability`, `Translate`, you can learn more from this post: [How to use Apple Shortcuts to integrate GPT-4o in macOS and iOS](https://www.innoq.com/en/blog/2023/03/openai-gpt-on-macos-ios-apple-shortcuts/).
 
 > Please check the Shortcuts before running, as they send requests to a server, which may cause potential privacy issues.
 
