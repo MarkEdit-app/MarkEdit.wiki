@@ -1,3 +1,5 @@
+> This page is for those looking to customize the appearance and behavior of MarkEdit (as a user). To make changes to MarkEdit (as a developer), refer to [Development Guide](https://github.com/MarkEdit-app/MarkEdit/wiki/Development).
+
 ## Entries
 
 MarkEdit relies on these files to customize some behaviors, including the editor and some advanced settings:
