@@ -1,4 +1,4 @@
-> This page is for those looking to make changes to MarkEdit. To customize its appearance and behavior with your own scripts and style sheets, refer to [Customization Guide](https://github.com/MarkEdit-app/MarkEdit/wiki/Customization).
+> This page is for those looking to make changes to MarkEdit (as a developer). To customize its appearance and behavior with your own scripts and style sheets (as a user), refer to [Customization Guide](https://github.com/MarkEdit-app/MarkEdit/wiki/Customization).
 
 ## Building MarkEdit
 
