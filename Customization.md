@@ -89,10 +89,11 @@ The `~/Library/Containers/app.cyan.markedit/Data/Documents/settings.json` file w
 ```json
 {
   "editor.autoCharacterPairs" : true,
-  "editor.closeAlwaysConfirmsChanges" : true,
+  "editor.closeAlwaysConfirmsChanges" : false,
   "editor.indentBehavior" : "never",
   "editor.writingToolsBehavior" : "limited",
   "editor.headerFontSizeDiffs" : [5, 3, 1],
+  "general.bypassCorsRestrictions" : false,
   "general.mainWindowHotKey" : {
     "key" : "M",
     "modifiers" : [
@@ -148,6 +149,12 @@ Possible values are (letter case matters): `complete` for an inline experience, 
 An array of numbers to dynamically increase the font size of headers (from heading 1 to heading 6).
 
 > If not provided, the default values are [5, 3, 1]. For example, if the body text is 15px, heading 1 will be 20px.
+
+### general.bypassCorsRestrictions
+
+Whether to bypass [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS) restrictions and allow [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API) to work with any URL.
+
+> If not provided, CORS restrictions will be enforced.
 
 ### general.mainWindowHotKey
 
