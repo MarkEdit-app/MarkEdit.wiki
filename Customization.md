@@ -59,7 +59,7 @@ Put your `.css` and `.js` files in there and you're done. Please note that the o
 
 Inspired by [#627](https://github.com/MarkEdit-app/MarkEdit/issues/627), MarkEdit now supports programmable interfaces as [MarkEdit-api](https://github.com/MarkEdit-app/MarkEdit-api).
 
-There is a global object called `MarkEdit` that offers many interfaces:
+There is a global object called `MarkEdit` that offers many interfaces, here are some of them:
 
 ```ts
 interface MarkEdit {
@@ -73,6 +73,7 @@ interface MarkEdit {
   codemirror: { view, state, language, commands, search };
   // Lezer modules used by MarkEdit.
   lezer: { common, highlight, lr },
+  // ...
 }
 ```
 
