@@ -79,6 +79,8 @@ For more information, see [Customizing the notarization workflow](https://develo
 
 ## Submitting Cask Updates
 
+(no longer needed as markedit is now [auto-bumped](https://github.com/cyanzhong/homebrew-cask/blob/master/.github/autobump.txt))
+
 ```
 brew bump-cask-pr markedit --version <version>
 ```
