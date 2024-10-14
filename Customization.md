@@ -94,6 +94,8 @@ The `~/Library/Containers/app.cyan.markedit/Data/Documents/settings.json` file w
   "editor.indentBehavior" : "never",
   "editor.writingToolsBehavior" : "limited",
   "editor.headerFontSizeDiffs" : [5, 3, 1],
+  "general.defaultOpenDirectory" : "~/Downloads",
+  "general.defaultSaveDirectory" : "~/Desktop",
   "general.disableCorsRestrictions" : false,
   "general.mainWindowHotKey" : {
     "key" : "M",
@@ -150,6 +152,18 @@ Possible values are (letter case matters): `complete` for an inline experience, 
 An array of numbers to dynamically increase the font size of headers (from heading 1 to heading 6).
 
 > If not provided, the default values are [5, 3, 1]. For example, if the body text is 15px, heading 1 will be 20px.
+
+### general.defaultOpenDirectory
+
+The default directory for opening files. For example, always open files from `~/Downloads`.
+
+> If not provided, the default behavior is to use the last accessed directory.
+
+### general.defaultSaveDirectory
+
+The default directory for saving files. For example, always open files from `~/Desktop`.
+
+> If not provided, the default behavior is to use the last accessed directory.
 
 ### general.disableCorsRestrictions
 
