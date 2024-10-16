@@ -260,6 +260,6 @@ To revoke granted folder access, open the Terminal app and run:
 defaults delete app.cyan.markedit general.granted-folder-bookmark
 ```
 
-> Note, you will have to use `ln -s`, creating an alias in Finder would not work the same way.
-
 For more details, please check out [#537](https://github.com/MarkEdit-app/MarkEdit/issues/537).
+
+> Note, you will have to use `ln -s`, creating an alias in Finder would not work the same way.
