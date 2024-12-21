@@ -46,7 +46,7 @@ We know CodeMirror (the underlying text edit component we use) supports RTL, but
 
 ## Last But Not Least
 
-The code of MarkEdit is free to use anywhere, in any form, with or without modifications, you don't need to let us know but we appreciate it if you could also contribute back to the community. For example, it wouldn't be appropriate to release this app on the App Store for $1.99 without adding any real value, see [#790](https://github.com/MarkEdit-app/MarkEdit/issues/790).
+The code of MarkEdit is free to (**non-commercially**) use anywhere, in any form, with or without modifications, you don't need to let us know but we appreciate it if you could also contribute back to the community. For example, it wouldn't be appropriate to release this app on the App Store for $1.99 without adding any real value, see [#790](https://github.com/MarkEdit-app/MarkEdit/issues/790).
 
 Hope you find this project useful and find your inner peace.
 
