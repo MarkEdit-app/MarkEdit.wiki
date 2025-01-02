@@ -1,0 +1,11 @@
+## List of Extensions
+
+- [MarkEdit-vim](https://github.com/MarkEdit-app/MarkEdit-vim) Vim Keybindings for MarkEdit.
+- [MarkEdit-natural-scrolling](https://github.com/MarkEdit-app/MarkEdit-natural-scrolling) Enable natural scrolling for MarkEdit.
+- [MarkEdit-mte](https://github.com/MarkEdit-app/MarkEdit-mte) Markdown Table Editor for MarkEdit.
+- [MarkEdit-lang-vue](https://github.com/MarkEdit-app/MarkEdit-lang-vue) Vue Language Package for MarkEdit.
+- [MarkEdit-highlight](https://github.com/MarkEdit-app/MarkEdit-highlight) Text Highlight for MarkEdit.
+- [MarkEdit-devtools](https://github.com/MarkEdit-app/MarkEdit-devtools) Dev Tools for MarkEdit.
+- [MarkEdit-prettier](https://github.com/MarkEdit-app/MarkEdit-prettier) Prettier for MarkEdit.
+
+> Learn more at: https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#markedit-api.
