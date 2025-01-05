@@ -94,6 +94,7 @@ The `~/Library/Containers/app.cyan.markedit/Data/Documents/settings.json` file w
   "editor.indentBehavior" : "never",
   "editor.writingToolsBehavior" : "limited",
   "editor.headerFontSizeDiffs" : [5, 3, 1],
+  "general.checksForUpdates" : true,
   "general.defaultOpenDirectory" : "~/Downloads",
   "general.defaultSaveDirectory" : "~/Desktop",
   "general.disableCorsRestrictions" : false,
@@ -152,6 +153,12 @@ Possible values are (letter case matters): `complete` for an inline experience, 
 An array of numbers to dynamically increase the font size of headers (from heading 1 to heading 6).
 
 > If not provided, the default values are [5, 3, 1]. For example, if the body text is 15px, heading 1 will be 20px.
+
+### general.checksForUpdates
+
+Whether to check for updates, set to `false` to disable automatic updates.
+
+> If not provided, the app checks for updates automatically.
 
 ### general.defaultOpenDirectory
 
