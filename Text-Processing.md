@@ -4,6 +4,18 @@ As a native macOS app, MarkEdit works with system services seamlessly, please ch
 
 Note that, this also means that what we learned from this page works for all decent text editing apps on macOS.
 
+## Using URL Schemes
+
+You can open MarkEdit from other apps using the url scheme `markedit://`.
+
+To create new files, set parameters like this:
+
+```
+markedit://new-file?filename=[filename]&initial-content=[initial-content]
+```
+
+Both `filename` and `initial-content` are optional, they must be properly url encoded.
+
 ## Leveraging Shortcuts
 
 Here we are introducing how could we add services easily by leveraging the [Shortcuts](https://support.apple.com/en/guide/shortcuts-mac/apdf22b0444c/mac) app, taking changing text to upper case as an example:
