@@ -16,6 +16,12 @@ markedit://new-file?filename=[filename]&initial-content=[initial-content]
 
 Both `filename` and `initial-content` are optional, they must be properly url encoded.
 
+To bring up the open panel, use:
+
+```
+markedit://open
+```
+
 ## Leveraging Shortcuts
 
 Here we are introducing how could we add services easily by leveraging the [Shortcuts](https://support.apple.com/en/guide/shortcuts-mac/apdf22b0444c/mac) app, taking changing text to upper case as an example:
