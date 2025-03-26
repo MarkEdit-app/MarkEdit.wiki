@@ -94,6 +94,8 @@ The `~/Library/Containers/app.cyan.markedit/Data/Documents/settings.json` file w
   "editor.indentBehavior" : "never",
   "editor.writingToolsBehavior" : "limited",
   "editor.headerFontSizeDiffs" : [5, 3, 1],
+  "editor.visibleWhitespaceCharacter" : "·‌",
+  "editor.visibleLineBreakCharacter" : "¬",
   "general.checksForUpdates" : true,
   "general.defaultOpenDirectory" : "~/Downloads",
   "general.defaultSaveDirectory" : "~/Desktop",
@@ -153,6 +155,18 @@ Possible values are (letter case matters): `complete` for an inline experience, 
 An array of numbers to dynamically increase the font size of headers (from heading 1 to heading 6).
 
 > If not provided, the default values are [5, 3, 1]. For example, if the body text is 15px, heading 1 will be 20px.
+
+## editor.visibleWhitespaceCharacter
+
+Character used to render whitespaces, takes effect only when "Render Invisibles" is enabled.
+
+> If not provided, `·` is used. To hide them, use an empty string.
+
+## editor.visibleLineBreakCharacter
+
+Character used to render line breaks, takes effect only when "Render Invisibles" is enabled.
+
+> If not provided, `¬` is used. To hide them, use an empty string.
 
 ### general.checksForUpdates
 
