@@ -90,6 +90,7 @@ The `~/Library/Containers/app.cyan.markedit/Data/Documents/settings.json` file w
 ```json
 {
   "editor.autoCharacterPairs" : true,
+  "editor.autoSaveWhenIdle" : false,
   "editor.closeAlwaysConfirmsChanges" : false,
   "editor.indentBehavior" : "never",
   "editor.writingToolsBehavior" : "limited",
@@ -127,6 +128,16 @@ We don't like error-tolerant design, invalid key values will cause the entire `s
 Whether to automatically wrap selections with characters like `[]`, `**`, etc.
 
 > If not provided, the default behavior is to wrap.
+
+### editor.autoSaveWhenIdle
+
+Whether to save changes explicitly after stop typing for a while.
+
+When enabled, the editor does not show an "Edited" label after making changes.
+
+This feature requires `editor.closeAlwaysConfirmsChanges` to be disabled.
+
+> If not provided, the default behavior is not to do that.
 
 ### editor.closeAlwaysConfirmsChanges
 
