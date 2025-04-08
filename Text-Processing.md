@@ -34,7 +34,7 @@ This example is extremely simple, the "processing" part is just converting the i
 
 > Note that, you can trigger the Shortcuts from both the contextual menu with text selections, and from the main menu without text selections.
 
-## MarkEdit Actions
+### MarkEdit Actions
 
 Shortcuts has tons of built-in actions, and it allows third-party apps like MarkEdit to create their own actions, we have done that.
 
@@ -50,7 +50,7 @@ MarkEdit has a few actions built in, you can also implement `Send to MarkEdit` e
 
 > Requires macOS 13 or above as this feature uses the latest [App Intents](https://developer.apple.com/documentation/appintents) framework.
 
-## Evaluating JavaScript
+### Evaluating JavaScript
 
 Similar to the way we [customize the editor](https://github.com/MarkEdit-app/MarkEdit/wiki/Manual#customizing-the-editor), we can also evaluate JavaScript on the current document and get the result, by using the advanced `Evaluate JavaScript` action.
 
@@ -62,13 +62,41 @@ In addition to standard [Web APIs](https://developer.mozilla.org/en-US/docs/Web/
 
 > To leverage techniques mentioned in this section, we assume you have basic understanding of frontend development. Please [open issues](https://github.com/MarkEdit-app/MarkEdit/issues/new/choose) if you run into errors or have suggestions.
 
-## Building Your AI Assistant
+### Building Your AI Assistant
 
 As mentioned above, Shortcuts can do lots of things magically, so why not integrate it with some nice [openai](https://openai.com/) APIs to build an AI assistant?
 
 You're the lucky one! The community has built some great ones, such as `Summarize`, `Improve readability`, `Translate`, you can learn more from this post: [How to use Apple Shortcuts to integrate GPT-4o in macOS and iOS](https://www.innoq.com/en/blog/2023/03/openai-gpt-on-macos-ios-apple-shortcuts/).
 
 > Please check the Shortcuts before running, as they send requests to a server, which may cause potential privacy issues.
+
+## Leveraging AppleScript
+
+In MarkEdit [v1.23.0](https://github.com/MarkEdit-app/MarkEdit/releases/tag/v1.23.0), we added AppleScript support to the app, see discussions in [#854](https://github.com/MarkEdit-app/MarkEdit/issues/854), here is an example:
+
+```scpt
+tell application "MarkEdit"
+  -- Getting the full content
+  set full_content to source of document 1
+  display dialog full_content
+
+  -- Getting the selected text
+  set selected_text to selection of document 1
+  display dialog selected_text
+
+  -- Replacing the selection
+  set selection of document 1 to "Bazinga!"
+
+  -- Creating a new document
+  set new_document to make new document with properties {name:"New File.md"}
+
+  -- Modifying the document we just created
+  delay 0.5
+  set source of new_document to "Hello, World!"
+end tell
+```
+
+> For more examples, learn from [the PR](https://github.com/MarkEdit-app/MarkEdit/pull/867) and [this gist](https://gist.github.com/SKaplanOfficial/9637cd69e2b21b1749521aafa1f71c95).
 
 ## Wrapping Up
 
