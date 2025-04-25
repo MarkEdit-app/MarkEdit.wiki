@@ -97,6 +97,10 @@ The `~/Library/Containers/app.cyan.markedit/Data/Documents/settings.json` file w
   "editor.headerFontSizeDiffs" : [5, 3, 1],
   "editor.visibleWhitespaceCharacter" : "·‌",
   "editor.visibleLineBreakCharacter" : "¬",
+  "editor.searchNormalizers" : {
+    "[‘’]" : "'",
+    "[“”]" : "\""
+  },
   "general.checksForUpdates" : true,
   "general.defaultOpenDirectory" : "~/Downloads",
   "general.defaultSaveDirectory" : "~/Desktop",
@@ -178,6 +182,21 @@ Character used to render whitespaces, takes effect only when "Render Invisibles"
 Character used to render line breaks, takes effect only when "Render Invisibles" is enabled.
 
 > If not provided, `¬` is used. To hide them, use an empty string.
+
+## editor.searchNormalizers
+
+A key-value map to provide normalizers for search queries, use a regex pattern as the key and the replacement string as the value.
+
+For example, you can use the below configuration to ignore the difference between curly quotes and straight quotes:
+
+```json
+{
+  "[‘’]" : "'",
+  "[“”]" : "\""
+}
+```
+
+> If not provided, the default value is empty.
 
 ### general.checksForUpdates
 
