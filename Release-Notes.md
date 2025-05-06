@@ -1,4 +1,4 @@
-## [v1.23.0](https://github.com/MarkEdit-app/MarkEdit/releases/tag/v1.23.0) Full Release Notes
+## [v1.23.0](https://github.com/MarkEdit-app/MarkEdit/releases/tag/v1.23.0) Release Notes
 
 ### New Features
 
