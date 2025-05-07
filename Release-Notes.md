@@ -9,7 +9,7 @@
 
 ### Improvements
 
-- **Auto Save Behavior**: Enhanced auto-save functionality and added the [editor.autoSaveWhenIdle](https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#editorautosavewhenidle) option.
+- **Auto Save Behavior**: Enhanced auto-save functionality by adding the [editor.autoSaveWhenIdle](https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#editorautosavewhenidle) option.
 - **Line Break Rendering**: Added support for rendering line breaks, with [configuration](https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#editorvisiblelinebreakcharacter) to customize the character.
 - **Statistics Behavior**: Added support for [comment parsing](https://github.com/MarkEdit-app/MarkEdit/issues/883) and showing [selection and full document](https://github.com/MarkEdit-app/MarkEdit/pull/896) at the same time.
 - **Xcode Dark Theme**: Refined the Xcode dark theme for better readability and user experience.
