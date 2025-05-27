@@ -1,5 +1,6 @@
 ## List of Extensions
 
+- [MarkEdit-preview](https://github.com/MarkEdit-app/MarkEdit-preview) HTML preview for MarkEdit.
 - [MarkEdit-vim](https://github.com/MarkEdit-app/MarkEdit-vim) Vim Keybindings for MarkEdit.
 - [MarkEdit-natural-scrolling](https://github.com/MarkEdit-app/MarkEdit-natural-scrolling) Enable natural scrolling for MarkEdit.
 - [MarkEdit-mte](https://github.com/MarkEdit-app/MarkEdit-mte) Markdown Table Editor for MarkEdit.
