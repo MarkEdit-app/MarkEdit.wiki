@@ -316,3 +316,5 @@ To revoke granted folder access, open the Terminal app and run:
 ```
 defaults delete app.cyan.markedit general.granted-folder-bookmark
 ```
+
+> The entry can also be found from the "File" menu.
