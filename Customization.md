@@ -299,18 +299,20 @@ The customization files mentioned above can be symbolic linked. For example, you
 ln -s ~/Library/Mobile\ Documents/com~apple~CloudDocs/MarkEdit/editor.css ~/Library/Containers/app.cyan.markedit/Data/Documents/editor.css
 ```
 
-In that case, these files can be synced across devices via iCloud. After creating the symbolic link, you will need to grant access to the folder, because MarkEdit is sandboxed and only has access to user selected folders:
+In that case, these files can be synced across devices via iCloud. After creating the symbolic link, you will need to grant access to the folder: select the folder that contains the original file and restart the app to take effect. In our example, it should be the folder in the iCloud container.
+
+For more details, please check out [#537](https://github.com/MarkEdit-app/MarkEdit/issues/537).
+
+> Note, you will have to use `ln -s`, creating an alias in Finder would not work the same way.
+
+## Grant Folder Access
+
+MarkEdit is sandboxed and only has access to user selected folders, this step is required when we want to access files outside the app sandbox.
 
 <img alt="Grant Folder Access" width="510" src="https://github.com/user-attachments/assets/4ad9ffbb-d346-4d5d-b257-cd13657365fd">
-
-Select the folder that contains the original file and restart the app to take effect. In our example, it should be the folder in the iCloud container.
 
 To revoke granted folder access, open the Terminal app and run:
 
 ```
 defaults delete app.cyan.markedit general.granted-folder-bookmark
 ```
-
-For more details, please check out [#537](https://github.com/MarkEdit-app/MarkEdit/issues/537).
-
-> Note, you will have to use `ln -s`, creating an alias in Finder would not work the same way.
