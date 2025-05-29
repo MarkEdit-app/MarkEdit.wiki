@@ -299,7 +299,7 @@ The customization files mentioned above can be symbolic linked. For example, you
 ln -s ~/Library/Mobile\ Documents/com~apple~CloudDocs/MarkEdit/editor.css ~/Library/Containers/app.cyan.markedit/Data/Documents/editor.css
 ```
 
-In that case, these files can be synced across devices via iCloud. After creating the symbolic link, you will need to grant access to the folder: select the folder that contains the original file and restart the app to take effect. In our example, it should be the folder in the iCloud container.
+In that case, these files can be synced across devices via iCloud. After creating the symbolic link, you will need to [grant access](#grant-folder-access) to the folder: select the folder that contains the original file and restart the app to take effect. In our example, it should be the folder in the iCloud container.
 
 For more details, please check out [#537](https://github.com/MarkEdit-app/MarkEdit/issues/537).
 
