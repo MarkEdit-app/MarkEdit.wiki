@@ -311,7 +311,7 @@ MarkEdit is sandboxed and only has access to user selected folders, this step is
 
 <img alt="Grant Folder Access" width="510" src="https://github.com/user-attachments/assets/4ad9ffbb-d346-4d5d-b257-cd13657365fd">
 
-To revoke granted folder access, open the Terminal app and run:
+To revoke access of granted folders, open the Terminal app and run:
 
 ```
 defaults delete app.cyan.markedit general.granted-folder-bookmark
