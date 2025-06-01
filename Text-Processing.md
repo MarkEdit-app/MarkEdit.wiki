@@ -58,7 +58,7 @@ For example, this shortcut toggles the zoom level of the editor, without changin
 
 <img width="862" alt="Evaluate JavaScript" src="https://user-images.githubusercontent.com/6745066/227768728-347af31d-abd1-4b70-809d-b2c069bc24dd.png">
 
-In addition to standard [Web APIs](https://developer.mozilla.org/en-US/docs/Web/API), there's also a `window.editor` object to interact with. Also, you can check all available interfaces by going [index.ts](https://github.com/MarkEdit-app/MarkEdit/blob/main/CoreEditor/index.ts).
+In addition to standard [Web APIs](https://developer.mozilla.org/en-US/docs/Web/API), there's also a `window.editor` object to interact with. Also, you can leverage interfaces exposed to the `MarkEdit` object as documented in [MarkEdit-api](https://github.com/MarkEdit-app/MarkEdit-api?tab=readme-ov-file#using-javascript).
 
 > To leverage techniques mentioned in this section, we assume you have basic understanding of frontend development. Please [open issues](https://github.com/MarkEdit-app/MarkEdit/issues/new/choose) if you run into errors or have suggestions.
 
