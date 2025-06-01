@@ -9,6 +9,12 @@ As a sandboxed app, MarkEdit cannot set itself as the default app to open Markdo
 
 <img width="372" alt="Making MarkEdit the Default" src="https://user-images.githubusercontent.com/6745066/216829538-c08db76b-7251-4347-9d77-3002a14110b9.png">
 
+## Preview Mode
+
+For HTML preview functionality, including side-by-side view, refer to the [MarkEdit-preview](https://github.com/MarkEdit-app/MarkEdit-preview) extension.
+
+<img width="520" alt="Preview Mode" src="https://github.com/user-attachments/assets/03e0b475-52cd-4590-88ca-41a2649621a5">
+
 ## Inline Predictive Text
 
 MarkEdit perfectly supports [inline predictions](https://support.apple.com/guide/mac-help/mchlp2299/mac) on macOS Sonoma.
