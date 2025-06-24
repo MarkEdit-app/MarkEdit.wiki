@@ -4,7 +4,7 @@
 
 [macOS Tahoe](https://www.apple.com/os/macos/) is currently in beta, and MarkEdit includes some initial design updates to support it.
 
-To try out the new design, run the following command in your terminal:
+To try out the new design, run the following command in your terminal and restart the app:
 
 ```sh
 defaults write app.cyan.markedit com.apple.SwiftUI.IgnoreSolariumLinkedOnCheck -bool true
