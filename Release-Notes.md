@@ -1,10 +1,10 @@
 ## [v1.25.0](https://github.com/MarkEdit-app/MarkEdit/releases/tag/v1.25.0) Release Notes
 
-### Liquid Glass
+### New Design (Liquid Glass)
 
 [macOS Tahoe](https://www.apple.com/os/macos/) is currently in beta, and MarkEdit includes some initial design updates to support it.
 
-To try out the new design language, run the following command in your terminal:
+To try out the new design, run the following command in your terminal:
 
 ```sh
 defaults write app.cyan.markedit com.apple.SwiftUI.IgnoreSolariumLinkedOnCheck -bool true
