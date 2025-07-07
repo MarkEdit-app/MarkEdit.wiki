@@ -81,6 +81,14 @@ You can take control of the editor by leveraging [CodeMirror extensions](https:/
 
 For a complete example, refer to [Example (Markdown Table Editor)](https://github.com/MarkEdit-app/MarkEdit-mte) and [List of Extensions](https://github.com/MarkEdit-app/MarkEdit/wiki/Extensions).
 
+### Theming Mechanisms
+
+To keep the app simple, we are not going to add more built-in themes.
+
+If you want to build your own themes, the best way to do it is to rely on the [markedit-theming](https://github.com/MarkEdit-app/MarkEdit-theming) package.
+
+Refer to [List of Themes](https://github.com/MarkEdit-app/MarkEdit/wiki/Extensions#list-of-themes) for examples.
+
 ## Advanced Settings
 
 As [mentioned](https://github.com/MarkEdit-app/MarkEdit/wiki/Philosophy#keep-the-app-dead-simple-make-settings-minimum), we would like to keep settings clean, but we have noticed an increasing demand for more settings.
@@ -282,14 +290,6 @@ For example, to customize the font used for code blocks:
   font-family: Menlo !important;
 }
 ```
-
-### Theming Mechanisms
-
-Please note that this is not intended to replace the theming system or extension system, and there are situations that this approach cannot help with.
-
-To keep the app simple, we are not going to add more themes or theming mechanisms, check out [#486](https://github.com/MarkEdit-app/MarkEdit/issues/486) to learn more.
-
-> If you really want to build your own themes, the best way to do it is to rely on [markedit-api](https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#markedit-api).
 
 ## Leveraging Symbolic Links
 
