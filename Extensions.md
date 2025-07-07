@@ -9,4 +9,10 @@
 - [MarkEdit-devtools](https://github.com/MarkEdit-app/MarkEdit-devtools) Dev Tools for MarkEdit.
 - [MarkEdit-prettier](https://github.com/MarkEdit-app/MarkEdit-prettier) Prettier for MarkEdit.
 
+## List of Themes
+
+These extensions override the app's themes using the [MarkEdit-theming](https://github.com/MarkEdit-app/MarkEdit-theming) mechanism.
+
+- [MarkEdit-theme-catppuccin](https://github.com/MarkEdit-app/MarkEdit-theme-catppuccin)
+
 > Learn more at: https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#markedit-api.
