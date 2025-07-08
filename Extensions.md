@@ -23,4 +23,4 @@ These extensions override the app's themes using the [MarkEdit-theming](https://
 
 - [MarkEdit-theme-catppuccin](https://github.com/MarkEdit-app/MarkEdit-theme-catppuccin)
 - [MarkEdit-theme-vscode](https://github.com/MarkEdit-app/MarkEdit-theme-vscode)
-
+- [MarkEdit-theme-duotone](https://github.com/MarkEdit-app/MarkEdit-theme-duotone)
