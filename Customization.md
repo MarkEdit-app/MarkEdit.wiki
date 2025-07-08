@@ -81,7 +81,7 @@ You can take control of the editor by leveraging [CodeMirror extensions](https:/
 
 For a complete example, refer to [Example (Markdown Table Editor)](https://github.com/MarkEdit-app/MarkEdit-mte) and [List of Extensions](https://github.com/MarkEdit-app/MarkEdit/wiki/Extensions).
 
-### Theming Mechanisms
+### Custom Themes
 
 To keep the app simple, we are not going to add more built-in themes.
 
