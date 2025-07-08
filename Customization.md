@@ -79,7 +79,7 @@ interface MarkEdit {
 
 You can take control of the editor by leveraging [CodeMirror extensions](https://codemirror.net/docs/extensions/).
 
-For a complete example, refer to [Example (Markdown Table Editor)](https://github.com/MarkEdit-app/MarkEdit-mte) and [List of Extensions](https://github.com/MarkEdit-app/MarkEdit/wiki/Extensions).
+For a complete example, refer to [Example (Markdown Table Editor)](https://github.com/MarkEdit-app/MarkEdit-mte) and [List of Extensions](https://github.com/MarkEdit-app/MarkEdit/wiki/Extensions#list-of-extensions).
 
 ### Custom Themes
 
