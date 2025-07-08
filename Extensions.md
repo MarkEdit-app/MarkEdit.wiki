@@ -2,7 +2,7 @@
 
 This page showcases several extension examples built on top of the [MarkEdit-api](https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#markedit-api).
 
-`Extensions` are typically plugins that modify the editor's behavior, while `themes` are a special type of extension focused on customizing its appearance.
+`Extensions` are typically plugins that modify the editor's behavior, while `themes` are a special type of extension focused on customizing the appearance.
 
 ## List of Extensions
 
