@@ -21,7 +21,8 @@ This page showcases several extension examples built on top of the [MarkEdit-api
 
 These extensions override the app's themes using the [MarkEdit-theming](https://github.com/MarkEdit-app/MarkEdit-theming) mechanism.
 
-- [MarkEdit-theme-gruvbox](https://github.com/MarkEdit-app/MarkEdit-theme-gruvbox)
 - [MarkEdit-theme-catppuccin](https://github.com/MarkEdit-app/MarkEdit-theme-catppuccin)
+- [MarkEdit-theme-gruvbox](https://github.com/MarkEdit-app/MarkEdit-theme-gruvbox)
 - [MarkEdit-theme-vscode](https://github.com/MarkEdit-app/MarkEdit-theme-vscode)
 - [MarkEdit-theme-duotone](https://github.com/MarkEdit-app/MarkEdit-theme-duotone)
+- [MarkEdit-theme-nord](https://github.com/MarkEdit-app/MarkEdit-theme-nord) (dark mode only)
