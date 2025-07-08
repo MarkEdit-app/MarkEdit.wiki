@@ -4,7 +4,6 @@
 ### [User Manual](https://github.com/MarkEdit-app/MarkEdit/wiki/Manual)
 ### [Customization](https://github.com/MarkEdit-app/MarkEdit/wiki/Customization)
 ### [Text Processing](https://github.com/MarkEdit-app/MarkEdit/wiki/Text-Processing)
-### [List of Extensions](https://github.com/MarkEdit-app/MarkEdit/wiki/Extensions)
 ### [Development](https://github.com/MarkEdit-app/MarkEdit/wiki/Development)
 ### [Release Notes](https://github.com/MarkEdit-app/MarkEdit/wiki/Release-Notes)
 ### [Privacy Policy](https://github.com/MarkEdit-app/MarkEdit/wiki/Privacy-Policy)
