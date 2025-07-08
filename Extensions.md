@@ -4,7 +4,7 @@ This page showcases several extension examples built on top of the [MarkEdit-api
 
 `Extensions` are typically plugins that modify the editor's behavior, while `themes` are a special type of extension focused on customizing its appearance.
 
-### List of Extensions
+## List of Extensions
 
 - [MarkEdit-preview](https://github.com/MarkEdit-app/MarkEdit-preview) HTML preview for MarkEdit.
 - [MarkEdit-vim](https://github.com/MarkEdit-app/MarkEdit-vim) Vim Keybindings for MarkEdit.
@@ -15,7 +15,7 @@ This page showcases several extension examples built on top of the [MarkEdit-api
 - [MarkEdit-devtools](https://github.com/MarkEdit-app/MarkEdit-devtools) Dev Tools for MarkEdit.
 - [MarkEdit-prettier](https://github.com/MarkEdit-app/MarkEdit-prettier) Prettier for MarkEdit.
 
-### List of Themes
+## List of Themes
 
 These extensions override the app's themes using the [MarkEdit-theming](https://github.com/MarkEdit-app/MarkEdit-theming) mechanism.
 
