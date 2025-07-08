@@ -4,6 +4,8 @@ This page showcases several extension examples built on top of the [MarkEdit-api
 
 `Extensions` are typically plugins that modify the editor's behavior, while `themes` are a special type of extension focused on customizing the appearance.
 
+> After installing extensions, restart the app to apply the changes.
+
 ## List of Extensions
 
 - [MarkEdit-preview](https://github.com/MarkEdit-app/MarkEdit-preview) HTML preview for MarkEdit.
