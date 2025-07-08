@@ -8,14 +8,14 @@ This page showcases several extension examples built on top of the [MarkEdit-api
 
 ## List of Extensions
 
-- [MarkEdit-preview](https://github.com/MarkEdit-app/MarkEdit-preview) HTML preview for MarkEdit.
-- [MarkEdit-vim](https://github.com/MarkEdit-app/MarkEdit-vim) Vim Keybindings for MarkEdit.
-- [MarkEdit-natural-scrolling](https://github.com/MarkEdit-app/MarkEdit-natural-scrolling) Enable natural scrolling for MarkEdit.
-- [MarkEdit-mte](https://github.com/MarkEdit-app/MarkEdit-mte) Markdown Table Editor for MarkEdit.
-- [MarkEdit-lang-vue](https://github.com/MarkEdit-app/MarkEdit-lang-vue) Vue Language Package for MarkEdit.
-- [MarkEdit-highlight](https://github.com/MarkEdit-app/MarkEdit-highlight) Text Highlight for MarkEdit.
-- [MarkEdit-devtools](https://github.com/MarkEdit-app/MarkEdit-devtools) Dev Tools for MarkEdit.
-- [MarkEdit-prettier](https://github.com/MarkEdit-app/MarkEdit-prettier) Prettier for MarkEdit.
+- [MarkEdit-preview](https://github.com/MarkEdit-app/MarkEdit-preview) HTML preview.
+- [MarkEdit-vim](https://github.com/MarkEdit-app/MarkEdit-vim) Vim Keybindings.
+- [MarkEdit-natural-scrolling](https://github.com/MarkEdit-app/MarkEdit-natural-scrolling) Enable natural scrolling.
+- [MarkEdit-mte](https://github.com/MarkEdit-app/MarkEdit-mte) Markdown Table Editor.
+- [MarkEdit-lang-vue](https://github.com/MarkEdit-app/MarkEdit-lang-vue) Vue Language Package.
+- [MarkEdit-highlight](https://github.com/MarkEdit-app/MarkEdit-highlight) Text Highlight.
+- [MarkEdit-devtools](https://github.com/MarkEdit-app/MarkEdit-devtools) Dev Tools.
+- [MarkEdit-prettier](https://github.com/MarkEdit-app/MarkEdit-prettier) Prettier.
 
 ## List of Themes
 
