@@ -24,7 +24,7 @@ These extensions override the app's themes using the [MarkEdit-theming](https://
 - [MarkEdit-theme-catppuccin](https://github.com/MarkEdit-app/MarkEdit-theme-catppuccin)
 - [MarkEdit-theme-gruvbox](https://github.com/MarkEdit-app/MarkEdit-theme-gruvbox)
 - [MarkEdit-theme-vscode](https://github.com/MarkEdit-app/MarkEdit-theme-vscode)
-- [MarkEdit-theme-Tokyo-night](https://github.com/MarkEdit-app/MarkEdit-theme-Tokyo-night)
+- [MarkEdit-theme-tokyo-night](https://github.com/MarkEdit-app/MarkEdit-theme-tokyo-night)
 - [MarkEdit-theme-duotone](https://github.com/MarkEdit-app/MarkEdit-theme-duotone)
 - [MarkEdit-theme-nord](https://github.com/MarkEdit-app/MarkEdit-theme-nord) (dark mode only)
 
