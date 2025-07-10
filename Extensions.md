@@ -34,4 +34,6 @@ These extensions override the app's themes using the [MarkEdit-theming](https://
 - [MarkEdit-theme-one-dark](https://github.com/MarkEdit-app/MarkEdit-theme-one-dark)
 - [MarkEdit-theme-nord](https://github.com/MarkEdit-app/MarkEdit-theme-nord)
 
+> The app's main theme serves as the base, so if you want to use a dark-only theme in light mode, simply set the app's main theme to a dark theme.
+> 
 > When multiple themes of the same color scheme (e.g., two light themes) are installed, the one that gets applied is not guaranteed and may vary unpredictably.
