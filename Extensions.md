@@ -21,12 +21,17 @@ This page showcases several extension examples built on top of the [MarkEdit-api
 
 These extensions override the app's themes using the [MarkEdit-theming](https://github.com/MarkEdit-app/MarkEdit-theming) mechanism.
 
+### Adaptive Themes
+
 - [MarkEdit-theme-catppuccin](https://github.com/MarkEdit-app/MarkEdit-theme-catppuccin)
 - [MarkEdit-theme-gruvbox](https://github.com/MarkEdit-app/MarkEdit-theme-gruvbox)
 - [MarkEdit-theme-vscode](https://github.com/MarkEdit-app/MarkEdit-theme-vscode)
 - [MarkEdit-theme-tokyo-night](https://github.com/MarkEdit-app/MarkEdit-theme-tokyo-night)
 - [MarkEdit-theme-duotone](https://github.com/MarkEdit-app/MarkEdit-theme-duotone)
-- [MarkEdit-theme-one-dark](https://github.com/MarkEdit-app/MarkEdit-theme-one-dark) (dark mode only)
-- [MarkEdit-theme-nord](https://github.com/MarkEdit-app/MarkEdit-theme-nord) (dark mode only)
+
+### Dark Mode Themes
+
+- [MarkEdit-theme-one-dark](https://github.com/MarkEdit-app/MarkEdit-theme-one-dark)
+- [MarkEdit-theme-nord](https://github.com/MarkEdit-app/MarkEdit-theme-nord)
 
 > When multiple themes of the same color scheme (e.g., two light themes) are installed, the one that gets applied is not guaranteed and may vary unpredictably.
