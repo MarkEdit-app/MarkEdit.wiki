@@ -21,6 +21,8 @@ This page showcases several extension examples built on top of the [MarkEdit-api
 
 These extensions override the app's themes using the [MarkEdit-theming](https://github.com/MarkEdit-app/MarkEdit-theming) mechanism.
 
+To customize colors, see [Customization](https://github.com/MarkEdit-app/MarkEdit-theming/wiki#customization) for details.
+
 ### Adaptive Themes
 
 - [MarkEdit-theme-catppuccin](https://github.com/MarkEdit-app/MarkEdit-theme-catppuccin)
