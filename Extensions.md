@@ -25,6 +25,7 @@ To customize colors, see [Customization](https://github.com/MarkEdit-app/MarkEdi
 
 ### Adaptive Themes
 
+- [MarkEdit-theme-zero](https://github.com/MarkEdit-app/MarkEdit-theme-zero)
 - [MarkEdit-theme-catppuccin](https://github.com/MarkEdit-app/MarkEdit-theme-catppuccin)
 - [MarkEdit-theme-gruvbox](https://github.com/MarkEdit-app/MarkEdit-theme-gruvbox)
 - [MarkEdit-theme-vscode](https://github.com/MarkEdit-app/MarkEdit-theme-vscode)
