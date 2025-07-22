@@ -27,6 +27,7 @@ To customize colors, see [Customization](https://github.com/MarkEdit-app/MarkEdi
 
 - [MarkEdit-theme-zero](https://github.com/MarkEdit-app/MarkEdit-theme-zero)
 - [MarkEdit-theme-catppuccin](https://github.com/MarkEdit-app/MarkEdit-theme-catppuccin)
+- [MarkEdit-theme-basic](https://github.com/MarkEdit-app/MarkEdit-theme-basic)
 - [MarkEdit-theme-gruvbox](https://github.com/MarkEdit-app/MarkEdit-theme-gruvbox)
 - [MarkEdit-theme-vscode](https://github.com/MarkEdit-app/MarkEdit-theme-vscode)
 - [MarkEdit-theme-tokyo-night](https://github.com/MarkEdit-app/MarkEdit-theme-tokyo-night)
