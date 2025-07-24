@@ -23,7 +23,15 @@ These extensions override the app's themes using the [MarkEdit-theming](https://
 
 To customize colors, see [Customization](https://github.com/MarkEdit-app/MarkEdit-theming/wiki#customization) for details.
 
-### Adaptive Themes
+### "Zero" Theme
+
+This is a special theme without any built-in styling, it is intended for customizing colors based on the app's main theme.
+
+Learn more at [MarkEdit-theme-zero](https://github.com/MarkEdit-app/MarkEdit-theme-zero).
+
+### Ported Themes
+
+These themes are ported from well-known community text editor themes.
 
 - [MarkEdit-theme-zero](https://github.com/MarkEdit-app/MarkEdit-theme-zero)
 - [MarkEdit-theme-catppuccin](https://github.com/MarkEdit-app/MarkEdit-theme-catppuccin)
@@ -32,9 +40,6 @@ To customize colors, see [Customization](https://github.com/MarkEdit-app/MarkEdi
 - [MarkEdit-theme-vscode](https://github.com/MarkEdit-app/MarkEdit-theme-vscode)
 - [MarkEdit-theme-tokyo-night](https://github.com/MarkEdit-app/MarkEdit-theme-tokyo-night)
 - [MarkEdit-theme-duotone](https://github.com/MarkEdit-app/MarkEdit-theme-duotone)
-
-### Dark Mode Themes
-
 - [MarkEdit-theme-one-dark](https://github.com/MarkEdit-app/MarkEdit-theme-one-dark)
 - [MarkEdit-theme-nord](https://github.com/MarkEdit-app/MarkEdit-theme-nord)
 
