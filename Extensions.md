@@ -33,15 +33,16 @@ Learn more at [MarkEdit-theme-zero](https://github.com/MarkEdit-app/MarkEdit-the
 
 These themes are ported from well-known community text editor themes.
 
-- [MarkEdit-theme-zero](https://github.com/MarkEdit-app/MarkEdit-theme-zero)
-- [MarkEdit-theme-catppuccin](https://github.com/MarkEdit-app/MarkEdit-theme-catppuccin)
-- [MarkEdit-theme-basic](https://github.com/MarkEdit-app/MarkEdit-theme-basic)
-- [MarkEdit-theme-gruvbox](https://github.com/MarkEdit-app/MarkEdit-theme-gruvbox)
-- [MarkEdit-theme-vscode](https://github.com/MarkEdit-app/MarkEdit-theme-vscode)
-- [MarkEdit-theme-tokyo-night](https://github.com/MarkEdit-app/MarkEdit-theme-tokyo-night)
-- [MarkEdit-theme-duotone](https://github.com/MarkEdit-app/MarkEdit-theme-duotone)
-- [MarkEdit-theme-one-dark](https://github.com/MarkEdit-app/MarkEdit-theme-one-dark)
-- [MarkEdit-theme-nord](https://github.com/MarkEdit-app/MarkEdit-theme-nord)
+| Theme | Light Mode | Dark Mode |
+|:-----:|:----------:|:---------:|
+|[MarkEdit-theme-catppuccin](https://github.com/MarkEdit-app/MarkEdit-theme-catppuccin)|<img width="344" title="Catppuccin Light" src="https://github.com/user-attachments/assets/4106bb2b-c312-4213-aff3-40544be634cc" />|<img width="344" title="Catppuccin Dark" src="https://github.com/user-attachments/assets/4c836437-acc2-461f-8805-7d8bb36d4b90" />|
+|[MarkEdit-theme-basic](https://github.com/MarkEdit-app/MarkEdit-theme-basic)|<img width="344" title="Basic Light" src="https://github.com/user-attachments/assets/f23bc7bf-49df-42fa-92c2-7452e8d0dec0" />|<img width="344" title="Basic Dark" src="https://github.com/user-attachments/assets/45dc0def-1476-4a2b-9650-63eac51f2d8e" />|
+|[MarkEdit-theme-gruvbox](https://github.com/MarkEdit-app/MarkEdit-theme-gruvbox)|<img width="344" title="Gruvbox Light" src="https://github.com/user-attachments/assets/a71bf7e7-dfc6-4523-a4d4-789204233eb7" />|<img width="344" title="Gruvbox Dark" src="https://github.com/user-attachments/assets/5943a526-9391-49f6-8e68-c75ba49f7210" />|
+|[MarkEdit-theme-vscode](https://github.com/MarkEdit-app/MarkEdit-theme-vscode)|<img width="344" title="VS Code Light" src="https://github.com/user-attachments/assets/fddcb291-75d0-461c-8dbd-b9230bcc524e" />|<img width="344" title="VS Code Dark" src="https://github.com/user-attachments/assets/fd0d5de6-db2c-4399-ab88-750b87c5d673" />|
+|[MarkEdit-theme-tokyo-night](https://github.com/MarkEdit-app/MarkEdit-theme-tokyo-night)|<img width="344" title="Tokyo Night Day" src="https://github.com/user-attachments/assets/314243e9-4dc4-4fdb-a540-bd4dd4fc0caa" />|<img width="344" title="Tokyo Night" src="https://github.com/user-attachments/assets/7df199aa-6cd5-4a81-9a7e-b88f2986e0c1" />|
+|[MarkEdit-theme-duotone](https://github.com/MarkEdit-app/MarkEdit-theme-duotone)|<img width="344" title="DuoTone Light" src="https://github.com/user-attachments/assets/23fadf2a-701a-4b78-81c4-c182ecb231d5" />|<img width="344" title="DuoTone Dark" src="https://github.com/user-attachments/assets/b6a70da8-f8b7-4e96-801a-aecbfb82724b" />|
+|[MarkEdit-theme-one-dark](https://github.com/MarkEdit-app/MarkEdit-theme-one-dark)|N/A (dark only)|<img width="344" title="One Dark" src="https://github.com/user-attachments/assets/52603145-d096-4bbb-b46f-d6b7826e7982" />|
+|[MarkEdit-theme-nord](https://github.com/MarkEdit-app/MarkEdit-theme-nord)|N/A (dark only)|<img width="344" title="Nord" src="https://github.com/user-attachments/assets/838ca6f1-27d9-4e63-a601-46453bdb23e6" />|
 
 > The app's main theme serves as the base, so if you want to use a dark-only theme in light mode, simply set the app's main theme to a dark theme.
 > 
