@@ -16,6 +16,7 @@ This page showcases several extension examples built on top of the [MarkEdit-api
 - [MarkEdit-highlight](https://github.com/MarkEdit-app/MarkEdit-highlight) Text Highlight.
 - [MarkEdit-devtools](https://github.com/MarkEdit-app/MarkEdit-devtools) Dev Tools.
 - [MarkEdit-prettier](https://github.com/MarkEdit-app/MarkEdit-prettier) Prettier.
+- [MarkEdit-reference-style-links](https://github.com/MarkEdit-app/MarkEdit-reference-style-links) Insert reference style links easily.
 
 ## List of Themes
 
