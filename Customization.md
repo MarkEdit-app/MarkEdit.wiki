@@ -109,6 +109,7 @@ The `~/Library/Containers/app.cyan.markedit/Data/Documents/settings.json` file w
     "[‘’]" : "'",
     "[“”]" : "\""
   },
+  "editor.nativeSearchQuerySync" : false,
   "general.checksForUpdates" : true,
   "general.defaultOpenDirectory" : "~/Downloads",
   "general.defaultSaveDirectory" : "~/Desktop",
@@ -205,6 +206,12 @@ For example, you can use the below configuration to ignore the difference betwee
 ```
 
 > If not provided, the default value is empty.
+
+### editor.nativeSearchQuerySync
+
+Whether to sync the search query from native apps. For example, automatically populates the search bar with the query you entered in TextEdit.
+
+> If not provided, the default is to ignore them.
 
 ### general.checksForUpdates
 
