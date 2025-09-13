@@ -110,6 +110,7 @@ The `~/Library/Containers/app.cyan.markedit/Data/Documents/settings.json` file w
     "[“”]" : "\""
   },
   "editor.nativeSearchQuerySync" : false,
+  "general.useClassicInterface" : false,
   "general.checksForUpdates" : true,
   "general.defaultOpenDirectory" : "~/Downloads",
   "general.defaultSaveDirectory" : "~/Desktop",
@@ -212,6 +213,12 @@ For example, you can use the below configuration to ignore the difference betwee
 Whether to sync the search query from native apps. For example, automatically populates the search bar with the query you entered in TextEdit.
 
 > If not provided, the default is to ignore them.
+
+### general.useClassicInterface
+
+Enable this to use the classic user interface, instead of [Liquid Glass](https://www.apple.com/os/macos/).
+
+> If not provided, the default is to enable Liquid Glass.
 
 ### general.checksForUpdates
 
