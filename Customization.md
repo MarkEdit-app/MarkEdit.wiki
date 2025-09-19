@@ -216,7 +216,7 @@ Whether to sync the search query from native apps. For example, automatically po
 
 ### general.useClassicInterface
 
-Enable this to use the classic user interface, instead of [Liquid Glass](https://www.apple.com/os/macos/).
+On macOS Tahoe, enable this to go back to the classic aesthetics, instead of [Liquid Glass](https://www.apple.com/os/macos/).
 
 > If not provided, the default is to enable Liquid Glass.
 
