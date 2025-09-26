@@ -111,6 +111,7 @@ The `~/Library/Containers/app.cyan.markedit/Data/Documents/settings.json` file w
   },
   "editor.nativeSearchQuerySync" : false,
   "general.useClassicInterface" : false,
+  "general.visualEffectType" : "glass",
   "general.checksForUpdates" : true,
   "general.defaultOpenDirectory" : "~/Downloads",
   "general.defaultSaveDirectory" : "~/Desktop",
@@ -219,6 +220,12 @@ Whether to sync the search query from native apps. For example, automatically po
 On macOS Tahoe, enable this to go back to the classic aesthetics, instead of [Liquid Glass](https://www.apple.com/os/macos/).
 
 > If not provided, the default is to enable Liquid Glass.
+
+### general.visualEffectType
+
+On macOS Tahoe with new aesthetics, set this to `blur` or `glass` to change the visual effect of some UI components.
+
+> If not provided, the default is to use glass effects.
 
 ### general.checksForUpdates
 
