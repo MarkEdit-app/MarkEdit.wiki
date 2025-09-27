@@ -171,4 +171,4 @@ defaults delete app.cyan.markedit
 
 ## Advanced Topics
 
-If you would like to manipulate text like a Pro, please check out [Text Processing](https://github.com/MarkEdit-app/MarkEdit/wiki/Text-Processing).
+If you would like to manipulate text like a Pro, please check out [MarkEdit-api](https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#markedit-api) and [Text Processing](https://github.com/MarkEdit-app/MarkEdit/wiki/Text-Processing).
