@@ -9,6 +9,7 @@ This page showcases several extension examples built on top of the [MarkEdit-api
 ## List of Extensions
 
 - [MarkEdit-preview](https://github.com/MarkEdit-app/MarkEdit-preview) HTML preview.
+- [MarkEdit-ai-writer](https://github.com/MarkEdit-app/MarkEdit-ai-writer) AI writer based on Foundation Models.
 - [MarkEdit-vim](https://github.com/MarkEdit-app/MarkEdit-vim) Vim Keybindings.
 - [MarkEdit-natural-scrolling](https://github.com/MarkEdit-app/MarkEdit-natural-scrolling) Enable natural scrolling.
 - [MarkEdit-mte](https://github.com/MarkEdit-app/MarkEdit-mte) Markdown Table Editor.
