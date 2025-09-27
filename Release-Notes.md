@@ -1,3 +1,21 @@
+## [v1.27.0](https://github.com/MarkEdit-app/MarkEdit/releases/tag/v1.27.0) Release Notes
+
+### Ready for macOS Tahoe
+
+- Adopted the [Liquid Glass](https://www.apple.com/newsroom/2025/06/apple-introduces-a-delightful-and-elegant-new-software-design/) aesthetics, see [settings.json](https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#generaluseclassicinterface) if you'd like to go back.
+- Added icon variants for dark mode and clear/tinted mode.
+- Dropped support for macOS Sonoma, see [macos-14](https://github.com/MarkEdit-app/MarkEdit/releases/tag/macos-14) for last compatible version.
+
+<img src="https://raw.githubusercontent.com/MarkEdit-app/MarkEdit/main/Screenshots/01.png" width=720 alt="Liquid Glass">
+
+### Foundation Models
+
+On macOS Tahoe, Apple introduced an on-device AI capability called [Foundation Models](https://developer.apple.com/documentation/FoundationModels), MarkEdit now supports it via [MarkEdit-api](https://github.com/MarkEdit-app/MarkEdit-api).
+
+Please refer to the sample extension [MarkEdit-ai-writer](https://github.com/MarkEdit-app/MarkEdit-ai-writer) for details.
+
+<img src="https://raw.githubusercontent.com/MarkEdit-app/MarkEdit-ai-writer/main/screenshots/02.png" width=360 alt="MarkEdit-ai-writer">
+
 ## [v1.25.0](https://github.com/MarkEdit-app/MarkEdit/releases/tag/v1.25.0) Release Notes
 
 ### New Design (Liquid Glass)
