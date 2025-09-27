@@ -12,7 +12,7 @@
 
 On macOS Tahoe, Apple introduced an on-device AI capability called [Foundation Models](https://developer.apple.com/documentation/FoundationModels), MarkEdit now supports it via [MarkEdit-api](https://github.com/MarkEdit-app/MarkEdit-api).
 
-Please refer to the sample extension [MarkEdit-ai-writer](https://github.com/MarkEdit-app/MarkEdit-ai-writer) for details.
+Please refer to the sample extension [MarkEdit-ai-writer](https://github.com/MarkEdit-app/MarkEdit-ai-writer) to learn more.
 
 <img src="https://raw.githubusercontent.com/MarkEdit-app/MarkEdit-ai-writer/main/screenshots/02.png" width=360 alt="MarkEdit-ai-writer">
 
