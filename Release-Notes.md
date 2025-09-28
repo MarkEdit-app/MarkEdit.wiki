@@ -2,7 +2,7 @@
 
 ### Ready for macOS Tahoe
 
-- Adopted the [Liquid Glass](https://www.apple.com/newsroom/2025/06/apple-introduces-a-delightful-and-elegant-new-software-design/) aesthetics, see [settings.json](https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#generaluseclassicinterface) if you'd like to go back.
+- Adapted the [Liquid Glass](https://www.apple.com/newsroom/2025/06/apple-introduces-a-delightful-and-elegant-new-software-design/) aesthetics, see [settings.json](https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#generaluseclassicinterface) if you'd like to go back.
 - Added icon variants for dark mode and clear/tinted mode.
 - Dropped support for macOS Sonoma, see [macos-14](https://github.com/MarkEdit-app/MarkEdit/releases/tag/macos-14) for last compatible version.
 
