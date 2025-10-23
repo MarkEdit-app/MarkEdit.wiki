@@ -221,11 +221,13 @@ Whether to sync the search query from native apps. For example, automatically po
 Define customized toolbar items like this:
 
 ```json
-{
-  "title" : "View Mode",
-  "icon" : "eye",
-  "menuName" : "View Mode"
-}
+[
+  {
+    "title" : "View Mode",
+    "icon" : "eye",
+    "menuName" : "View Mode"
+  }
+]
 ```
 
 The `menuName` value must refer to a valid submenu in the main menu. If the menu item represents an action, specify `actionName` instead.
