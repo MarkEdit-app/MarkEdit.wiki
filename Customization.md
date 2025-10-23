@@ -110,6 +110,7 @@ The `~/Library/Containers/app.cyan.markedit/Data/Documents/settings.json` file w
     "[“”]" : "\""
   },
   "editor.nativeSearchQuerySync" : false,
+  "editor.customToolbarItems" : [],
   "general.useClassicInterface" : false,
   "general.visualEffectType" : "glass",
   "general.checksForUpdates" : true,
@@ -214,6 +215,24 @@ For example, you can use the below configuration to ignore the difference betwee
 Whether to sync the search query from native apps. For example, automatically populates the search bar with the query you entered in TextEdit.
 
 > If not provided, the default is to ignore them.
+
+### editor.customToolbarItems
+
+Define customized toolbar items like this:
+
+```json
+{
+  "title" : "View Mode",
+  "icon" : "eye",
+  "menuName" : "View Mode"
+}
+```
+
+The value of `menuName` must be a valid submenu of the main menu. You can also use `actionName` if the menu item is an action.
+
+The value of `icon` must be a valid [SF Symbol](https://developer.apple.com/sf-symbols/) name, you can use the official app or [third-party websites](https://hotpot.ai/free-icons) to browse SF Symbols.
+
+> After adding these, relaunch the app and customize the toolbar to use them.
 
 ### general.useClassicInterface
 
