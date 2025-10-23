@@ -228,11 +228,11 @@ Define customized toolbar items like this:
 }
 ```
 
-The value of `menuName` must be a valid submenu of the main menu. You can also use `actionName` if the menu item is an action.
+The `menuName` value must refer to a valid submenu in the main menu. If the menu item represents an action, specify `actionName` instead.
 
-The value of `icon` must be a valid [SF Symbol](https://developer.apple.com/sf-symbols/) name, you can use the official app or [third-party websites](https://hotpot.ai/free-icons) to browse SF Symbols.
+The `icon` value must be a valid [SF Symbol](https://developer.apple.com/sf-symbols/) name. You can browse available symbols using the official SF Symbols app or [third-party websites](https://hotpot.ai/free-icons).
 
-> After adding these, relaunch the app and customize the toolbar to use them.
+> After adding these items, relaunch the app and customize the toolbar to use them.
 
 ### general.useClassicInterface
 
