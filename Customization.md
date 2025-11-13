@@ -349,7 +349,7 @@ For more details, please check out [#537](https://github.com/MarkEdit-app/MarkEd
 
 ## Grant Folder Access
 
-MarkEdit is sandboxed and only has access to user selected folders, this step is required when we want to access files outside the app sandbox.
+MarkEdit is sandboxed and only has access to user selected folders (there's an [exception](https://github.com/MarkEdit-app/MarkEdit/blob/main/MarkEditMac/Info.entitlements#L13) applied but may not work reliably), this step is necessary when we cannot access files outside the app sandbox.
 
 <img alt="Grant Folder Access" width="510" src="https://github.com/user-attachments/assets/4ad9ffbb-d346-4d5d-b257-cd13657365fd">
 
