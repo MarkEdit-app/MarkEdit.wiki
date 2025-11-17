@@ -123,7 +123,9 @@ Alternatively, you can also open it by pressing ⇧ ⌘ I (press again to dismis
 
 MarkEdit has a Quick Look extension to provide syntax highlighting for Markdown files, in the Finder app.
 
-To enable it, go to `System Settings` > `Privacy & Security` > `Extensions` > `Quick Look`, and make sure MarkEdit is checked.
+To enable it, go to `System Settings` > `General` > `Login Items & Extensions`, and make sure MarkEdit's `Quick Look` extension is enabled.
+
+> On older versions of macOS, go to `System Settings` > `Privacy & Security` > `Extensions` > `Quick Look` instead.
 
 Note that the Quick Look extension is intentionally kept simple, it is much smaller than the main app and doesn't have all the features, it doesn't share configurations with the main app either.
 
