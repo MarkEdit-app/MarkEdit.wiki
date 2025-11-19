@@ -97,6 +97,8 @@ If you rely on this feature heavily, it's recommended to enable `Suggest while t
 
 <img width="624" alt="Autocomplete" src="https://user-images.githubusercontent.com/6745066/224248273-02c95a9e-f918-48ad-931c-c4685d2c6880.png">
 
+> MarkEdit also auto completes internal anchors (type `#`) and files (type `.` or `/`) inside a link.
+
 ## Built-in Text Checker
 
 MarkEdit supports all native text checking features, you can toggle them by going the `Edit` menu and selecting `Spelling and Grammar`.
@@ -119,17 +121,25 @@ To keep the UI clean, this is not visible by default. To enable it, right-click 
 
 Alternatively, you can also open it by pressing ⇧ ⌘ I (press again to dismiss).
 
-## Quick Look Extension
+## System Extensions
+
+### Quick Look Extension
 
 MarkEdit has a Quick Look extension to provide syntax highlighting for Markdown files, in the Finder app.
 
 To enable it, go to `System Settings` > `General` > `Login Items & Extensions`, and make sure MarkEdit's `Quick Look` extension is enabled.
 
-> On older versions of macOS, go to `System Settings` > `Privacy & Security` > `Extensions` > `Quick Look` instead.
-
 Note that the Quick Look extension is intentionally kept simple, it is much smaller than the main app and doesn't have all the features, it doesn't share configurations with the main app either.
 
 > It may not work in some cases, check [#448](https://github.com/MarkEdit-app/MarkEdit/issues/448) for details.
+
+### Finder Extension
+
+MarkEdit has a Finder extension to quickly create untitled text files.
+
+To enable it, go to `System Settings` > `General` > `Login Items & Extensions`, and make sure MarkEdit's `File Provider` extension is enabled.
+
+> On older versions of macOS, go to `System Settings` > `Privacy & Security` > `Extensions` instead.
 
 ## Pandoc
 
