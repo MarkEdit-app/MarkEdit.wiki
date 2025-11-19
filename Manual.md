@@ -135,7 +135,7 @@ Note that the Quick Look extension is intentionally kept simple, it is much smal
 
 ### Finder Extension
 
-MarkEdit has a Finder extension to quickly create untitled text files.
+MarkEdit has a Finder extension for quickly creating new untitled text files, from either the right-click menu or the toolbar.
 
 To enable it, go to `System Settings` > `General` > `Login Items & Extensions`, and make sure MarkEdit's `File Provider` extension is enabled.
 
