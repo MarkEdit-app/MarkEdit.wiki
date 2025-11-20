@@ -97,7 +97,7 @@ If you rely on this feature heavily, it's recommended to enable `Suggest while t
 
 <img width="624" alt="Autocomplete" src="https://user-images.githubusercontent.com/6745066/224248273-02c95a9e-f918-48ad-931c-c4685d2c6880.png">
 
-> MarkEdit also auto completes internal anchors (type `#`) and files (type `.` or `/`) inside a link.
+> MarkEdit also auto completes internal anchors (type `#`), footnotes (type `^`), and files (type `.` or `/`) inside a link.
 
 ## Built-in Text Checker
 
