@@ -28,6 +28,8 @@ To try out the new design, run the following command in your terminal and restar
 defaults write app.cyan.markedit com.apple.SwiftUI.IgnoreSolariumLinkedOnCheck -bool true
 ```
 
+> [!NOTE]
+>
 > This is not needed once macOS Tahoe is officially released.
 
 ## [v1.23.0](https://github.com/MarkEdit-app/MarkEdit/releases/tag/v1.23.0) Release Notes
