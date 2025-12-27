@@ -67,6 +67,8 @@ When you're working on some large documents, you can navigate between the sectio
 - ⌥ ⌘ ↑ to select the previous section
 - ⌥ ⌘ ↓ to select the previous section
 
+> [!NOTE]
+>
 > Note that, ⇧ ⌘ O requires the `Table of Contents` item available on the toolbar to work.
 
 ## Multi-caret Editing
@@ -77,6 +79,8 @@ You can easily create multiple selection, just hold ⌘ while selecting the text
 
 MarkEdit also allows you to select text in a rectangle, just hold the ⌥ key and start selecting.
 
+> [!TIP]
+>
 > By right-clicking, you can also choose `Select All Occurrences` to edit them altogether.
 
 ## Code Folding
@@ -97,6 +101,8 @@ If you rely on this feature heavily, it's recommended to enable `Suggest while t
 
 <img width="624" alt="Autocomplete" src="https://user-images.githubusercontent.com/6745066/224248273-02c95a9e-f918-48ad-931c-c4685d2c6880.png">
 
+> [!TIP]
+>
 > MarkEdit also auto completes internal anchors (type `#`), footnotes (type `^`), and files (type `.` or `/`) inside a link.
 
 ## Built-in Text Checker
@@ -107,6 +113,8 @@ MarkEdit supports all native text checking features, you can toggle them by goin
 
 Note that if you heavily rely on automatic spelling correction, it's recommended to keep `Render Invisibles` as `selection`, which can bring better performance for autocorrect.
 
+> [!TIP]
+>
 > Alternatively, right-clicking on the editing area should also show the option.
 
 ## Statistics View
@@ -131,6 +139,8 @@ To enable it, go to `System Settings` > `General` > `Login Items & Extensions`, 
 
 Note that the Quick Look extension is intentionally kept simple, it is much smaller than the main app and doesn't have all the features, it doesn't share configurations with the main app either.
 
+> [!NOTE]
+>
 > It may not work in some cases, check [#448](https://github.com/MarkEdit-app/MarkEdit/issues/448) for details.
 
 ### Finder Extension
@@ -139,6 +149,8 @@ MarkEdit has a Finder extension for quickly creating new untitled text files, fr
 
 To enable it, go to `System Settings` > `General` > `Login Items & Extensions`, and make sure MarkEdit's `File Provider` extension is enabled.
 
+> [!TIP]
+>
 > On older versions of macOS, go to `System Settings` > `Privacy & Security` > `Extensions` instead.
 
 ## Pandoc
@@ -179,6 +191,8 @@ If you regret making setting changes and would like to go back to the initial st
 defaults delete app.cyan.markedit
 ```
 
+> [!NOTE]
+>
 > This file will be recreated and other user data like documents won't be affected.
 
 ## Advanced Topics
