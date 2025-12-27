@@ -1,3 +1,5 @@
+> [!NOTE]
+>
 > This page is for those looking to make changes to MarkEdit (as a developer). To customize its appearance and behavior with your own scripts and style sheets (as a user), refer to [Customization Guide](https://github.com/MarkEdit-app/MarkEdit/wiki/Customization).
 
 ## Building MarkEdit
@@ -12,6 +14,8 @@ yarn install
 yarn build
 ```
 
+> [!TIP]
+>
 > To test the editor in a dev environment, run `yarn dev` instead, web interfaces are exposed to `window.webModules`.
 
 ### Building MarkEditMac
@@ -20,6 +24,8 @@ After successfully building `CoreEditor`, open `MarkEdit.xcodeproj`, and build t
 
 It's recommended to override build settings by adding a `Local.xcconfig` file under the root folder, including code signing identity, development team, etc.
 
+> [!NOTE]
+>
 > Note that you should always use the latest stable release of Xcode.
 
 ## Testing MarkEdit Locally
