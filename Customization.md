@@ -1,3 +1,5 @@
+> [!NOTE]
+>
 > This page is for those looking to customize the appearance and behavior of MarkEdit (as a user). To make changes to MarkEdit (as a developer), refer to [Development Guide](https://github.com/MarkEdit-app/MarkEdit/wiki/Development).
 
 ## Entries
@@ -18,6 +20,8 @@ These files live in the `Documents` folder of MarkEdit, you can also open the fo
 
 Note they only affect the main app, the appearance and behavior of the [Quick Look extension](https://github.com/MarkEdit-app/MarkEdit/wiki/Manual#quick-look-extension) is not customizable.
 
+> [!TIP]
+>
 > After editing these files, restart the app to make them take effect. To debug editor customizations, right click the editor, select `Inspect Element` to show the web inspector (or press `Option-Command-I`).
 
 ## Editor Appearance and Behavior
@@ -345,6 +349,8 @@ In that case, these files can be synced across devices via iCloud. After creatin
 
 For more details, please check out [#537](https://github.com/MarkEdit-app/MarkEdit/issues/537).
 
+> [!NOTE]
+>
 > Note, you will have to use `ln -s`, creating an alias in Finder would not work the same way.
 
 ## Grant Folder Access
@@ -359,4 +365,6 @@ To revoke access of granted folders, open the Terminal app and run:
 defaults delete app.cyan.markedit general.granted-folder-bookmark
 ```
 
+> [!TIP]
+>
 > The entry can also be found from the "File" menu.
