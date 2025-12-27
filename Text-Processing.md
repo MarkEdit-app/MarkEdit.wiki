@@ -32,6 +32,8 @@ By enabling `Service Menu` and `Provide Output`, this shortcut will appear in th
 
 This example is extremely simple, the "processing" part is just converting the input to upper case. Luckily, Shortcuts is super powerful, there are tons of advanced actions, such as sending HTTP requests and parsing responses. We can even run scripts to further unlock possibilities.
 
+> [!TIP]
+>
 > Note that, you can trigger the Shortcuts from both the contextual menu with text selections, and from the main menu without text selections.
 
 ### MarkEdit Actions
@@ -48,6 +50,8 @@ Here's also a more advanced example based on [Markdeep](https://casual-effects.c
 
 MarkEdit has a few actions built in, you can also implement `Send to MarkEdit` easily with the `Create New Document` action. Also, Shortcuts comes with several actions for Markdown conversion, you can build things like `Paste from HTML` quickly.
 
+> [!NOTE]
+>
 > Requires macOS 13 or above as this feature uses the latest [App Intents](https://developer.apple.com/documentation/appintents) framework.
 
 ### Evaluating JavaScript
@@ -60,6 +64,8 @@ For example, this shortcut toggles the zoom level of the editor, without changin
 
 In addition to standard [Web APIs](https://developer.mozilla.org/en-US/docs/Web/API), there's also a `window.editor` object to interact with. Also, you can leverage interfaces exposed to the `MarkEdit` object as documented in [MarkEdit-api](https://github.com/MarkEdit-app/MarkEdit-api?tab=readme-ov-file#using-javascript).
 
+> [!NOTE]
+>
 > To leverage techniques mentioned in this section, we assume you have basic understanding of frontend development. Please [open issues](https://github.com/MarkEdit-app/MarkEdit/issues/new/choose) if you run into errors or have suggestions.
 
 ### Building Your AI Assistant
@@ -68,6 +74,8 @@ As mentioned above, Shortcuts can do lots of things magically, so why not integr
 
 You're the lucky one! The community has built some great ones, such as `Summarize`, `Improve readability`, `Translate`, you can learn more from this post: [How to use Apple Shortcuts to integrate GPT-4o in macOS and iOS](https://www.innoq.com/en/blog/2023/03/openai-gpt-on-macos-ios-apple-shortcuts/).
 
+> [!NOTE]
+>
 > Please check the Shortcuts before running, as they send requests to a server, which may cause potential privacy issues.
 
 ## Leveraging AppleScript
@@ -96,6 +104,8 @@ tell application "MarkEdit"
 end tell
 ```
 
+> [!TIP]
+>
 > For more examples, learn from [the PR](https://github.com/MarkEdit-app/MarkEdit/pull/867) and [this gist](https://gist.github.com/SKaplanOfficial/9637cd69e2b21b1749521aafa1f71c95).
 
 ## Wrapping Up
