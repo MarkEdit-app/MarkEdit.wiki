@@ -4,6 +4,8 @@ This page showcases several extension examples built on top of the [MarkEdit-api
 
 `Extensions` are typically plugins that modify the editor's behavior, while `themes` are a special type of extension focused on customizing the appearance.
 
+> [!TIP]
+>
 > After installing extensions, restart the app to apply the changes.
 
 ## List of Extensions
@@ -25,6 +27,8 @@ These extensions override the app's themes using the [MarkEdit-theming](https://
 
 To customize colors, see [Customization](https://github.com/MarkEdit-app/MarkEdit-theming/wiki#customization) for details.
 
+> [!NOTE]
+>
 > Theming extensions are not intended to be added to the app settings. They are used to override the currently selected app theme.
 > 
 > When multiple themes of the same color scheme (e.g., two light themes) are installed, the one that gets applied is not guaranteed and may vary unpredictably.
@@ -52,4 +56,6 @@ These themes are ported from well-known community text editor themes.
 |[One Dark](https://github.com/MarkEdit-app/MarkEdit-theme-one-dark)|N/A (dark only)|<img width="344" title="One Dark" src="https://github.com/user-attachments/assets/52603145-d096-4bbb-b46f-d6b7826e7982" />|
 |[Nord](https://github.com/MarkEdit-app/MarkEdit-theme-nord)|N/A (dark only)|<img width="344" title="Nord" src="https://github.com/user-attachments/assets/838ca6f1-27d9-4e63-a601-46453bdb23e6" />|
 
+> [!TIP]
+>
 > The app's main theme serves as the base, so if you want to use a dark-only theme in light mode, simply set the app's main theme to a dark theme.
