@@ -254,7 +254,7 @@ On macOS Tahoe with new aesthetics, set this to `blur` or `glass` to change the 
 
 ### general.updateBehavior
 
-Defines the behavior of app updates, valid values: `quiet`, `notify`, and `never`.
+Defines the behavior for presenting new app versions, valid values: `quiet`, `notify`, and `never`.
 
 > If not provided, the default value is `quiet`.
 
