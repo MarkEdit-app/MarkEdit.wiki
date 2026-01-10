@@ -117,7 +117,7 @@ The `~/Library/Containers/app.cyan.markedit/Data/Documents/settings.json` file w
   "editor.customToolbarItems" : [],
   "general.useClassicInterface" : false,
   "general.visualEffectType" : "glass",
-  "general.checksForUpdates" : true,
+  "general.updateBehavior" : "quiet",
   "general.defaultOpenDirectory" : "~/Downloads",
   "general.defaultSaveDirectory" : "~/Desktop",
   "general.disableCorsRestrictions" : false,
@@ -252,11 +252,19 @@ On macOS Tahoe with new aesthetics, set this to `blur` or `glass` to change the 
 
 > If not provided, the default is to use glass effects.
 
+### general.updateBehavior
+
+Defines the behavior of app updates, valid values: `quiet`, `notify`, and `never`.
+
+> If not provided, the default value is `quiet`.
+
 ### general.checksForUpdates
 
 Whether to check for updates, set to `false` to disable automatic updates.
 
-> If not provided, the app checks for updates automatically.
+> [!WARNING]
+>
+> Deprecated, use `general.updateBehavior` instead.
 
 ### general.defaultOpenDirectory
 
