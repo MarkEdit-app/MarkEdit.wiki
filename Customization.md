@@ -264,7 +264,7 @@ Whether to check for updates, set to `false` to disable automatic updates.
 
 > [!WARNING]
 >
-> Deprecated, use `general.updateBehavior` instead.
+> Deprecated, use [general.updateBehavior](#generalupdatebehavior) instead.
 
 ### general.defaultOpenDirectory
 
