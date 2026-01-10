@@ -34,7 +34,7 @@ MarkEdit doesn't collect anything. For details, refer to [Privacy Policy](https:
 
 Sorry, no concrete plan yet. To be focused, we only support the latest two major macOS releases. Please check out [#175](https://github.com/MarkEdit-app/MarkEdit/issues/175) for details.
 
-Last-compatible version tags: [macos-12](https://github.com/MarkEdit-app/MarkEdit/releases/tag/macos-12).
+For last-compatible versions, see [here](https://github.com/MarkEdit-app/MarkEdit?tab=readme-ov-file#platform-compatibility) for details.
 
 ## Plans for Other Platforms
 
