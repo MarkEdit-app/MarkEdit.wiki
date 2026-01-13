@@ -321,19 +321,19 @@ Also, we enabled [classHighlighter](https://lezer.codemirror.net/docs/ref/#highl
 
 Markdown elements in MarkEdit generally have a class name with a `cm-md-` prefix. Here is a quick reference:
 
-| Element         | Classes                                           |
-|-----------------|---------------------------------------------------|
-| Heading         | cm-md-header, cm-md-heading1, cm-md-heading2, ... |
-| Bold            | cm-md-bold                                        |
-| Italic          | cm-md-italic                                      |
-| Strikethrough   | cm-md-strikethrough                               |
-| Blockquote      | cm-md-quote, cm-md-quoteMark                      |
-| List Mark       | cm-md-listMark                                    |
-| URL             | cm-md-url                                         |
-| Link            | cm-md-link, cm-md-linkMark                        |
-| Code            | cm-md-inlineCode, cm-md-codeBlock                 |
-| Table           | cm-md-table                                       |
-| Horizontal Rule | cm-md-horizontalRule                              |
+| Element         | Classes                                                   |
+|-----------------|-----------------------------------------------------------|
+| Heading         | cm-md-header, cm-md-heading1, cm-md-heading2, ...         |
+| Bold            | cm-md-bold                                                |
+| Italic          | cm-md-italic                                              |
+| Strikethrough   | cm-md-strikethrough                                       |
+| Blockquote      | cm-md-quote, cm-md-quoteMark                              |
+| List Mark       | cm-md-listMark                                            |
+| URL             | cm-md-url                                                 |
+| Link            | cm-md-link, cm-md-linkMark                                |
+| Code            | cm-md-inlineCode, cm-md-codeBlockWrapper, cm-md-codeBlock |
+| Table           | cm-md-tableWrapper, cm-md-table                           |
+| Horizontal Rule | cm-md-horizontalRule                                      |
 
 Note, you often need to use the [!important](https://developer.mozilla.org/en-US/docs/Web/CSS/important) syntax to make sure your style sheets have higher priority than built-in ones (not always the case).
 
