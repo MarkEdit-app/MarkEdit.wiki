@@ -22,6 +22,12 @@ To bring up the open panel, use:
 markedit://open
 ```
 
+To open a file with its path, use:
+
+```
+markedit://open?path=[file-path]
+```
+
 ## Leveraging Shortcuts
 
 Here we are introducing how could we add services easily by leveraging the [Shortcuts](https://support.apple.com/en/guide/shortcuts-mac/apdf22b0444c/mac) app, taking changing text to upper case as an example:
