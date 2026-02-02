@@ -331,8 +331,8 @@ Markdown elements in MarkEdit generally have a class name with a `cm-md-` prefix
 | List Mark       | cm-md-listMark                                            |
 | URL             | cm-md-url                                                 |
 | Link            | cm-md-link, cm-md-linkMark                                |
-| Code            | cm-md-inlineCode, cm-md-codeBlockWrapper, cm-md-codeBlock |
-| Table           | cm-md-tableWrapper, cm-md-table                           |
+| Code            | cm-md-inlineCode, cm-md-codeBlock                         |
+| Table           | cm-md-table                                               |
 | Horizontal Rule | cm-md-horizontalRule                                      |
 
 Note, you often need to use the [!important](https://developer.mozilla.org/en-US/docs/Web/CSS/important) syntax to make sure your style sheets have higher priority than built-in ones (not always the case).
