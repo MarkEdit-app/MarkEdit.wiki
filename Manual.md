@@ -1,7 +1,3 @@
-> [!TIP]
->
-> You can use [MarkEdit-skill](https://github.com/MarkEdit-app/MarkEdit-skill) to easily search and navigate the wiki for better understanding.
-
 ## Making MarkEdit the Default
 
 As a sandboxed app, MarkEdit cannot set itself as the default app to open Markdown files, here's how to do it:
