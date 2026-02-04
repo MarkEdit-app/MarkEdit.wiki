@@ -1,3 +1,7 @@
+> [!TIP]
+>
+> You can use [MarkEdit-skill](https://github.com/MarkEdit-app/MarkEdit-skill) to easily search and navigate the wiki for better understanding.
+
 # MarkEdit
 
 MarkEdit is a free and **open-source** Markdown editor, for macOS. It's just like _TextEdit_ on Mac but dedicated to `Markdown`.
