@@ -1,6 +1,6 @@
 > [!TIP]
 >
-> You can use [[MarkEdit-skill](https://github.com/MarkEdit-app/MarkEdit-skill)](https://github.com/MarkEdit-app/MarkEdit-skill) to easily search and navigate the wiki for better understanding.
+> You can use [MarkEdit-skill](https://github.com/MarkEdit-app/MarkEdit-skill) to easily search and navigate the wiki for better understanding.
 
 ## Making MarkEdit the Default
 
