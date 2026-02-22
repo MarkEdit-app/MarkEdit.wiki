@@ -13,6 +13,7 @@ This page showcases several extension examples built on top of the [MarkEdit-api
 - [MarkEdit-preview](https://github.com/MarkEdit-app/MarkEdit-preview) HTML preview.
 - [MarkEdit-ai-writer](https://github.com/MarkEdit-app/MarkEdit-ai-writer) AI writer based on Foundation Models.
 - [MarkEdit-vim](https://github.com/MarkEdit-app/MarkEdit-vim) Vim Keybindings.
+- [MarkEdit-enhanced-paste](https://github.com/MarkEdit-app/MarkEdit-enhanced-paste) Additional paste functionality.
 - [MarkEdit-natural-scrolling](https://github.com/MarkEdit-app/MarkEdit-natural-scrolling) Enable natural scrolling.
 - [MarkEdit-mte](https://github.com/MarkEdit-app/MarkEdit-mte) Markdown Table Editor.
 - [MarkEdit-lang-vue](https://github.com/MarkEdit-app/MarkEdit-lang-vue) Vue Language Package.
@@ -20,7 +21,6 @@ This page showcases several extension examples built on top of the [MarkEdit-api
 - [MarkEdit-devtools](https://github.com/MarkEdit-app/MarkEdit-devtools) Dev Tools.
 - [MarkEdit-prettier](https://github.com/MarkEdit-app/MarkEdit-prettier) Prettier.
 - [MarkEdit-reference-style-links](https://github.com/MarkEdit-app/MarkEdit-reference-style-links) Insert reference style links easily.
-- [MarkEdit-enhanced-paste](https://github.com/MarkEdit-app/MarkEdit-enhanced-paste) Additional paste functionality.
 
 ## List of Themes
 
