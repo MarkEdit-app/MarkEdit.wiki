@@ -20,7 +20,7 @@ This page showcases several extension examples built on top of the [MarkEdit-api
 - [MarkEdit-devtools](https://github.com/MarkEdit-app/MarkEdit-devtools) Dev Tools.
 - [MarkEdit-prettier](https://github.com/MarkEdit-app/MarkEdit-prettier) Prettier.
 - [MarkEdit-reference-style-links](https://github.com/MarkEdit-app/MarkEdit-reference-style-links) Insert reference style links easily.
-- [MarkEdit-image-paste](https://github.com/MarkEdit-app/MarkEdit-image-paste) Paste images easily.
+- [MarkEdit-enhanced-paste](https://github.com/MarkEdit-app/MarkEdit-enhanced-paste) Additional paste functionality.
 
 ## List of Themes
 
