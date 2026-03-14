@@ -97,6 +97,10 @@ Refer to [List of Themes](https://github.com/MarkEdit-app/MarkEdit/wiki/Extensio
 
 As [mentioned](https://github.com/MarkEdit-app/MarkEdit/wiki/Philosophy#keep-the-app-dead-simple-make-settings-minimum), we would like to keep settings clean, but we have noticed an increasing demand for more settings.
 
+> [!TIP]
+>
+> You can press `Shift-Command-Comma` to quickly edit this file with your default text editor.
+
 The `~/Library/Containers/app.cyan.markedit/Data/Documents/settings.json` file was introduced for that purpose, these settings are for Pro users and are not visible in the Settings panel. For example:
 
 ```json
