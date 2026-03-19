@@ -12,6 +12,7 @@ This page showcases several extension examples built on top of the [MarkEdit-api
 
 - [MarkEdit-preview](https://github.com/MarkEdit-app/MarkEdit-preview) HTML preview.
 - [MarkEdit-ai-writer](https://github.com/MarkEdit-app/MarkEdit-ai-writer) AI writer based on Foundation Models.
+- [MarkEdit-proofreading](https://github.com/MarkEdit-app/MarkEdit-proofreading) Grammar checker based on Harper.
 - [MarkEdit-vim](https://github.com/MarkEdit-app/MarkEdit-vim) Vim Keybindings.
 - [MarkEdit-enhanced-paste](https://github.com/MarkEdit-app/MarkEdit-enhanced-paste) Additional paste functionality.
 - [MarkEdit-natural-scrolling](https://github.com/MarkEdit-app/MarkEdit-natural-scrolling) Enable natural scrolling.
