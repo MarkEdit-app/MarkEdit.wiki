@@ -10,18 +10,19 @@ This page showcases several extension examples built on top of the [MarkEdit-api
 
 ## List of Extensions
 
-- [MarkEdit-preview](https://github.com/MarkEdit-app/MarkEdit-preview) HTML preview.
 - [MarkEdit-ai-writer](https://github.com/MarkEdit-app/MarkEdit-ai-writer) AI writer based on Foundation Models.
-- [MarkEdit-proofreading](https://github.com/MarkEdit-app/MarkEdit-proofreading) Grammar checker based on Harper.
-- [MarkEdit-vim](https://github.com/MarkEdit-app/MarkEdit-vim) Vim Keybindings.
-- [MarkEdit-enhanced-paste](https://github.com/MarkEdit-app/MarkEdit-enhanced-paste) Additional paste functionality.
-- [MarkEdit-natural-scrolling](https://github.com/MarkEdit-app/MarkEdit-natural-scrolling) Enable natural scrolling.
-- [MarkEdit-mte](https://github.com/MarkEdit-app/MarkEdit-mte) Markdown Table Editor.
-- [MarkEdit-lang-vue](https://github.com/MarkEdit-app/MarkEdit-lang-vue) Vue Language Package.
-- [MarkEdit-highlight](https://github.com/MarkEdit-app/MarkEdit-highlight) Text Highlight.
+- [MarkEdit-authorship](https://github.com/cinkoman/MarkEdit-authorship) iA Writer-style AI authorship rainbow highlighting (by [@cinkoman](https://github.com/cinkoman))
 - [MarkEdit-devtools](https://github.com/MarkEdit-app/MarkEdit-devtools) Dev Tools.
+- [MarkEdit-enhanced-paste](https://github.com/MarkEdit-app/MarkEdit-enhanced-paste) Additional paste functionality.
+- [MarkEdit-highlight](https://github.com/MarkEdit-app/MarkEdit-highlight) Text Highlight.
+- [MarkEdit-lang-vue](https://github.com/MarkEdit-app/MarkEdit-lang-vue) Vue Language Package.
+- [MarkEdit-mte](https://github.com/MarkEdit-app/MarkEdit-mte) Markdown Table Editor.
+- [MarkEdit-natural-scrolling](https://github.com/MarkEdit-app/MarkEdit-natural-scrolling) Enable natural scrolling.
+- [MarkEdit-preview](https://github.com/MarkEdit-app/MarkEdit-preview) HTML preview.
 - [MarkEdit-prettier](https://github.com/MarkEdit-app/MarkEdit-prettier) Prettier.
+- [MarkEdit-proofreading](https://github.com/MarkEdit-app/MarkEdit-proofreading) Grammar checker based on Harper.
 - [MarkEdit-reference-style-links](https://github.com/MarkEdit-app/MarkEdit-reference-style-links) Insert reference style links easily.
+- [MarkEdit-vim](https://github.com/MarkEdit-app/MarkEdit-vim) Vim Keybindings.
 
 ## List of Themes
 
