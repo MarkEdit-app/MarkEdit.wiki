@@ -125,7 +125,7 @@ The `~/Library/Containers/app.cyan.markedit/Data/Documents/settings.json` file w
   "general.defaultOpenDirectory" : "~/Downloads",
   "general.defaultSaveDirectory" : "~/Desktop",
   "general.disableCorsRestrictions" : false,
-  "general.preferredTerminalApp": nil,
+  "general.preferredTerminalApp": null,
   "general.mainWindowHotKey" : {
     "key" : "M",
     "modifiers" : [
