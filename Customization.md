@@ -125,6 +125,7 @@ The `~/Library/Containers/app.cyan.markedit/Data/Documents/settings.json` file w
   "general.defaultOpenDirectory" : "~/Downloads",
   "general.defaultSaveDirectory" : "~/Desktop",
   "general.disableCorsRestrictions" : false,
+  "general.preferredTerminalApp": nil,
   "general.mainWindowHotKey" : {
     "key" : "M",
     "modifiers" : [
@@ -287,6 +288,12 @@ The default directory for saving files. For example, always open files from `~/D
 Whether to disable [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS) restrictions and allow [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API) to work with any URL.
 
 > If not provided, CORS restrictions will be enforced.
+
+### general.preferredTerminalApp
+
+The bundle identifier of the preferred terminal application, used to execute Pandoc commands. For example, `"com.apple.Terminal"`.
+
+> If not provided, MarkEdit detects installed popular terminal apps.
 
 ### general.mainWindowHotKey
 
