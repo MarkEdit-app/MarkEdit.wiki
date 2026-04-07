@@ -15,6 +15,7 @@ This page showcases several extension examples built on top of the [MarkEdit-api
 - [MarkEdit-devtools](https://github.com/MarkEdit-app/MarkEdit-devtools) Dev Tools.
 - [MarkEdit-enhanced-paste](https://github.com/MarkEdit-app/MarkEdit-enhanced-paste) Additional paste functionality.
 - [MarkEdit-highlight](https://github.com/MarkEdit-app/MarkEdit-highlight) Text Highlight.
+- [MarkEdit-hitl-review](https://github.com/beauzone/MarkEdit-hitl-review) Structured Human-in-the-Loop document review with multi-reviewer attribution. (by [@beauzone](https://github.com/beauzone))
 - [MarkEdit-lang-vue](https://github.com/MarkEdit-app/MarkEdit-lang-vue) Vue Language Package.
 - [MarkEdit-mte](https://github.com/MarkEdit-app/MarkEdit-mte) Markdown Table Editor.
 - [MarkEdit-natural-scrolling](https://github.com/MarkEdit-app/MarkEdit-natural-scrolling) Enable natural scrolling.
