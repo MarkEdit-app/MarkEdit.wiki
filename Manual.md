@@ -163,6 +163,10 @@ The reason behind this is that we cannot do any better than Pandoc, if you write
 
 The Pandoc [default file](https://pandoc.org/MANUAL.html#defaults-files) is located at `~/Library/Containers/app.cyan.markedit/Data/Documents/pandoc.yaml`, you can change options and variables there to better fit your needs.
 
+> [!TIP]
+>
+> You can also use [mdfmt](https://github.com/mnott/mdfmt), created by [@mnott](https://github.com/mnott). More details are available [here](https://github.com/MarkEdit-app/MarkEdit/issues/1341).
+
 ## Customizing The Editor
 
 MarkEdit offers a "shy" way to keep the UI clean while leave an opportunity to let some users customize the app, relies on these files:
