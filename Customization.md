@@ -124,8 +124,9 @@ The `~/Library/Containers/app.cyan.markedit/Data/Documents/settings.json` file w
   "general.updateBehavior" : "quiet",
   "general.defaultOpenDirectory" : "~/Downloads",
   "general.defaultSaveDirectory" : "~/Desktop",
+  "general.disableOpenPanelOptions" : true,
   "general.disableCorsRestrictions" : false,
-  "general.preferredTerminalApp": null,
+  "general.preferredTerminalApp" : null,
   "general.mainWindowHotKey" : {
     "key" : "M",
     "modifiers" : [
@@ -282,6 +283,12 @@ The default directory for opening files. For example, always open files from `~/
 The default directory for saving files. For example, always open files from `~/Desktop`.
 
 > If not provided, the default behavior is to use the last accessed directory.
+
+### general.disableOpenPanelOptions
+
+Whether to disable options in the file open panel.
+
+> If not provided, the default value is true in macOS Tahoe and later because having it can lead to performance issues.
 
 ### general.disableCorsRestrictions
 
