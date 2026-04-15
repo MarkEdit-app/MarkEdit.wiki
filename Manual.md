@@ -131,7 +131,11 @@ Alternatively, you can also open it by pressing ⇧ ⌘ I (press again to dismis
 
 ### Custom Statistics Rules
 
-Define custom counting rules for the Statistics panel in `statistics-rules.json`.
+Define custom counting rules for the Statistics panel in:
+
+```
+~/Library/Containers/app.cyan.markedit/Data/Documents/statistics-rules.json
+```
 
 Each rule has three fields:
 
