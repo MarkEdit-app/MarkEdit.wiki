@@ -143,7 +143,7 @@ Each rule has three fields:
 |-------|------|-------------|
 | `title` | String | Label shown in the Statistics panel |
 | `icon` | String | [SF Symbol](https://developer.apple.com/sf-symbols/) name |
-| `pattern` | String | [Swift Regex](https://developer.apple.com/documentation/swift/regex) pattern to match |
+| `pattern` | String | Regular expression pattern to match |
 
 Rules with zero matches are automatically hidden. Example:
 
