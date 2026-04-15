@@ -25,6 +25,8 @@ Note they only affect the main app, the appearance and behavior of the [Quick Lo
 > [!TIP]
 >
 > After editing these files, restart the app to make them take effect. To debug editor customizations, right click the editor, select `Inspect Element` to show the web inspector (or press `Option-Command-I`).
+>
+> For `pandoc.yaml` and `statistics-rules.json`, learn more [here](https://github.com/MarkEdit-app/MarkEdit/wiki/Manual).
 
 ## Editor Appearance and Behavior
 
