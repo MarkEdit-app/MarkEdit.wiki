@@ -129,6 +129,30 @@ To keep the UI clean, this is not visible by default. To enable it, right-click 
 
 Alternatively, you can also open it by pressing ⇧ ⌘ I (press again to dismiss).
 
+### Custom Statistics Rules
+
+Define custom counting rules for the Statistics panel in `statistics-rules.json`.
+
+Each rule has three fields:
+
+| Field | Type | Description |
+|-------|------|-------------|
+| `title` | String | Label shown in the Statistics panel |
+| `icon` | String | [SF Symbol](https://developer.apple.com/sf-symbols/) name |
+| `pattern` | String | [Swift Regex](https://developer.apple.com/documentation/swift/regex) pattern to match |
+
+Rules with zero matches are automatically hidden. Example:
+
+```json
+[
+  {
+    "title": "CJK Characters",
+    "icon": "character.textbox.zh",
+    "pattern": "[\\p{Han}\\u{3000}-\\u{303F}\\u{FF01}-\\u{FF60}\\u{FE30}-\\u{FE4F}\\u{2018}-\\u{201F}\\u{2013}\\u{2014}\\u{2026}]"
+  }
+]
+```
+
 ## System Extensions
 
 ### Quick Look Extension
