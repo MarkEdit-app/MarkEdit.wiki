@@ -9,6 +9,8 @@ MarkEdit relies on these files to customize some behaviors, including the editor
 ```
 ~/Library/Containers/app.cyan.markedit/Data/Documents/editor.css
 ~/Library/Containers/app.cyan.markedit/Data/Documents/editor.js
+~/Library/Containers/app.cyan.markedit/Data/Documents/pandoc.yaml
+~/Library/Containers/app.cyan.markedit/Data/Documents/statistics-rules.json
 ~/Library/Containers/app.cyan.markedit/Data/Documents/settings.json
 ```
 
