@@ -112,6 +112,7 @@ The `~/Library/Containers/app.cyan.markedit/Data/Documents/settings.json` file w
   "editor.autoCharacterPairs" : true,
   "editor.autoSaveWhenIdle" : false,
   "editor.closeAlwaysConfirmsChanges" : false,
+  "editor.restoreLastSelection" : true,
   "editor.indentBehavior" : "never",
   "editor.writingToolsBehavior" : "limited",
   "editor.headerFontSizeDiffs" : [5, 3, 1],
@@ -174,6 +175,12 @@ This feature requires `editor.closeAlwaysConfirmsChanges` to be disabled.
 Basically "Ask to keep changes when closing documents" in system settings, except that this is for MarkEdit only.
 
 > If not provided, the default behavior respects the system decision.
+
+### editor.restoreLastSelection
+
+Whether to restore the selection range from the previous edit session.
+
+> If not provided, the default behavior is to restore.
 
 ### editor.indentBehavior
 
