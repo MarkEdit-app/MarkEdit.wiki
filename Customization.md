@@ -104,6 +104,8 @@ As [mentioned](https://github.com/MarkEdit-app/MarkEdit/wiki/Philosophy#keep-the
 > [!TIP]
 >
 > You can press `Shift-Command-Comma` to quickly edit this file with your default text editor.
+>
+> You can add the [schema](https://github.com/MarkEdit-app/schemas/raw/refs/heads/main/settings.json) to your JSON editor (like VS Code) to have this file fully typed.
 
 The `~/Library/Containers/app.cyan.markedit/Data/Documents/settings.json` file was introduced for that purpose, these settings are for Pro users and are not visible in the Settings panel. For example:
 
