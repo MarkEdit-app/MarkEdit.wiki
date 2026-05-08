@@ -360,6 +360,7 @@ Markdown elements in MarkEdit generally have a class name with a `cm-md-` prefix
 | Strikethrough   | cm-md-strikethrough                                       |
 | Blockquote      | cm-md-quote, cm-md-quoteMark                              |
 | List Mark       | cm-md-listMark                                            |
+| Task            | cm-md-taskMarker, cm-md-taskMarker-checked, -unchecked    |
 | URL             | cm-md-url                                                 |
 | Link            | cm-md-link, cm-md-linkMark                                |
 | Code            | cm-md-inlineCode, cm-md-codeBlockWrapper, cm-md-codeBlock |
