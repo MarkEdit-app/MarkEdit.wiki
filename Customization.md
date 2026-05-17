@@ -133,6 +133,7 @@ The `~/Library/Containers/app.cyan.markedit/Data/Documents/settings.json` file w
   "general.defaultSaveDirectory" : "~/Desktop",
   "general.disableOpenPanelOptions" : true,
   "general.disableCorsRestrictions" : false,
+  "general.disabledWebKitFeatures" : [],
   "general.preferredTerminalApp" : null,
   "general.mainWindowHotKey" : {
     "key" : "M",
@@ -308,6 +309,14 @@ Whether to disable options in the file open panel.
 Whether to disable [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS) restrictions and allow [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API) to work with any URL.
 
 > If not provided, CORS restrictions will be enforced.
+
+### general.disabledWebKitFeatures
+
+An array of feature names to disable in WebKit. See [UnifiedWebPreferences.yaml](https://github.com/WebKit/WebKit/blob/main/Source/WTF/Scripts/Preferences/UnifiedWebPreferences.yaml) for the full list of names.
+
+For example: `["NotificationsEnabled", "PushAPIEnabled"]`.
+
+> If not provided, the default value is an empty array.
 
 ### general.preferredTerminalApp
 
