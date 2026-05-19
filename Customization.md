@@ -1,6 +1,8 @@
 > [!NOTE]
 >
 > This page is for those looking to customize the appearance and behavior of MarkEdit (as a user). To make changes to MarkEdit (as a developer), refer to [Development Guide](https://github.com/MarkEdit-app/MarkEdit/wiki/Development).
+>
+> For contributors: please read [Philosophy](https://github.com/MarkEdit-app/MarkEdit/wiki/Philosophy) and [Why MarkEdit](https://github.com/MarkEdit-app/MarkEdit/wiki/Why-MarkEdit) before submitting PRs that introduce behavioral changes.
 
 ## Entries
 
