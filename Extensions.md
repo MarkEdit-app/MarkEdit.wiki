@@ -24,6 +24,7 @@ This page showcases several extension examples built on top of the [MarkEdit-api
 - [MarkEdit-proofreading](https://github.com/MarkEdit-app/MarkEdit-proofreading) Grammar checker based on Harper.
 - [MarkEdit-reference-style-links](https://github.com/MarkEdit-app/MarkEdit-reference-style-links) Insert reference style links easily.
 - [MarkEdit-vim](https://github.com/MarkEdit-app/MarkEdit-vim) Vim Keybindings.
+- [MarkEdit-wikilinks](https://github.com/nuc/MarkEdit-wikilinks) `[[wikilinks]]` for MarkEdit (by [@nuc](https://github.com/nuc)).
 
 ## List of Themes
 
