@@ -134,7 +134,7 @@ The `~/Library/Containers/app.cyan.markedit/Data/Documents/settings.json` file w
   "general.defaultOpenDirectory" : "~/Downloads",
   "general.defaultSaveDirectory" : "~/Desktop",
   "general.disableOpenPanelOptions" : true,
-  "general.disableCorsRestrictions" : false,
+  "general.disableCorsRestrictions" : true,
   "general.disabledWebKitFeatures" : [],
   "general.preferredTerminalApp" : null,
   "general.mainWindowHotKey" : {
@@ -310,7 +310,7 @@ Whether to disable options in the file open panel.
 
 Whether to disable [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS) restrictions and allow [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API) to work with any URL.
 
-> If not provided, CORS restrictions will be enforced.
+> If not provided, CORS restrictions are not enforced.
 
 ### general.disabledWebKitFeatures
 
