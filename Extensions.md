@@ -13,6 +13,7 @@ This page showcases several extension examples built on top of the [MarkEdit-api
 - [MarkEdit-ai-writer](https://github.com/MarkEdit-app/MarkEdit-ai-writer) AI writer based on Foundation Models.
 - [MarkEdit-authorship](https://github.com/cinkoman/MarkEdit-authorship) iA Writer-style AI authorship rainbow highlighting (by [@cinkoman](https://github.com/cinkoman))
 - [MarkEdit-devtools](https://github.com/MarkEdit-app/MarkEdit-devtools) Dev Tools.
+- [MarkEdit-direct-preview](https://github.com/Squarelight-ai/markedit-direct-preview) A setup helper for the preview extension. (by [@Squarelight-ai](https://github.com/Squarelight-ai))
 - [MarkEdit-enhanced-paste](https://github.com/MarkEdit-app/MarkEdit-enhanced-paste) Additional paste functionality.
 - [MarkEdit-highlight](https://github.com/MarkEdit-app/MarkEdit-highlight) Text Highlight.
 - [MarkEdit-hitl-review](https://github.com/beauzone/MarkEdit-hitl-review) Structured Human-in-the-Loop document review with multi-reviewer attribution. (by [@beauzone](https://github.com/beauzone))
