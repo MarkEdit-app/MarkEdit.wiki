@@ -170,6 +170,8 @@ Note that the Quick Look extension is intentionally kept simple, it is much smal
 > [!NOTE]
 >
 > It may not work in some cases, check [#448](https://github.com/MarkEdit-app/MarkEdit/issues/448) for details.
+>
+> With the latest [MarkEdit-preview](https://github.com/MarkEdit-app/MarkEdit-preview) extension, Quick Look can also render Markdown as HTML.
 
 ### Finder Extension
 
