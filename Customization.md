@@ -128,8 +128,6 @@ The `~/Library/Containers/app.cyan.markedit/Data/Documents/settings.json` file w
   },
   "editor.nativeSearchQuerySync" : false,
   "editor.customToolbarItems" : [],
-  "general.useClassicInterface" : false,
-  "general.visualEffectType" : "glass",
   "general.updateBehavior" : "quiet",
   "general.defaultOpenDirectory" : "~/Downloads",
   "general.defaultSaveDirectory" : "~/Desktop",
@@ -261,18 +259,6 @@ The `menuName` value must refer to a valid submenu in the main menu. If the menu
 The `icon` value must be a valid [SF Symbol](https://developer.apple.com/sf-symbols/) name. You can browse available symbols using the official SF Symbols app or [third-party websites](https://hotpot.ai/free-icons).
 
 > After adding these items, relaunch the app and customize the toolbar to use them.
-
-### general.useClassicInterface
-
-On macOS Tahoe, enable this to go back to the classic aesthetics, instead of [Liquid Glass](https://www.apple.com/os/macos/).
-
-> If not provided, the default is to enable Liquid Glass.
-
-### general.visualEffectType
-
-On macOS Tahoe with new aesthetics, set this to `blur` or `glass` to change the visual effect of some UI components.
-
-> If not provided, the default is to use glass effects.
 
 ### general.updateBehavior
 
