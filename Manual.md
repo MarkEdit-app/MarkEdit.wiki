@@ -195,6 +195,8 @@ The Pandoc [default file](https://pandoc.org/MANUAL.html#defaults-files) is loca
 
 > [!TIP]
 >
+> See [#1464](https://github.com/MarkEdit-app/MarkEdit/issues/1464) for math rendering preferences.
+>
 > You can also use [mdfmt](https://github.com/mnott/mdfmt), created by [@mnott](https://github.com/mnott). More details are available [here](https://github.com/MarkEdit-app/MarkEdit/issues/1341).
 
 ## Customizing The Editor
