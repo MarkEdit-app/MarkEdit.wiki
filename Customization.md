@@ -127,6 +127,7 @@ The `~/Library/Containers/app.cyan.markedit/Data/Documents/settings.json` file w
     "[“”]" : "\""
   },
   "editor.nativeSearchQuerySync" : false,
+  "editor.toolbarTranslucency" : "regular",
   "editor.customToolbarItems" : [],
   "general.updateBehavior" : "quiet",
   "general.defaultOpenDirectory" : "~/Downloads",
@@ -239,6 +240,12 @@ For example, you can use the below configuration to ignore the difference betwee
 Whether to sync the search query from native apps. For example, automatically populates the search bar with the query you entered in TextEdit.
 
 > If not provided, the default is to ignore them.
+
+### editor.toolbarTranslucency
+
+Change the toolbar translucency, supported values: `regular`, `light`, or `heavy`.
+
+> If not provided, the default value is `regular`.
 
 ### editor.customToolbarItems
 
