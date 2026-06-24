@@ -127,8 +127,8 @@ The `~/Library/Containers/app.cyan.markedit/Data/Documents/settings.json` file w
     "[“”]" : "\""
   },
   "editor.nativeSearchQuerySync" : false,
+  "editor.toolbarTranslucency" : "regular",
   "editor.customToolbarItems" : [],
-  "general.visualEffectType" : "glass",
   "general.updateBehavior" : "quiet",
   "general.defaultOpenDirectory" : "~/Downloads",
   "general.defaultSaveDirectory" : "~/Desktop",
@@ -241,6 +241,12 @@ Whether to sync the search query from native apps. For example, automatically po
 
 > If not provided, the default is to ignore them.
 
+### editor.toolbarTranslucency
+
+Change the toolbar translucency, supported values: `regular`, `light`, or `heavy`.
+
+> If not provided, the default value is `regular`.
+
 ### editor.customToolbarItems
 
 Define customized toolbar items like this:
@@ -260,12 +266,6 @@ The `menuName` value must refer to a valid submenu in the main menu. If the menu
 The `icon` value must be a valid [SF Symbol](https://developer.apple.com/sf-symbols/) name. You can browse available symbols using the official SF Symbols app or [third-party websites](https://hotpot.ai/free-icons).
 
 > After adding these items, relaunch the app and customize the toolbar to use them.
-
-### general.visualEffectType
-
-On macOS Tahoe with new aesthetics, set this to `blur` or `glass` to change the visual effect of some UI components.
-
-> If not provided, the default is to use glass effects.
 
 ### general.updateBehavior
 
