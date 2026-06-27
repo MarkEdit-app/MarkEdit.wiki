@@ -245,6 +245,8 @@ Whether to sync the search query from native apps. For example, automatically po
 
 Change the toolbar translucency, supported values: `regular`, `light`, or `heavy`.
 
+This requires macOS Tahoe or later.
+
 > If not provided, the default value is `regular`.
 
 ### editor.customToolbarItems
