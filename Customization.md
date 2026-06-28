@@ -127,7 +127,7 @@ The `~/Library/Containers/app.cyan.markedit/Data/Documents/settings.json` file w
     "[“”]" : "\""
   },
   "editor.nativeSearchQuerySync" : false,
-  "editor.toolbarTranslucency" : "regular",
+  "editor.toolbarTranslucency" : "default",
   "editor.customToolbarItems" : [],
   "general.updateBehavior" : "quiet",
   "general.defaultOpenDirectory" : "~/Downloads",
@@ -243,15 +243,15 @@ Whether to sync the search query from native apps. For example, automatically po
 
 ### editor.toolbarTranslucency
 
-Change the toolbar translucency, supported values: `regular`, `light`, or `heavy`.
+Change the toolbar translucency, presets: `readable`, `default`, or `vibrant`.
 
 To fine-tune, a custom 3-value number string is supported as `backdropBlur, tintedOpacity, plainOpacity`.
 
-For example, `regular` internally resolves to `8, 0.7, 0.4`.
+For example, `default` internally resolves to `8, 0.7, 0.4`.
 
 This requires macOS Tahoe or later.
 
-> If not provided, the default value is `regular`.
+> If not provided, the default value is `default`.
 
 ### editor.customToolbarItems
 
