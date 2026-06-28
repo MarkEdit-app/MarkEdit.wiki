@@ -245,6 +245,10 @@ Whether to sync the search query from native apps. For example, automatically po
 
 Change the toolbar translucency, supported values: `regular`, `light`, or `heavy`.
 
+To fine-tune, a custom 3-value number string is supported as `backdropBlur, tintedOpacity, plainOpacity`.
+
+For example, `regular` internally resolves to `8, 0.7, 0.4`.
+
 This requires macOS Tahoe or later.
 
 > If not provided, the default value is `regular`.
