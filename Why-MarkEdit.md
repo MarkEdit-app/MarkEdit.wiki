@@ -4,7 +4,7 @@ We have lots of cross-platform editors already, way too enough, let's bring some
 
 MarkEdit is built for those who still love _aesthetic_ macOS apps. As a decent document-based app, you get lots of awesome features that you are familiar with for free.
 
-We respect macOS conventions entirely, including UI controls, key bindings, etc. All native features are kept, such as force-touching a word to look up, force-touching a link to preview, option-esc to complete words, and check spelling while typing. One more thing, [Inline Predictions](https://github.com/MarkEdit-app/MarkEdit/wiki/Manual#inline-predictive-text) in macOS Sonoma and [Writing Tools](https://www.apple.com/apple-intelligence/) in macOS Sequoia work perfectly in MarkEdit.
+We respect macOS conventions entirely, including UI controls, key bindings, etc. All native features are kept, such as force-touching a word to look up, force-touching a link to preview, option-esc to complete words, and check spelling while typing (including the enhanced grammar checker in macOS Golden Gate). One more thing, [Inline Predictions](https://github.com/MarkEdit-app/MarkEdit/wiki/Manual#inline-predictive-text) in macOS Sonoma and [Writing Tools](https://www.apple.com/apple-intelligence/) in macOS Sequoia work perfectly in MarkEdit.
 
 ## Incredibly Fast
 
