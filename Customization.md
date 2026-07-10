@@ -89,7 +89,7 @@ interface MarkEdit {
 
 You can take control of the editor by leveraging [CodeMirror extensions](https://codemirror.net/docs/extensions/).
 
-For a complete example, refer to [Example (Markdown Table Editor)](https://github.com/MarkEdit-app/MarkEdit-mte) and [List of Extensions](https://github.com/MarkEdit-app/MarkEdit/wiki/Extensions#list-of-extensions).
+For a complete example, refer to [Example (Markdown Table Editor)](https://github.com/MarkEdit-app/MarkEdit-mte) and [MarkEdit Extensions](https://markedit-app.github.io/extensions/#extensions).
 
 ### Custom Themes
 
@@ -97,7 +97,7 @@ To keep the app simple, we are not going to add more built-in themes.
 
 If you want to build your own themes, the best way to do it is to rely on the [markedit-theming](https://github.com/MarkEdit-app/MarkEdit-theming) package.
 
-Refer to [List of Themes](https://github.com/MarkEdit-app/MarkEdit/wiki/Extensions#list-of-themes) for examples.
+Refer to [MarkEdit Themes](https://markedit-app.github.io/extensions/#themes) for examples.
 
 ## Advanced Settings
 
