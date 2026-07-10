@@ -1,3 +1,11 @@
+> [!WARNING]
+>
+> This page has moved to **[MarkEdit Extensions](https://markedit-app.github.io/extensions/)** and is no longer maintained.
+>
+> It remains here solely to preserve existing links and anchors.
+
+---
+
 ## Examples
 
 This page showcases several extension examples built on top of the [MarkEdit-api](https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#markedit-api).
