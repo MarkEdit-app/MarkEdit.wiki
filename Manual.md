@@ -157,6 +157,39 @@ Rules with zero matches are automatically hidden. Example:
 ]
 ```
 
+## Using URL Schemes
+
+You can open MarkEdit from other apps using the url scheme `markedit://`.
+
+To create new files, set parameters like this:
+
+```
+markedit://new-file?filename=[filename]&initial-content=[initial-content]
+```
+
+Both `filename` and `initial-content` are optional, they must be properly url encoded.
+
+To bring up the open panel, use:
+
+```
+markedit://open
+```
+
+To open a file with its path, use:
+
+```
+markedit://open?path=[file-path]
+```
+
+To install extensions, use:
+
+```
+markedit://install-extension?id=[id]
+markedit://install-extension?url=[url]
+```
+
+See [MarkEdit Extensions](https://markedit-app.github.io/extensions/) for example.
+
 ## System Extensions
 
 ### Quick Look Extension
