@@ -119,6 +119,7 @@ The `~/Library/Containers/app.cyan.markedit/Data/Documents/settings.json` file w
   "editor.restoreLastSelection" : true,
   "editor.indentBehavior" : "never",
   "editor.writingToolsBehavior" : "limited",
+  "editor.undoGroupingInterval" : 300,
   "editor.headerFontSizeDiffs" : [5, 3, 1],
   "editor.visibleWhitespaceCharacter" : "·‌",
   "editor.visibleLineBreakCharacter" : "¬",
@@ -201,6 +202,12 @@ For macOS Sequoia and higher, controls the [Writing Tools](https://www.apple.com
 Possible values are (letter case matters): `complete` for an inline experience, `limited` for a panel experience, and `none` to opt it out.
 
 > If not provided, the default behavior respects the system decision.
+
+### editor.undoGroupingInterval
+
+Maximum time in milliseconds between edits for them to be grouped into a single undo step.
+
+> If not provided, the default value is 300ms.
 
 ### editor.headerFontSizeDiffs
 
