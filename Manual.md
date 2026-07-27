@@ -212,9 +212,9 @@ MarkEdit has a Finder extension for quickly creating new untitled text files, fr
 
 To enable it, go to `System Settings` > `General` > `Login Items & Extensions`, and make sure MarkEdit's `File Provider` extension is enabled.
 
-> [!TIP]
+> [!WARNING]
 >
-> On older versions of macOS, go to `System Settings` > `Privacy & Security` > `Extensions` instead.
+> This is deprecated and will be removed from the app.
 
 ## Pandoc
 
