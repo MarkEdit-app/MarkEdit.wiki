@@ -214,7 +214,7 @@ To enable it, go to `System Settings` > `General` > `Login Items & Extensions`, 
 
 > [!WARNING]
 >
-> This is deprecated and will be removed from the app.
+> This is deprecated and will be removed from the app, see [#1627](https://github.com/MarkEdit-app/MarkEdit/issues/1627) for details.
 
 ## Pandoc
 
