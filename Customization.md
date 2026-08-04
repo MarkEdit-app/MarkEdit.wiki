@@ -282,7 +282,7 @@ The `icon` value must be a valid [SF Symbol](https://developer.apple.com/sf-symb
 
 ### general.updateBehavior
 
-Defines the behavior for presenting new app versions, valid values: `quiet`, `notify`, and `never`.
+Defines the behavior for presenting new app versions, valid values: `never`, `quiet`, `notify`, and `automatic` (installs on next launch).
 
 > If not provided, the default value is `quiet`.
 
