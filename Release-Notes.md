@@ -1,3 +1,37 @@
+## [v1.34.0](https://github.com/MarkEdit-app/MarkEdit/releases/tag/v1.34.0) Release Notes
+
+### Extensions Manager
+
+You can now install, update, and manage extensions directly from within the app.
+
+<img src="https://github.com/MarkEdit-app/MarkEdit/raw/main/Screenshots/extensions.png" width="800" alt="MarkEdit Extensions">
+
+As part of this change, the built-in [language-data](https://github.com/MarkEdit-app/MarkEdit-language-data) package has been converted into an extension. This reduces the app's bundle size while allowing the package to support many more programming languages. If you use fenced code blocks and want syntax highlighting, simply install the [Language Data](https://markedit-app.github.io/extensions/#markedit-language-data) extension from the extensions manager.
+
+> [!TIP]
+>
+> See [#1287](https://github.com/MarkEdit-app/MarkEdit/issues/1287) to learn more.
+>
+> You are welcome to [submit extensions](https://github.com/MarkEdit-app/extensions#contributing) to the registry.
+
+### In-App Updates
+
+MarkEdit can now update itself directly from GitHub releases, eliminating the need to manually download and replace the app.
+
+You can customize this behavior with [general.updateBehavior](https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#generalupdatebehavior).
+
+### Feature Deprecation
+
+The [Finder Extension](https://github.com/MarkEdit-app/MarkEdit/wiki/Manual#finder-extension) has been removed. See [#1627](https://github.com/MarkEdit-app/MarkEdit/issues/1627) for the rationale behind this change.
+
+### Performance and Quality
+
+This release also includes a wide range of performance and quality improvements. Editor scrolling is smoother, startup is faster, and typing responsiveness has been improved.
+
+Despite introducing major features such as the extensions manager and in-app updates, the app bundle is now even smaller thanks to extensive optimizations.
+
+<br>
+
 ## [v1.27.0](https://github.com/MarkEdit-app/MarkEdit/releases/tag/v1.27.0) Release Notes
 
 ### Ready for macOS Tahoe
@@ -16,6 +50,8 @@ Please refer to the sample extension [MarkEdit-ai-writer](https://github.com/Mar
 
 <img src="https://raw.githubusercontent.com/MarkEdit-app/MarkEdit-ai-writer/main/screenshots/02.png" width=360 alt="MarkEdit-ai-writer">
 
+<br>
+
 ## [v1.25.0](https://github.com/MarkEdit-app/MarkEdit/releases/tag/v1.25.0) Release Notes
 
 ### New Design (Liquid Glass)
@@ -31,6 +67,8 @@ defaults write app.cyan.markedit com.apple.SwiftUI.IgnoreSolariumLinkedOnCheck -
 > [!NOTE]
 >
 > This is not needed once macOS Tahoe is officially released.
+
+<br>
 
 ## [v1.23.0](https://github.com/MarkEdit-app/MarkEdit/releases/tag/v1.23.0) Release Notes
 
