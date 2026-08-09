@@ -58,7 +58,7 @@ xcodebuild test -project MarkEdit.xcodeproj -scheme MarkEditCoreTests -destinati
   - `MarkEditMac/Modules/Sources/DiffKit/Resources`
 - SwiftLint: `MarkEditTools/Plugins/SwiftLint`
 
-## Notarization
+## Building Installer (MarkEdit.dmg)
 
 1. Archive and export a signed distribution (*.app), e.g., Developer ID distribution.
 2. Create an installer (*.dmg) with the [create-dmg](https://github.com/sindresorhus/create-dmg) tool.
@@ -72,6 +72,18 @@ xcrun notarytool log <request-id> --keychain-profile "notarytool-password" notar
 xcrun stapler staple MarkEdit.dmg
 ```
 
+## Building Update Archive (UpdateArchive.zip)
+
+```
+ditto -c -k --keepParent MarkEdit.app notarize.zip
+
+xcrun notarytool submit notarize.zip --keychain-profile "notarytool-password" --wait
+
+xcrun stapler staple MarkEdit.app
+
+ditto -c -k --keepParent --sequesterRsrc MarkEdit.app UpdateArchive.zip
+```
+
 As a prerequisite, we need to config the credentials with `xcrun notarytool store-credentials`.
 
 For more information, see [Customizing the notarization workflow](https://developer.apple.com/documentation/security/notarizing_macos_software_before_distribution/customizing_the_notarization_workflow).
@@ -82,6 +94,7 @@ For more information, see [Customizing the notarization workflow](https://develo
 - [ ] Tag the main branch with name `v1.20.0` (w/ `v`)
 - [ ] Name the release `1.20.0` (w/o `v`)
 - [ ] Upload `MarkEdit-1.20.0.dmg` and `ReleaseInfo.json` to assets
+- [ ] Upload `UpdateArchive.zip` for in-app updater
 - [ ] Provide a concise description, avoid using bullets
 - [ ] Publish and test upgrading from an old build
 
