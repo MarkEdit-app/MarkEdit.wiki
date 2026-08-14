@@ -4,7 +4,7 @@ Accessibility is not just something nice to have, it is a crucial part of every 
 
 ## Keep the app dead simple, make settings minimum
 
-We wouldn't be adding lots of features in the future, the app you see right now has almost finished its iteration. You don't have lots of ways to customize the app, and this makes people like us conformable.
+We wouldn't be adding lots of features in the future, the app you see right now has almost finished its iteration. You don't have lots of ways to customize the app, and this makes people like us comfortable.
 
 ## Don't do everything, do enough things the correct way
 
