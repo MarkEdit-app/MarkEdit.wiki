@@ -1,11 +1,3 @@
-## Markdown syntax should always be visible, instead of hidden
-
-There're lots of WYSIWYG Markdown editors, but we have no interest in joining the party, we want to see every keystroke clearly, [why](https://daringfireball.net/linked/2021/03/05/snell-ios-markdown-editors).
-
-> [!TIP]
->
-> See: [Why MarkEdit](https://github.com/MarkEdit-app/MarkEdit/wiki/Why-MarkEdit#feature-poor) for some solutions.
-
 ## Great products should be accessible
 
 Accessibility is not just something nice to have, it is a crucial part of every excellent product, everyone on the planet has equal right to use a service.
@@ -26,10 +18,6 @@ The industry already has way too many unnecessary duplicate efforts, lots of pro
 
 Don't worry about that too much, releases are published to [GitHub Releases](https://github.com/MarkEdit-app/MarkEdit/releases) with [notarization](https://developer.apple.com/documentation/security/notarizing_macos_software_before_distribution) enabled, which means it is still from an identified developer, in a sandboxed environment.
 
-> [!NOTE]
->
-> The only downside is that you'll need to install updates manually (will be notified), as we don't want to bundle an updater that is much bigger than the app itself. Except for critical bug fixes, we'll reduce the release cadence to monthly.
-
 ## Use technologies correctly
 
-There's no silver bullet, but there're scenarios. MarkEdit uses WebKit for text editing, SwiftUI for settings, and AppKit for all the rest. Is code always better than storyboards? Is auto layout the goto solution for all situations? The answer is always `it depends on the scenario`. For example, frames are much better for animations, and storyboards work way better for menu creation.
+There's no silver bullet, but there're scenarios. MarkEdit uses WebKit for text editing, SwiftUI for settings, and AppKit for all the rest. Is code always better than storyboards? Is auto layout the goto solution for all situations? The answer is always `it depends on the scenario`.
