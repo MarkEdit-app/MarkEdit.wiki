@@ -12,11 +12,7 @@ The industry already has way too many unnecessary duplicate efforts, lots of pro
 
 ## Be a good macOS citizen
 
-~MarkEdit is an open-source project, we can publish it outside the Mac App Store, but we won't. We believe the Mac App Store is part of the ecosystem, it ensures a more solid experience for users. If something cannot be done in a sandboxed environment, we will just give up.~
-
-**Things changed as of Oct 2023, we decided to say goodbye to the Mac App Store, see: [#368](https://github.com/MarkEdit-app/MarkEdit/issues/368).**
-
-Don't worry about that too much, releases are published to [GitHub Releases](https://github.com/MarkEdit-app/MarkEdit/releases) with [notarization](https://developer.apple.com/documentation/security/notarizing_macos_software_before_distribution) enabled, which means it is still from an identified developer, in a sandboxed environment.
+We respect every detail that makes a macOS app feel native, embrace the platform features you already know and love, and make you feel right at home from every perspective.
 
 ## Use technologies correctly
 
