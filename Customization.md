@@ -1,12 +1,12 @@
 > [!NOTE]
 >
-> This page is for those looking to customize the appearance and behavior of MarkEdit (as a user). To make changes to MarkEdit (as a developer), refer to [Development Guide](https://github.com/MarkEdit-app/MarkEdit/wiki/Development).
+> This page is for users who want to customize MarkEdit's appearance and behavior. Developers who want to modify MarkEdit itself should refer to the [Development Guide](https://github.com/MarkEdit-app/MarkEdit/wiki/Development).
 >
 > For contributors: please read [Philosophy](https://github.com/MarkEdit-app/MarkEdit/wiki/Philosophy) and [Why MarkEdit](https://github.com/MarkEdit-app/MarkEdit/wiki/Why-MarkEdit) before submitting PRs that introduce behavioral changes.
 
 ## Entries
 
-MarkEdit relies on these files to customize some behaviors, including the editor and some advanced settings:
+MarkEdit uses the following files for editor customizations and advanced settings:
 
 ```
 ~/Library/Containers/app.cyan.markedit/Data/Documents/editor.css
@@ -16,25 +16,25 @@ MarkEdit relies on these files to customize some behaviors, including the editor
 ~/Library/Containers/app.cyan.markedit/Data/Documents/settings.json
 ```
 
-You can add your own style sheets and JavaScript code to override appearance and behavior.
+You can add your own style sheets and JavaScript code to override the app's appearance and behavior.
 
-These files live in the `Documents` folder of MarkEdit, you can also open the folder from the main menu:
+These files are located in MarkEdit's `Documents` folder, which you can also open from the main menu:
 
 <img alt="Open Documents Folder" width="510" src="https://github.com/user-attachments/assets/4d0b0621-355f-469b-b5b5-2a9c23721444">
 
-Note they only affect the main app, the appearance and behavior of the [Quick Look extension](https://github.com/MarkEdit-app/MarkEdit/wiki/Manual#quick-look-extension) is not customizable.
+They affect only the main app. The appearance and behavior of the [Quick Look extension](https://github.com/MarkEdit-app/MarkEdit/wiki/Manual#quick-look-extension) cannot be customized.
 
 > [!TIP]
 >
-> After editing these files, restart the app to make them take effect. To debug editor customizations, right click the editor, select `Inspect Element` to show the web inspector (or press `Option-Command-I`).
+> After editing these files, restart the app for the changes to take effect. To debug editor customizations, right-click the editor and select `Inspect Element` to open the web inspector, or press `Option-Command-I`.
 >
 > For `pandoc.yaml` and `statistics-rules.json`, learn more [here](https://github.com/MarkEdit-app/MarkEdit/wiki/Manual).
 
 ## Editor Appearance and Behavior
 
-To change the appearance, just open `editor.css` and put your custom style sheets there.
+To change the editor's appearance, open `editor.css` and add your custom style sheets.
 
-For example, this style sheet enables "readable width" for the editor, it looks nicer when you prefer to edit files in full screen.
+For example, this style sheet gives the editor a more readable width when editing files in full screen.
 
 ```css
 .cm-content {
@@ -43,7 +43,7 @@ For example, this style sheet enables "readable width" for the editor, it looks 
 }
 ```
 
-If you like more margins when line numbers are off, try this one:
+If you prefer wider margins when line numbers are hidden, try this:
 
 ```css
 .cm-content {
@@ -52,9 +52,9 @@ If you like more margins when line numbers are off, try this one:
 }
 ```
 
-Similarly, `editor.js` is for customizing the behavior. There's `window.editor` to interact with, to check all available interfaces, refer to [index.ts](https://github.com/MarkEdit-app/MarkEdit/blob/main/CoreEditor/index.ts).
+Use `editor.js` to customize behavior. You can interact with `window.editor`; for all available interfaces, refer to [index.ts](https://github.com/MarkEdit-app/MarkEdit/blob/main/CoreEditor/index.ts).
 
-To leverage both files, here is also an advanced example showing us how to add a width guide to the editor: [#416](https://github.com/MarkEdit-app/MarkEdit/issues/416#issuecomment-1825766637).
+For an advanced example that uses both files to add a width guide to the editor, see [#416](https://github.com/MarkEdit-app/MarkEdit/issues/416#issuecomment-1825766637).
 
 If you have lots of customizations and would like to manage them separately, there are now two folders:
 
@@ -63,13 +63,13 @@ If you have lots of customizations and would like to manage them separately, the
 ~/Library/Containers/app.cyan.markedit/Data/Documents/scripts
 ```
 
-Put your `.css` and `.js` files in there and you're done. Please note that the order of code injection is not guaranteed.
+Place your `.css` and `.js` files in these folders. The order in which the code is injected is not guaranteed.
 
 ## MarkEdit-api
 
-Inspired by [#627](https://github.com/MarkEdit-app/MarkEdit/issues/627), MarkEdit now supports programmable interfaces as [MarkEdit-api](https://github.com/MarkEdit-app/MarkEdit-api).
+Inspired by [#627](https://github.com/MarkEdit-app/MarkEdit/issues/627), MarkEdit now provides programmable interfaces through [MarkEdit-api](https://github.com/MarkEdit-app/MarkEdit-api).
 
-There is a global object called `MarkEdit` that offers many interfaces, here are some of them:
+The global `MarkEdit` object provides many interfaces, including:
 
 ```ts
 interface MarkEdit {
@@ -87,13 +87,13 @@ interface MarkEdit {
 }
 ```
 
-You can take control of the editor by leveraging [CodeMirror extensions](https://codemirror.net/docs/extensions/).
+You can control the editor through [CodeMirror extensions](https://codemirror.net/docs/extensions/).
 
 For a complete example, refer to [Example (Markdown Table Editor)](https://github.com/MarkEdit-app/MarkEdit-mte) and [MarkEdit Extensions](https://markedit-app.github.io/extensions/#extensions).
 
 ### Custom Themes
 
-To keep the app simple, we are not going to add more built-in themes.
+To keep the app simple, we do not plan to add more built-in themes.
 
 If you want to build your own themes, the best way to do it is to rely on the [markedit-theming](https://github.com/MarkEdit-app/MarkEdit-theming) package.
 
@@ -101,15 +101,15 @@ Refer to [MarkEdit Themes](https://markedit-app.github.io/extensions/#themes) fo
 
 ## Advanced Settings
 
-As [mentioned](https://github.com/MarkEdit-app/MarkEdit/wiki/Philosophy#keep-the-app-dead-simple-make-settings-minimum), we would like to keep settings clean, but we have noticed an increasing demand for more settings.
+As [mentioned](https://github.com/MarkEdit-app/MarkEdit/wiki/Philosophy#keep-the-app-dead-simple-make-settings-minimum), we want to keep the settings clean, but we have seen growing demand for more options.
 
 > [!TIP]
 >
 > You can press `Shift-Command-Comma` to quickly edit this file with your default text editor.
 >
-> You can add the [schema](https://github.com/MarkEdit-app/schemas/raw/refs/heads/main/settings.json) to your JSON editor (like VS Code) to have this file fully typed.
+> You can add the [schema](https://github.com/MarkEdit-app/schemas/raw/refs/heads/main/settings.json) to a JSON editor such as VS Code for type information and validation.
 
-The `~/Library/Containers/app.cyan.markedit/Data/Documents/settings.json` file was introduced for that purpose, these settings are for Pro users and are not visible in the Settings panel. For example:
+The `~/Library/Containers/app.cyan.markedit/Data/Documents/settings.json` file provides these additional options. They are intended for advanced users and do not appear in the Settings panel. For example:
 
 ```json
 {
@@ -148,90 +148,90 @@ The `~/Library/Containers/app.cyan.markedit/Data/Documents/settings.json` file w
 }
 ```
 
-The file must be a valid JSON format and follow the spec strictly.
+The file must contain valid JSON and strictly follow the specification.
 
-Key values are all optional, but if they exist, they must follow the specification. Here are two examples of invalid key values in `settings.json`:
+All keys are optional, but any values you provide must follow the specification. Here are two examples of invalid values in `settings.json`:
 
 ```
 "editor.autoCharacterPairs" : "yes" // The value type is not boolean
 "editor.indentBehavior" : "all"     // The value is not recognized
 ```
 
-We don't like error-tolerant design, invalid key values will cause the entire `settings.json` file to be invalid.
+MarkEdit uses strict validation, so any invalid value makes the entire `settings.json` file invalid.
 
 ### editor.autoCharacterPairs
 
-Whether to automatically wrap selections with characters like `[]`, `**`, etc.
+Controls whether selections are automatically wrapped with characters such as `[]` and `**`.
 
 > If not provided, the default behavior is to wrap.
 
 ### editor.autoSaveWhenIdle
 
-Whether to save changes explicitly after stop typing for a while.
+Controls whether changes are saved after you stop typing for a while.
 
 When enabled, the editor does not show an "Edited" label after making changes.
 
 This feature requires `editor.closeAlwaysConfirmsChanges` to be disabled.
 
-> If not provided, the default behavior is not to do that.
+> If not provided, changes are not saved automatically.
 
 ### editor.closeAlwaysConfirmsChanges
 
-Basically "Ask to keep changes when closing documents" in system settings, except that this is for MarkEdit only.
+This is equivalent to "Ask to keep changes when closing documents" in System Settings, but applies only to MarkEdit.
 
-> If not provided, the default behavior respects the system decision.
+> If not provided, the system setting is used.
 
 ### editor.restoreLastSelection
 
-Whether to restore the selection range from the previous edit session.
+Controls whether the selection range from the previous editing session is restored.
 
 > If not provided, the default behavior is to restore.
 
 ### editor.indentBehavior
 
-Whether to indent paragraphs or lines, similar to list items.
+Controls whether paragraphs or lines are indented like list items.
 
-Possible values are (letter case matters): `paragraph` to indent all paragraphs, `line` to indent all lines, and `never` to opt it out.
+Possible values are (letter case matters): `paragraph` to indent all paragraphs, `line` to indent all lines, and `never` to disable indentation.
 
-> If not provided, the default behavior is not to do that.
+> If not provided, indentation is disabled.
 
 ### editor.writingToolsBehavior
 
-For macOS Sequoia and higher, controls the [Writing Tools](https://www.apple.com/apple-intelligence/) behavior.
+On macOS Sequoia and later, controls the behavior of [Writing Tools](https://www.apple.com/apple-intelligence/).
 
-Possible values are (letter case matters): `complete` for an inline experience, `limited` for a panel experience, and `none` to opt it out.
+Possible values are (letter case matters): `complete` for an inline experience, `limited` for a panel experience, and `none` to disable Writing Tools.
 
-> If not provided, the default behavior respects the system decision.
+> If not provided, the system setting is used.
 
 ### editor.undoGroupingInterval
 
-Maximum time in milliseconds between edits for them to be grouped into a single undo step.
+The maximum time, in milliseconds, between edits that are grouped into a single undo step.
 
 > If not provided, the default value is 300ms.
 
 ### editor.headerFontSizeDiffs
 
-An array of numbers to dynamically increase the font size of headers (from heading 1 to heading 6).
+An array of numbers that dynamically increase the font size of headings, from heading 1 to heading 6.
 
 > If not provided, the default values are [5, 3, 1]. For example, if the body text is 15px, heading 1 will be 20px.
 
 ## editor.visibleWhitespaceCharacter
 
-Character used to render whitespaces, takes effect only when "Render Invisibles" is enabled.
+The character used to display whitespace. This setting takes effect only when "Render Invisibles" is enabled.
 
 > If not provided, `·` is used. To hide them, use an empty string.
 
 ## editor.visibleLineBreakCharacter
 
-Character used to render line breaks, takes effect only when "Render Invisibles" is enabled.
+The character used to display line breaks. This setting takes effect only when "Render Invisibles" is enabled.
 
 > If not provided, `¬` is used. To hide them, use an empty string.
 
 ## editor.searchNormalizers
 
-A key-value map to provide normalizers for search queries, use a regex pattern as the key and the replacement string as the value.
+A key-value map of search-query normalizers. Use a regular expression as the key and the replacement string as the value.
 
-For example, you can use the below configuration to ignore the difference between curly quotes and straight quotes:
+For example, the following configuration ignores the difference between curly and straight quotes:
 
 ```json
 {
@@ -240,19 +240,19 @@ For example, you can use the below configuration to ignore the difference betwee
 }
 ```
 
-> If not provided, the default value is empty.
+> If not provided, the default value is an empty map.
 
 ### editor.nativeSearchQuerySync
 
-Whether to sync the search query from native apps. For example, automatically populates the search bar with the query you entered in TextEdit.
+Controls whether search queries are synchronized with native apps. For example, it can automatically populate the search bar with a query entered in TextEdit.
 
-> If not provided, the default is to ignore them.
+> If not provided, search queries from other apps are ignored.
 
 ### editor.toolbarTranslucency
 
-Change the toolbar translucency, presets: `readable`, `default`, or `vibrant`.
+Controls the toolbar translucency. Available presets are `readable`, `default`, and `vibrant`.
 
-To fine-tune, a custom 3-value number string is supported as `backdropBlur, tintedOpacity, plainOpacity`.
+For finer control, use a custom three-number string in the form `backdropBlur, tintedOpacity, plainOpacity`.
 
 For example, `default` internally resolves to `8, 0.7, 0.4`.
 
@@ -262,7 +262,7 @@ This requires macOS Tahoe or later.
 
 ### editor.customToolbarItems
 
-Define customized toolbar items like this:
+Defines custom toolbar items like this:
 
 ```json
 [
@@ -282,17 +282,17 @@ The `icon` value must be a valid [SF Symbol](https://developer.apple.com/sf-symb
 
 ### general.updateBehavior
 
-Defines the behavior for presenting new app versions, valid values: `never`, `quiet`, `notify`, and `automatic` (installs on next launch).
+Controls how new app versions are presented. Valid values are `never`, `quiet`, `notify`, and `automatic` (installs on next launch).
 
 > If not provided, the default value is `quiet`.
 
 ### general.checksForUpdates
 
-Whether to check for updates, set to `false` to disable automatic updates.
+Controls whether the app checks for updates. Set it to `false` to disable automatic update checks.
 
 > [!WARNING]
 >
-> Deprecated, use [general.updateBehavior](#generalupdatebehavior) instead.
+> Deprecated. Use [general.updateBehavior](#generalupdatebehavior) instead.
 
 ### general.defaultOpenDirectory
 
@@ -302,19 +302,19 @@ The default directory for opening files. For example, always open files from `~/
 
 ### general.defaultSaveDirectory
 
-The default directory for saving files. For example, always open files from `~/Desktop`.
+The default directory for saving files. For example, always save files to `~/Desktop`.
 
 > If not provided, the default behavior is to use the last accessed directory.
 
 ### general.disableOpenPanelOptions
 
-Whether to disable options in the file open panel.
+Controls whether options in the file-open panel are disabled.
 
-> If not provided, the default value is true in macOS Tahoe and later because having it can lead to performance issues.
+> If not provided, the default value is true on macOS Tahoe and later because enabling these options can cause performance issues.
 
 ### general.disableCorsRestrictions
 
-Whether to disable [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS) restrictions and allow [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API) to work with any URL.
+Controls whether [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS) restrictions are disabled, allowing the [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API) to work with any URL.
 
 > If not provided, CORS restrictions are not enforced.
 
@@ -328,13 +328,13 @@ For example: `["NotificationsEnabled", "PushAPIEnabled"]`.
 
 ### general.preferredTerminalApp
 
-The bundle identifier of the preferred terminal application, used to execute Pandoc commands. For example, `"com.apple.Terminal"`.
+The bundle identifier of the preferred terminal app used to run Pandoc commands. For example, `"com.apple.Terminal"`.
 
 > If not provided, MarkEdit detects installed popular terminal apps.
 
 ### general.mainWindowHotKey
 
-Define a hotkey to toggle the visibility of the main window. It must be in the following format (letter case matters):
+Defines a hotkey for toggling the visibility of the main window. Use the following format (letter case matters):
 
 ```json
 {
@@ -347,9 +347,9 @@ Define a hotkey to toggle the visibility of the main window. It must be in the f
 }
 ```
 
-For printable characters, just use their uppercase form. For example, `M`, `F`, `=`, `.`, etc.
+For printable characters, use their uppercase form. For example, `M`, `F`, `=`, or `.`.
 
-For non-printable characters, user their names. For example, `Tab`, `Return`, `F1` etc. (Check [here](https://github.com/MarkEdit-app/MarkEdit/blob/main/MarkEditMac/Sources/Main/AppHotKeys.swift#L144) for a list of all valid keys.)
+For non-printable characters, use their names. For example, `Tab`, `Return`, or `F1`. See the [list of valid keys](https://github.com/MarkEdit-app/MarkEdit/blob/main/MarkEditMac/Sources/Main/AppHotKeys.swift#L144).
 
 Valid modifiers are `Shift`, `Control`, `Command`, and `Option`; the order does not matter.
 
@@ -357,13 +357,13 @@ Valid modifiers are `Shift`, `Control`, `Command`, and `Option`; the order does 
 
 ## References
 
-If you are new to front-end development, we recommend documentations from Mozilla: [CSS reference](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference) and [JavaScript reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference).
+If you are new to frontend development, we recommend Mozilla's [CSS reference](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference) and [JavaScript reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference).
 
-To have the best experience in both light mode and dark mode, we recommend taking a look [Dark Mode in CSS](https://css-tricks.com/dark-modes-with-css/) and [Dark Mode Support in WebKit](https://webkit.org/blog/8840/dark-mode-support-in-webkit/).
+For the best experience in both light and dark modes, we recommend reading [Dark Mode in CSS](https://css-tricks.com/dark-modes-with-css/) and [Dark Mode Support in WebKit](https://webkit.org/blog/8840/dark-mode-support-in-webkit/).
 
-Since we use a CodeMirror editor, you can check out the [styling guide](https://codemirror.net/examples/styling/) to learn selectors used in CodeMirror.
+Because MarkEdit uses CodeMirror, you can refer to its [styling guide](https://codemirror.net/examples/styling/) to learn about the available selectors.
 
-Also, we enabled [classHighlighter](https://lezer.codemirror.net/docs/ref/#highlight.classHighlighter) to have stable classes for tokens, prefixed with `tok-`. Please check out the documentation to learn details.
+We also enable [classHighlighter](https://lezer.codemirror.net/docs/ref/#highlight.classHighlighter) to provide stable token classes prefixed with `tok-`. Refer to its documentation for details.
 
 ### Markdown Syntax Classes
 
@@ -385,7 +385,7 @@ Markdown elements in MarkEdit generally have a class name with a `cm-md-` prefix
 | Front Matter    | cm-md-frontMatterWrapper, cm-md-frontMatter               |
 | Horizontal Rule | cm-md-horizontalRule                                      |
 
-Note, you often need to use the [!important](https://developer.mozilla.org/en-US/docs/Web/CSS/important) syntax to make sure your style sheets have higher priority than built-in ones (not always the case).
+You may need to use the [!important](https://developer.mozilla.org/en-US/docs/Web/CSS/important) syntax to give your style sheets priority over the built-in styles, although it is not always necessary.
 
 For example, to customize the font used for code blocks:
 
@@ -397,27 +397,27 @@ For example, to customize the font used for code blocks:
 
 ## Leveraging Symbolic Links
 
-The customization files mentioned above can be symbolic linked. For example, you can create a symbolic link like this:
+The customization files mentioned above can be linked symbolically. For example, you can create a symbolic link like this:
 
 ```
 ln -s ~/Library/Mobile\ Documents/com~apple~CloudDocs/MarkEdit/editor.css ~/Library/Containers/app.cyan.markedit/Data/Documents/editor.css
 ```
 
-In that case, these files can be synced across devices via iCloud. After creating the symbolic link, you will need to [grant access](#grant-folder-access) to the folder: select the folder that contains the original file and restart the app to take effect. In our example, it should be the folder in the iCloud container.
+This allows the files to be synchronized across devices through iCloud. After creating the symbolic link, [grant access](#grant-folder-access) to the folder containing the original file, then restart the app. In this example, select the folder in the iCloud container.
 
 For more details, please check out [#537](https://github.com/MarkEdit-app/MarkEdit/issues/537).
 
 > [!NOTE]
 >
-> Note, you will have to use `ln -s`, creating an alias in Finder would not work the same way.
+> You must use `ln -s`; an alias created in Finder does not work the same way.
 
 ## Grant Folder Access
 
-MarkEdit is sandboxed and only has access to user selected folders (there's an [exception](https://github.com/MarkEdit-app/MarkEdit/blob/main/MarkEditMac/Info.entitlements#L13) applied but may not work reliably), this step is necessary when we cannot access files outside the app sandbox.
+MarkEdit is sandboxed and can access only user-selected folders. Although an [exception](https://github.com/MarkEdit-app/MarkEdit/blob/main/MarkEditMac/Info.entitlements#L13) is applied, it may not work reliably. This step is necessary when MarkEdit cannot access files outside its sandbox.
 
 <img alt="Grant Folder Access" width="510" src="https://github.com/user-attachments/assets/4ad9ffbb-d346-4d5d-b257-cd13657365fd">
 
-To revoke access of granted folders, open the Terminal app and run:
+To revoke access to granted folders, open Terminal and run:
 
 ```
 defaults delete app.cyan.markedit general.granted-folder-bookmark

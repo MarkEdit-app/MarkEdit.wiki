@@ -10,7 +10,7 @@
 
 This page showcases several extension examples built on top of the [MarkEdit-api](https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#markedit-api).
 
-`Extensions` are typically plugins that modify the editor's behavior, while `themes` are a special type of extension focused on customizing the appearance.
+`Extensions` are typically plugins that modify the editor's behavior, while `themes` are a special type of extension for customizing its appearance.
 
 > [!TIP]
 >
@@ -43,13 +43,13 @@ To customize colors, see [Customization](https://github.com/MarkEdit-app/MarkEdi
 
 > [!NOTE]
 >
-> Theming extensions are not intended to be added to the app settings. They are used to override the currently selected app theme.
-> 
+> Theming extensions are not intended to be added to the app settings. They override the currently selected app theme.
+>
 > When multiple themes of the same color scheme (e.g., two light themes) are installed, the one that gets applied is not guaranteed and may vary unpredictably.
 
 ### "Zero" Theme
 
-This is a special theme without any built-in styling, it is intended for customizing colors based on the app's main theme.
+This special theme has no built-in styling and is intended for customizing colors based on the app's main theme.
 
 Learn more at [MarkEdit-theme-zero](https://github.com/MarkEdit-app/MarkEdit-theme-zero).
 

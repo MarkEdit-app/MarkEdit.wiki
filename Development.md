@@ -16,13 +16,13 @@ yarn build
 
 > [!TIP]
 >
-> To test the editor in a dev environment, run `yarn dev` instead, web interfaces are exposed to `window.webModules`.
+> To test the editor in a development environment, run `yarn dev` instead. Web interfaces are exposed through `window.webModules`.
 
 ### Building MarkEditMac
 
-After successfully building `CoreEditor`, open `MarkEdit.xcodeproj`, and build the `MarkEditMac` target.
+After successfully building `CoreEditor`, open `MarkEdit.xcodeproj` and build the `MarkEditMac` target.
 
-It's recommended to override build settings by adding a `Local.xcconfig` file under the root folder, including code signing identity, development team, etc.
+We recommend overriding build settings by adding a `Local.xcconfig` file to the root folder. You can use it to specify the code-signing identity, development team, and other local settings.
 
 > [!NOTE]
 >
@@ -30,7 +30,7 @@ It's recommended to override build settings by adding a `Local.xcconfig` file un
 
 ## Testing MarkEdit Locally
 
-Unit tests are run automatically by [GitHub Actions](https://github.com/MarkEdit-app/MarkEdit/actions), you can also run them on your machine.
+Unit tests run automatically through [GitHub Actions](https://github.com/MarkEdit-app/MarkEdit/actions), but you can also run them on your machine.
 
 ### Testing CoreEditor
 
@@ -43,7 +43,7 @@ yarn test
 
 ### Testing MarkEditMac
 
-MarkEditMac consists of several targets, here's an example of testing `MarkEditCoreTests`:
+MarkEditMac consists of several targets. Here is an example of how to run `MarkEditCoreTests`:
 
 ```
 xcodebuild test -project MarkEdit.xcodeproj -scheme MarkEditCoreTests -destination 'platform=macOS'
@@ -84,7 +84,7 @@ xcrun stapler staple MarkEdit.app
 ditto -c -k --keepParent --sequesterRsrc MarkEdit.app UpdateArchive.zip
 ```
 
-As a prerequisite, we need to config the credentials with `xcrun notarytool store-credentials`.
+Beforehand, configure the credentials with `xcrun notarytool store-credentials`.
 
 For more information, see [Customizing the notarization workflow](https://developer.apple.com/documentation/security/notarizing_macos_software_before_distribution/customizing_the_notarization_workflow).
 

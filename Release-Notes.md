@@ -36,15 +36,15 @@ Despite introducing major features such as the extensions manager and in-app upd
 
 ### Ready for macOS Tahoe
 
-- Adopted the [Liquid Glass](https://www.apple.com/newsroom/2025/06/apple-introduces-a-delightful-and-elegant-new-software-design/) aesthetics, see [settings.json](https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#generaluseclassicinterface) if you'd like to go back.
+- Adopted the [Liquid Glass](https://www.apple.com/newsroom/2025/06/apple-introduces-a-delightful-and-elegant-new-software-design/) design. See [settings.json](https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#generaluseclassicinterface) if you'd like to switch back.
 - Added icon variants for dark mode and clear/tinted mode.
-- Dropped support for macOS Sonoma, see [macos-14](https://github.com/MarkEdit-app/MarkEdit/releases/tag/macos-14) for last compatible version.
+- Dropped support for macOS Sonoma. See [macos-14](https://github.com/MarkEdit-app/MarkEdit/releases/tag/macos-14) for the last compatible version.
 
 <img src="https://raw.githubusercontent.com/MarkEdit-app/MarkEdit/main/Screenshots/01.png" width=720 alt="Liquid Glass">
 
 ### Foundation Models
 
-On macOS Tahoe, Apple introduced an on-device AI capability called [Foundation Models](https://developer.apple.com/documentation/FoundationModels), MarkEdit now supports it via [MarkEdit-api](https://github.com/MarkEdit-app/MarkEdit-api).
+Apple introduced an on-device AI capability called [Foundation Models](https://developer.apple.com/documentation/FoundationModels) in macOS Tahoe. MarkEdit now supports it through [MarkEdit-api](https://github.com/MarkEdit-app/MarkEdit-api).
 
 Please refer to the sample extension [MarkEdit-ai-writer](https://github.com/MarkEdit-app/MarkEdit-ai-writer) to learn more.
 
@@ -75,17 +75,17 @@ defaults write app.cyan.markedit com.apple.SwiftUI.IgnoreSolariumLinkedOnCheck -
 ### New Features
 
 - **AppleScript Support**: Added [AppleScript](https://github.com/MarkEdit-app/MarkEdit/wiki/Text-Processing#leveraging-applescript) integration to automate tasks, thanks to [@SKaplanOfficial](https://github.com/SKaplanOfficial).
-- **Configurable Invisible Characters**: We can now customize the rendering of [invisible characters](https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#editorvisiblewhitespacecharacter) for better document styling.
-- **Search Enhancements**: Improved search bar, including displaying the current index and adding support for custom [search normalizers](https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#editorsearchnormalizers).
+- **Configurable Invisible Characters**: You can now customize the rendering of [invisible characters](https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#editorvisiblewhitespacecharacter) for better document styling.
+- **Search Enhancements**: Improved the search bar by displaying the current index and adding support for custom [search normalizers](https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#editorsearchnormalizers).
 - **Diacritic Insensitive Search**: Introduced a search option that [ignores diacritical marks](https://github.com/MarkEdit-app/MarkEdit/pull/886) for improved text matching.
 
 ### Improvements
 
 - **Auto Save Behavior**: Enhanced auto-save functionality by adding the [editor.autoSaveWhenIdle](https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#editorautosavewhenidle) option.
 - **Line Break Rendering**: Added support for rendering line breaks, with [configuration](https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#editorvisiblelinebreakcharacter) to customize the character.
-- **Statistics Behavior**: Added support for [comment parsing](https://github.com/MarkEdit-app/MarkEdit/issues/883) and showing [selection and full document](https://github.com/MarkEdit-app/MarkEdit/pull/896) at the same time.
+- **Statistics Behavior**: Added support for [comment parsing](https://github.com/MarkEdit-app/MarkEdit/issues/883) and showing [the selection and full document](https://github.com/MarkEdit-app/MarkEdit/pull/896) at the same time.
 - **Xcode Dark Theme**: Refined the Xcode dark theme for better readability and user experience.
-- **Selection and List Handling**: Optimized handling of list markers and selection preserving for list actions.
+- **Selection and List Handling**: Optimized list-marker handling and selection preservation for list actions.
 
 ### Bug Fixes
 

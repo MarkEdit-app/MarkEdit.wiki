@@ -1,6 +1,6 @@
 ## Making MarkEdit the Default
 
-As a sandboxed app, MarkEdit cannot set itself as the default app to open Markdown files, here's how to do it:
+As a sandboxed app, MarkEdit cannot set itself as the default app for opening Markdown files. Here's how to set it manually:
 
 - Select a Markdown file in Finder
 - Press ⌘ I
@@ -17,33 +17,33 @@ For HTML preview functionality, including side-by-side view, refer to the [MarkE
 
 ## Inline Predictive Text
 
-MarkEdit perfectly supports [inline predictions](https://support.apple.com/guide/mac-help/mchlp2299/mac) on macOS Sonoma.
+MarkEdit fully supports [inline predictions](https://support.apple.com/guide/mac-help/mchlp2299/mac) on macOS Sonoma.
 
 <img width="240" alt="Inline Predictive Text" src="https://github.com/MarkEdit-app/MarkEdit/assets/6745066/7a8e8cdf-ed3c-49b1-ba21-60296d640813">
 
-In addition to that, you can press the right option key to accept the suggestion without **adding any punctuations**.
+You can also press the right Option key to accept a suggestion without **adding any punctuation**.
 
 ## Writing Tools
 
-MarkEdit also perfectly supports [Writing Tools](https://www.apple.com/apple-intelligence/) on macOS Sequoia.
+MarkEdit also fully supports [Writing Tools](https://www.apple.com/apple-intelligence/) on macOS Sequoia.
 
 <img width="680" alt="Writing Tools" src="https://github.com/user-attachments/assets/2107517b-906e-4c4e-b3f0-039cc90da628">
 
-The system already provides several ways to display the Writing Tool, and you can also customize the toolbar like this:
+The system provides several ways to access Writing Tools, and you can also customize the toolbar like this:
 
 <img width="295" alt="Customized Toolbar" src="https://github.com/user-attachments/assets/86deaba5-0152-4df8-b3c7-1891e507f3af">
 
-It is available on all ARM Macs (Apple Silicon), please check out documentations written by Apple to learn more.
+Writing Tools are available on all ARM-based Macs (Apple silicon). See Apple's documentation to learn more.
 
 ## Command-line Tool to Open Files
 
-MarkEdit doesn't have a built-in command-line tool, but you can open a file in terminal with just:
+MarkEdit doesn't have a built-in command-line tool, but you can open a file from Terminal with:
 
 ```sh
 open -a MarkEdit /file/path.md
 ```
 
-Obviously, you can make a `shell alias` to use it as `markedit /file/path.md` like this:
+You can create a `shell alias` to use it as `markedit /file/path.md`:
 
 ```
 alias markedit="open -a MarkEdit"
@@ -57,45 +57,45 @@ Alternatively, you could also add this script to `/usr/local/bin/markedit`:
 open -a MarkEdit $1
 ```
 
-After running `chmod 755` for this file, you can also run `markedit /file/path.md` to open files, [learn more](https://github.com/MarkEdit-app/MarkEdit/issues/18).
+After running `chmod 755` on this file, you can use `markedit /file/path.md` to open files. [Learn more](https://github.com/MarkEdit-app/MarkEdit/issues/18).
 
 ## Navigating Table of Contents
 
-When you're working on some large documents, you can navigate between the section headers using handy keyboard shortcuts:
+When working with large documents, you can navigate between section headings using these keyboard shortcuts:
 
 - ⇧ ⌘ O to open the menu (and arrow keys to navigate)
 - ⌥ ⌘ ↑ to select the previous section
-- ⌥ ⌘ ↓ to select the previous section
+- ⌥ ⌘ ↓ to select the next section
 
 > [!NOTE]
 >
-> Note that, ⇧ ⌘ O requires the `Table of Contents` item available on the toolbar to work.
+> The ⇧ ⌘ O shortcut requires the `Table of Contents` item to be available on the toolbar.
 
 ## Multi-caret Editing
 
-You can easily create multiple selection, just hold ⌘ while selecting the text.
+You can easily create multiple selections by holding ⌘ while selecting text.
 
 <img width="624" alt="Multi-caret Editing" src="https://user-images.githubusercontent.com/6745066/216883792-24be7e98-1c84-4664-896e-bbceb57e3026.png">
 
-MarkEdit also allows you to select text in a rectangle, just hold the ⌥ key and start selecting.
+MarkEdit also lets you select a rectangular block of text by holding ⌥ while selecting.
 
 > [!TIP]
 >
-> By right-clicking, you can also choose `Select All Occurrences` to edit them altogether.
+> You can also right-click and choose `Select All Occurrences` to edit every occurrence at once.
 
 ## Code Folding
 
-By hovering on the line number gutter, you can fold section headers, code blocks and so on.
+Hover over the line-number gutter to fold section headings, code blocks, and other elements.
 
 <img width="624" alt="Code Folding" src="https://user-images.githubusercontent.com/6745066/216884345-ac05942a-7f30-4e83-9c79-fc5ca4f672a1.png">
 
 ## Word Completion
 
-MarkEdit supports word completion, you can complete the input by pressing `option-esc` or `fn-F5`:
+MarkEdit supports word completion. Press `option-esc` or `fn-F5` to complete your input:
 
 <img width="624" alt="Word Completion" src="https://user-images.githubusercontent.com/6745066/222957391-2f38da6d-7270-4404-a387-991327265679.png">
 
-In this mode, use `arrow` keys (or `ctrl-n`, `ctrl-p`) to navigate between items, `enter` or `tab` to accept a suggestion, `esc` to dismiss the panel.
+In this mode, use the `arrow` keys (or `ctrl-n` and `ctrl-p`) to navigate between items, `enter` or `tab` to accept a suggestion, and `esc` to dismiss the panel.
 
 If you rely on this feature heavily, it's recommended to enable `Suggest while typing`:
 
@@ -103,19 +103,19 @@ If you rely on this feature heavily, it's recommended to enable `Suggest while t
 
 > [!TIP]
 >
-> MarkEdit also auto completes internal anchors (type `#`), footnotes (type `^`), and files (type `.` or `/`) inside a link.
+> MarkEdit also autocompletes internal anchors (type `#`), footnotes (type `^`), and files (type `.` or `/`) inside links.
 
 ## Built-in Text Checker
 
-MarkEdit supports all native text checking features, you can toggle them by going the `Edit` menu and selecting `Spelling and Grammar`.
+MarkEdit supports all native text-checking features. You can toggle them from `Spelling and Grammar` in the `Edit` menu.
 
 <img width="307" alt="Built-in Text Checker" src="https://user-images.githubusercontent.com/6745066/216821340-d1eec8d8-288d-4d4a-9a9e-99218b18c577.png">
 
-Note that if you heavily rely on automatic spelling correction, it's recommended to keep `Render Invisibles` as `selection`, which can bring better performance for autocorrect.
+If you rely heavily on automatic spelling correction, we recommend setting `Render Invisibles` to `selection` for better autocorrect performance.
 
 > [!TIP]
 >
-> Alternatively, right-clicking on the editing area should also show the option.
+> Alternatively, right-click in the editing area to access these options.
 
 ## Statistics View
 
@@ -123,11 +123,11 @@ MarkEdit has a built-in statistics view:
 
 <img width="320" alt="Statistics" src="https://github.com/MarkEdit-app/MarkEdit/assets/6745066/2e13e923-7b08-42b4-9cf0-55e5bc8cc2bb">
 
-To keep the UI clean, this is not visible by default. To enable it, right-click on the toolbar and select customize:
+To keep the UI clean, this view is hidden by default. To enable it, right-click the toolbar and select Customize Toolbar:
 
 <img width="280" alt="image" src="https://github.com/MarkEdit-app/MarkEdit/assets/6745066/aaa7aa8c-2f86-4d4e-813f-d21596205187">
 
-Alternatively, you can also open it by pressing ⇧ ⌘ I (press again to dismiss).
+You can also open it by pressing ⇧ ⌘ I. Press the shortcut again to dismiss it.
 
 ### Custom Statistics Rules
 
@@ -159,7 +159,7 @@ Rules with zero matches are automatically hidden. Example:
 
 ## Using URL Schemes
 
-You can open MarkEdit from other apps using the url scheme `markedit://`.
+You can open MarkEdit from other apps using the URL scheme `markedit://`.
 
 To create new files, set parameters like this:
 
@@ -167,7 +167,7 @@ To create new files, set parameters like this:
 markedit://new-file?filename=[filename]&initial-content=[initial-content]
 ```
 
-Both `filename` and `initial-content` are optional, they must be properly url encoded.
+Both `filename` and `initial-content` are optional and must be properly URL-encoded.
 
 To bring up the open panel, use:
 
@@ -188,17 +188,17 @@ markedit://install-extension?id=[id]
 markedit://install-extension?url=[url]
 ```
 
-See [MarkEdit Extensions](https://markedit-app.github.io/extensions/) for example.
+See [MarkEdit Extensions](https://markedit-app.github.io/extensions/) for examples.
 
 ## System Extensions
 
 ### Quick Look Extension
 
-MarkEdit has a Quick Look extension to provide syntax highlighting for Markdown files, in the Finder app.
+MarkEdit has a Quick Look extension that provides syntax highlighting for Markdown files in Finder.
 
-To enable it, go to `System Settings` > `General` > `Login Items & Extensions`, and make sure MarkEdit's `Quick Look` extension is enabled.
+To enable it, go to `System Settings` > `General` > `Login Items & Extensions` and make sure MarkEdit's `Quick Look` extension is enabled.
 
-Note that the Quick Look extension is intentionally kept simple, it is much smaller than the main app and doesn't have all the features, it doesn't share configurations with the main app either.
+The Quick Look extension is intentionally kept simple. It is much smaller than the main app, does not include every feature, and does not share the main app's configuration.
 
 > [!NOTE]
 >
@@ -208,23 +208,23 @@ Note that the Quick Look extension is intentionally kept simple, it is much smal
 
 ### Finder Extension
 
-MarkEdit has a Finder extension for quickly creating new untitled text files, from either the right-click menu or the toolbar.
+MarkEdit has a Finder extension for quickly creating untitled text files from either the contextual menu or the toolbar.
 
-To enable it, go to `System Settings` > `General` > `Login Items & Extensions`, and make sure MarkEdit's `File Provider` extension is enabled.
+To enable it, go to `System Settings` > `General` > `Login Items & Extensions` and make sure MarkEdit's `File Provider` extension is enabled.
 
 > [!WARNING]
 >
-> This is deprecated and will be removed from the app, see [#1627](https://github.com/MarkEdit-app/MarkEdit/issues/1627) for details.
+> This feature is deprecated and will be removed from the app. See [#1627](https://github.com/MarkEdit-app/MarkEdit/issues/1627) for details.
 
 ## Pandoc
 
-MarkEdit doesn't support exporting Markdown files to other formats, such as PDF or Microsoft Word. Instead, you can copy `Pandoc` commands in MarkEdit, and paste them into `Terminal` in order to execute.
+MarkEdit doesn't support exporting Markdown files to formats such as PDF or Microsoft Word. Instead, you can copy `Pandoc` commands in MarkEdit and paste them into `Terminal` to run them.
 
 <img width="200" alt="Pandoc" src="https://user-images.githubusercontent.com/6745066/216821457-b2eca000-15e8-4c77-b399-9cab872d2985.png">
 
-The reason behind this is that we cannot do any better than Pandoc, if you write Markdown on macOS, you should really check it out: [Pandoc](https://pandoc.org/). For detailed usage of Pandoc, please refer to their official user manual.
+We cannot improve on what Pandoc already does. If you write Markdown on macOS, you should try [Pandoc](https://pandoc.org/). For detailed instructions, refer to its official user manual.
 
-The Pandoc [default file](https://pandoc.org/MANUAL.html#defaults-files) is located at `~/Library/Containers/app.cyan.markedit/Data/Documents/pandoc.yaml`, you can change options and variables there to better fit your needs.
+The Pandoc [defaults file](https://pandoc.org/MANUAL.html#defaults-files) is located at `~/Library/Containers/app.cyan.markedit/Data/Documents/pandoc.yaml`. You can change its options and variables to suit your needs.
 
 > [!TIP]
 >
@@ -234,7 +234,7 @@ The Pandoc [default file](https://pandoc.org/MANUAL.html#defaults-files) is loca
 
 ## Customizing The Editor
 
-MarkEdit offers a "shy" way to keep the UI clean while leave an opportunity to let some users customize the app, relies on these files:
+MarkEdit keeps the UI clean while still providing a subtle way to customize the app through these files:
 
 ```
 ~/Library/Containers/app.cyan.markedit/Data/Documents/editor.css
@@ -254,7 +254,7 @@ Learn more: [Create keyboard shortcuts for apps on Mac](https://support.apple.co
 
 ## Resetting Preferences
 
-If you regret making setting changes and would like to go back to the initial state, simply run this command and restart the app:
+To discard your settings changes and return to the initial state, run this command and restart the app:
 
 ```
 defaults delete app.cyan.markedit
@@ -262,7 +262,7 @@ defaults delete app.cyan.markedit
 
 > [!NOTE]
 >
-> This file will be recreated and other user data like documents won't be affected.
+> The preferences file will be re-created, and other user data, such as documents, will not be affected.
 
 ## Advanced Topics
 
