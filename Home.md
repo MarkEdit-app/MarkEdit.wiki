@@ -1,6 +1,6 @@
 > [!TIP]
 >
-> You can use [MarkEdit-skill](https://github.com/MarkEdit-app/MarkEdit-skill) to easily search and navigate the wiki for better understanding.
+> You can use [MarkEdit-skill](https://github.com/MarkEdit-app/MarkEdit-skill) to search and navigate the wiki more easily.
 
 # MarkEdit
 
@@ -10,23 +10,23 @@ MarkEdit is a free and **open-source** Markdown editor, for macOS. It's just lik
 
 ## Philosophy
 
-MarkEdit is an opinionated app, please check out the [Philosophy](https://github.com/MarkEdit-app/MarkEdit/wiki/Philosophy) section regarding the design and values behind the app.
+MarkEdit is an opinionated app. Please read the [Philosophy](https://github.com/MarkEdit-app/MarkEdit/wiki/Philosophy) section to learn about the design and values behind it.
 
 ## Why MarkEdit
 
-Surely, we have tons of Markdown apps, why bother making a new one? Please check out [Why MarkEdit](https://github.com/MarkEdit-app/MarkEdit/wiki/Why-MarkEdit).
+There are already plenty of Markdown apps, so why make another one? Read [Why MarkEdit](https://github.com/MarkEdit-app/MarkEdit/wiki/Why-MarkEdit) to find out.
 
 ## User Manual
 
-MarkEdit is dead simple, you should be able to use it without learning anything. However, we still made a [User Manual](https://github.com/MarkEdit-app/MarkEdit/wiki/Manual) in case there are some hidden and nice features that are hard to discover.
+MarkEdit is designed to be simple enough to use without instructions. However, we have put together a [User Manual](https://github.com/MarkEdit-app/MarkEdit/wiki/Manual) to help you discover useful features that may not be immediately obvious.
 
 ## Development
 
-Would you like to build and customize the app by yourself? Check out [Development](https://github.com/MarkEdit-app/MarkEdit/wiki/Development).
+Would you like to build and customize the app yourself? Check out [Development](https://github.com/MarkEdit-app/MarkEdit/wiki/Development).
 
 ## Reporting Issues
 
-Please leverage GitHub [issues](https://github.com/MarkEdit-app/MarkEdit/issues), thanks in advance.
+Please use GitHub [issues](https://github.com/MarkEdit-app/MarkEdit/issues) to report problems. Thanks in advance.
 
 Please note that we are cautious about adding new features.
 
@@ -36,26 +36,26 @@ MarkEdit doesn't collect anything. For details, refer to [Privacy Policy](https:
 
 ## Plans for Older OSes
 
-Sorry, no concrete plan yet. To be focused, we only support the latest two major macOS releases. Please check out [#175](https://github.com/MarkEdit-app/MarkEdit/issues/175) for details.
+We don't have any concrete plans at this time. To stay focused, we support only the latest two major macOS releases. See [#175](https://github.com/MarkEdit-app/MarkEdit/issues/175) for details.
 
-For last-compatible versions, see [here](https://github.com/MarkEdit-app/MarkEdit?tab=readme-ov-file#platform-compatibility) for details.
+For the last compatible version for each older macOS release, see [platform compatibility](https://github.com/MarkEdit-app/MarkEdit?tab=readme-ov-file#platform-compatibility).
 
 ## Plans for Other Platforms
 
-Sorry, no concrete plan yet. Even though most of the code works on both macOS and iOS flawlessly, we wanted to only focus on Mac and bring the best experience there.
+We don't have any concrete plans at this time. Although most of the code works flawlessly on both macOS and iOS, we want to focus on Mac and provide the best possible experience there.
 
 ## Plans for RTL
 
-We know CodeMirror (the underlying text edit component we use) supports RTL, but we can only focus on languages we read, and right now we don't have bandwidth to test other languages, sorry.
+We know that CodeMirror (the underlying text editor component we use) supports RTL. However, we can only focus on languages we can read, and we currently don't have the capacity to test other languages.
 
 ## Last But Not Least
 
-MarkEdit is licensed under the MIT license, with the aim of making life easier for everyone.  
+MarkEdit is licensed under the MIT License to make life easier for everyone.  
 
-In theory, the code is free to use and modify, provided you include proper credits. However, we would appreciate contributions back to the community. For example, releasing this app on the Mac App Store for $1.99 without adding any real value would be inappropriate (see [#790](https://github.com/MarkEdit-app/MarkEdit/issues/790)).  
+The code is free to use and modify as long as you provide proper credit. However, we would appreciate contributions back to the community. For example, releasing this app on the Mac App Store for $1.99 without adding any meaningful value would be inappropriate (see [#790](https://github.com/MarkEdit-app/MarkEdit/issues/790)).  
 
 We reserve the right to adopt a stricter license if misuse occurs in the future.
 
-Hope you find this project useful and find your inner peace.
+We hope you find this project useful and find your inner peace.
 
-Thanks.
+Thank you.
