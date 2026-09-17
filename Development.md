@@ -54,7 +54,7 @@ xcodebuild test -project MarkEdit.xcodeproj -scheme MarkEditCoreTests -destinati
 - NPM packages: `CoreEditor/package.json`
 - Other 3rd-party code: `CoreEditor/src/@vendor`
 - JavaScript libraries:
-  - `MarkEditMac/Modules/Sources/Previewer/Resources`
+  - `CoreEditor/src/modules/preview/renderers`
   - `MarkEditMac/Modules/Sources/DiffKit/Resources`
 - SwiftLint: `MarkEditTools/Plugins/SwiftLint`
 
