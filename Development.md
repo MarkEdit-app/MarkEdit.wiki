@@ -26,7 +26,13 @@ We recommend overriding build settings by adding a `Local.xcconfig` file to the 
 
 > [!NOTE]
 >
-> Note that you should always use the latest stable release of Xcode.
+> Use Xcode 27 or later. If multiple versions are installed, set `DEVELOPER_DIR` to the appropriate Xcode's `Contents/Developer` directory.
+
+### Swift Concurrency
+
+Native targets use Swift 5 with targeted concurrency checking; packages adopt Swift 6 incrementally. Prefer accurate `@MainActor` and checked `Sendable` annotations without changing runtime behavior or adding compatibility workarounds.
+
+See the [Swift Concurrency Agent Skill](https://github.com/AvdLee/Swift-Concurrency-Agent-Skill) for migration guidance.
 
 ## Testing MarkEdit Locally
 
@@ -43,11 +49,19 @@ yarn test
 
 ### Testing MarkEditMac
 
-MarkEditMac consists of several targets. Here is an example of how to run `MarkEditCoreTests`:
+Run native tests through the Xcode project using these schemes: `MarkEditMac`, `MarkEditCoreTests`, `MarkEditKitTests`, `ModulesTests`, and `UpdaterCoreTests`. For example, to run the app-hosted document tests:
 
+```sh
+xcodebuild test -project MarkEdit.xcodeproj -scheme MarkEditMac \
+  -only-testing:MarkEditMacTests -destination 'platform=macOS' \
+  CODE_SIGN_IDENTITY="" CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO
 ```
-xcodebuild test -project MarkEdit.xcodeproj -scheme MarkEditCoreTests -destination 'platform=macOS'
-```
+
+For package tests, replace the scheme name and omit `-only-testing:MarkEditMacTests`.
+
+Coverage is off by default. To enable it, append `-enableCodeCoverage YES ENABLE_CODE_COVERAGE=YES` and use a separate `-derivedDataPath`.
+
+Hosted tests use isolated preferences and temporary files, run headlessly, and skip app services, restoration, and recent-document updates.
 
 ## Updating Dependencies
 
