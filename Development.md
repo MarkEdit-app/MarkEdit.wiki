@@ -28,11 +28,22 @@ We recommend overriding build settings by adding a `Local.xcconfig` file to the 
 >
 > Use Xcode 27 or later. If multiple versions are installed, set `DEVELOPER_DIR` to the appropriate Xcode's `Contents/Developer` directory.
 
-### Swift Concurrency
+### Swift concurrency
 
-Native targets use Swift 5 with targeted concurrency checking; packages adopt Swift 6 incrementally. Prefer accurate `@MainActor` and checked `Sendable` annotations without changing runtime behavior or adding compatibility workarounds.
+Concurrency adoption is incremental. Native targets use Swift 5 language mode with targeted concurrency checking; existing Swift 6 packages retain their language mode. Building requires Xcode 27.
 
-See the [Swift Concurrency Agent Skill](https://github.com/AvdLee/Swift-Concurrency-Agent-Skill) for migration guidance.
+Use `@MainActor` for main-actor-owned UI and checked `Sendable` conformances for transferable values, without changing existing document I/O, callback timing, or background scheduling to satisfy stricter checking. AppKit document callbacks retain their existing threading model rather than claiming that the entire document is `Sendable`.
+
+New or extracted functionality can adopt Swift 6 within a package as its boundaries become ready. Enable complete checking for the native targets only after their remaining boundaries can be expressed accurately, without compatibility shims or suppressed diagnostics. [Swift Concurrency Agent Skill](https://github.com/AvdLee/Swift-Concurrency-Agent-Skill) provides guidance for individual migration steps.
+
+Run native tests through the Xcode project: `MarkEditMac` (the `MarkEditMacTests` target), `MarkEditCoreTests`, `MarkEditKitTests`, `ModulesTests`, and `UpdaterCoreTests`. For example:
+
+```sh
+DEVELOPER_DIR=/Applications/Xcode_27.0.app/Contents/Developer \
+  xcodebuild test -project MarkEdit.xcodeproj -scheme MarkEditMac \
+  -only-testing:MarkEditMacTests -destination 'platform=macOS' \
+  CODE_SIGN_IDENTITY="" CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO
+```
 
 ## Testing MarkEdit Locally
 
