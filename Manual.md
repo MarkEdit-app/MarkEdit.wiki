@@ -284,21 +284,7 @@ Files remain until overwritten or deleted. Discarding changes, quitting MarkEdit
 
 To recover text, copy `last-edited.md` elsewhere before editing further. It is not a full backup.
 
-### Opting out
-
-Add this to your existing [advanced settings](https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#advanced-settings) and restart MarkEdit:
-
-```json
-{
-  "general.disableDebugFiles": true
-}
-```
-
-On launch, MarkEdit deletes the `debug` folder and its contents, then stops writing these files. If the folder is a symbolic link, only the link is removed.
-
-This removes the extra recovery copy and diagnostics. Normal saving, autosave, and document versions are unchanged.
-
-The default is `false`. Set it back to `false` and restart to enable future writes again.
+To opt-out, set [general.disableDebugFiles](https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#generaldisabledebugfiles) to `true`.
 
 ## Advanced Topics
 
