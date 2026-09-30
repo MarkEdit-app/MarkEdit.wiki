@@ -3,7 +3,7 @@
 ### [Why MarkEdit](https://github.com/MarkEdit-app/MarkEdit/wiki/Why-MarkEdit)
 ### [User Manual](https://github.com/MarkEdit-app/MarkEdit/wiki/Manual)
 ### [Customization](https://github.com/MarkEdit-app/MarkEdit/wiki/Customization)
-### [List of Extensions](https://github.com/MarkEdit-app/MarkEdit/wiki/Extensions)
+### [List of Extensions](https://markedit-app.github.io/extensions/)
 ### [Text Processing](https://github.com/MarkEdit-app/MarkEdit/wiki/Text-Processing)
 ### [Development](https://github.com/MarkEdit-app/MarkEdit/wiki/Development)
 ### [Release Notes](https://github.com/MarkEdit-app/MarkEdit/wiki/Release-Notes)
