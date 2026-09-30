@@ -264,6 +264,42 @@ defaults delete app.cyan.markedit
 >
 > The preferences file will be re-created, and other user data, such as documents, will not be affected.
 
+## Debug Files
+
+MarkEdit stores recovery and diagnostic files in:
+
+```text
+~/Library/Containers/app.cyan.markedit/Data/Documents/debug/
+```
+
+These files stay local. MarkEdit does not upload them. They are enabled in release builds too.
+
+| File | Purpose |
+| --- | --- |
+| `last-edited.md` | A text-only recovery copy, updated during document synchronization, such as saving, autosaving, or closing an untitled document. Shared across all documents; may contain unsaved text. |
+| `user-settings.xml` | A settings snapshot written shortly after launch. May include personal preferences and paths. |
+| `last-crash.log` | Details of the last uncaught Objective-C exception. Not every crash produces this file. |
+
+Files remain until overwritten or deleted. Discarding changes, quitting MarkEdit, or deleting the original document does not clear them.
+
+To recover text, copy `last-edited.md` elsewhere before editing further. It is not a full backup.
+
+### Opting out
+
+Add this to your existing [advanced settings](https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#advanced-settings) and restart MarkEdit:
+
+```json
+{
+  "general.disableDebugFiles": true
+}
+```
+
+On launch, MarkEdit deletes the `debug` folder and its contents, then stops writing these files. If the folder is a symbolic link, only the link is removed.
+
+This removes the extra recovery copy and diagnostics. Normal saving, autosave, and document versions are unchanged.
+
+The default is `false`. Set it back to `false` and restart to enable future writes again.
+
 ## Advanced Topics
 
 If you would like to manipulate text like a Pro, please check out [MarkEdit-api](https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#markedit-api) and [Text Processing](https://github.com/MarkEdit-app/MarkEdit/wiki/Text-Processing).
