@@ -133,6 +133,7 @@ The `~/Library/Containers/app.cyan.markedit/Data/Documents/settings.json` file p
   "general.updateBehavior" : "quiet",
   "general.defaultOpenDirectory" : "~/Downloads",
   "general.defaultSaveDirectory" : "~/Desktop",
+  "general.disableDebugFiles" : false,
   "general.disableOpenPanelOptions" : true,
   "general.disableCorsRestrictions" : true,
   "general.disabledWebKitFeatures" : [],
@@ -305,6 +306,12 @@ The default directory for opening files. For example, always open files from `~/
 The default directory for saving files. For example, always save files to `~/Desktop`.
 
 > If not provided, the default behavior is to use the last accessed directory.
+
+### general.disableDebugFiles
+
+Disables all debug files, see: [Debug Files](https://github.com/MarkEdit-app/MarkEdit/wiki/Manual#debug-files).
+
+> If not provided, the default behavior is to allow writing debug files.
 
 ### general.disableOpenPanelOptions
 
