@@ -200,13 +200,7 @@ Existence checks, saves, and deletions need no MarkEdit confirmation; macOS may 
 
 ### Managing Saved Credentials
 
-1. Open **Keychain Access** through Spotlight.
-2. Select **Local Items** or **iCloud**, depending on your configuration—not **login**. These items remain local even under **iCloud**.
-3. Under **Passwords** or **All Items**, search for `app.cyan.markedit.extension-secrets.`.
-4. Open an item. Its service ends with the extension ID; **Account** contains its key. For custom `editor.js`, the service is `app.cyan.markedit.extension-secrets.local:editor.js`.
-5. Select **Show password** and authenticate if prompted to reveal the value—even tokens are labeled “password.” Choose **Delete** to remove it; the extension may request re-entry.
-
-If items are missing, quit and reopen Keychain Access. Uninstalling extensions leaves credentials behind; delete unwanted items here. Deleting a token removes only its local copy—to revoke it, use the issuing service.
+In **Keychain Access**, search for `app.cyan.markedit.extension-secrets.` to find credentials saved by MarkEdit extensions. The service name ends with the extension ID, and **Account** contains the credential's key. You can view or delete these items there.
 
 ## System Extensions
 
