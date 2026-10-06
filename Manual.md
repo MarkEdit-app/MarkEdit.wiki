@@ -192,15 +192,13 @@ See [MarkEdit Extensions](https://markedit-app.github.io/extensions/) for exampl
 
 ## Extension Credentials
 
-Extensions can use MarkEdit's secret storage API to keep passwords, tokens, and other credentials in macOS Keychain instead of plain-text settings. macOS encrypts items under each extension's ID; they stay on this Mac without iCloud synchronization.
+Extensions can use MarkEdit's secret storage API to keep passwords, tokens, and other credentials in macOS Keychain instead of plain-text settings. macOS encrypts items under each extension's ID.
 
-Every read requires approval. The dialog shows the extension, script location, and credential key—not its value. Locations look like `Documents ‣ scripts ‣ markedit-preview.js` for extensions or `Documents ‣ editor.js` for your custom script. **Allow Once** approves only that read; **Cancel** denies it.
-
-Existence checks, saves, and deletions need no MarkEdit confirmation; macOS may separately require authentication. Only approve trusted extensions: they can use or transmit retrieved credentials.
+Every read requires approval. The dialog shows the extension, script location, and credential key. **Allow Once** approves only that read; **Cancel** denies it. Only approve trusted extensions: they can use or transmit retrieved credentials.
 
 ### Managing Saved Credentials
 
-In **Keychain Access**, search for `app.cyan.markedit.extension-secrets.` to find credentials saved by MarkEdit extensions. The service name ends with the extension ID, and **Account** contains the credential's key. You can view or delete these items there.
+In **Keychain Access**, search for `app.cyan.markedit.extension-secrets` to find credentials saved by MarkEdit extensions. The service name ends with the extension ID, and **Account** contains the credential's key. You can view or delete these items there.
 
 ## System Extensions
 
