@@ -190,6 +190,30 @@ markedit://install-extension?url=[url]
 
 See [MarkEdit Extensions](https://markedit-app.github.io/extensions/) for examples.
 
+## Extension Credentials
+
+Extensions can use MarkEdit's secret storage API to save passwords, API tokens, and other credentials in macOS Keychain instead of plain-text settings. Items are stored under the extension's ID, encrypted by macOS, and kept locally on this Mac without iCloud synchronization.
+
+Each time an extension requests a saved value, MarkEdit asks for approval. The dialog identifies the extension, its script location (such as `Documents ‣ scripts ‣ markedit-preview.js`), and the credential's key—not its value. **Allow Once** approves that read only; **Cancel** denies it.
+
+Checking whether an item exists, saving it, or deleting it does not show this MarkEdit confirmation. macOS may separately request authentication. Only approve reads from extensions you trust: once an extension receives a credential, it can use or transmit it.
+
+### Managing Saved Credentials
+
+You can inspect or delete these items in **Keychain Access**, the macOS app:
+
+1. Open Keychain Access using Spotlight.
+2. Select **Local Items** or **iCloud**, depending on your Mac's configuration—not the **login** keychain.
+3. Select **Passwords** or **All Items**, then search for `app.cyan.markedit.extension-secrets.`.
+4. Open an item to inspect it. Its service name ends with the extension ID, and its **Account** field is the key chosen by the extension. Select **Show password** and authenticate if prompted to view the saved value.
+5. To remove a credential, select its item and choose **Delete**. The extension may ask you to enter the credential again.
+
+For example, credentials saved by your custom `editor.js` script use the service name `app.cyan.markedit.extension-secrets.local:editor.js`.
+
+Keychain Access calls the value a **password**, even when it contains an API token. Items may appear under **iCloud**, but MarkEdit disables synchronization for them. If a new item does not appear, quit and reopen Keychain Access.
+
+Uninstalling an extension does not automatically remove its saved credentials. You can delete them here when they are no longer needed. Deleting a saved API token removes the local copy; to revoke the token itself, use the service that issued it.
+
 ## System Extensions
 
 ### Quick Look Extension
