@@ -192,27 +192,21 @@ See [MarkEdit Extensions](https://markedit-app.github.io/extensions/) for exampl
 
 ## Extension Credentials
 
-Extensions can use MarkEdit's secret storage API to save passwords, API tokens, and other credentials in macOS Keychain instead of plain-text settings. Items are stored under the extension's ID, encrypted by macOS, and kept locally on this Mac without iCloud synchronization.
+Extensions can use MarkEdit's secret storage API to keep passwords, tokens, and other credentials in macOS Keychain instead of plain-text settings. macOS encrypts items under each extension's ID; they stay on this Mac without iCloud synchronization.
 
-Each time an extension requests a saved value, MarkEdit asks for approval. The dialog identifies the extension, its script location (such as `Documents ‣ scripts ‣ markedit-preview.js`), and the credential's key—not its value. **Allow Once** approves that read only; **Cancel** denies it.
+Every read requires approval. The dialog shows the extension, script location, and credential key—not its value. Locations look like `Documents ‣ scripts ‣ markedit-preview.js` for extensions or `Documents ‣ editor.js` for your custom script. **Allow Once** approves only that read; **Cancel** denies it.
 
-Checking whether an item exists, saving it, or deleting it does not show this MarkEdit confirmation. macOS may separately request authentication. Only approve reads from extensions you trust: once an extension receives a credential, it can use or transmit it.
+Existence checks, saves, and deletions need no MarkEdit confirmation; macOS may separately require authentication. Only approve trusted extensions: they can use or transmit retrieved credentials.
 
 ### Managing Saved Credentials
 
-You can inspect or delete these items in **Keychain Access**, the macOS app:
+1. Open **Keychain Access** through Spotlight.
+2. Select **Local Items** or **iCloud**, depending on your configuration—not **login**. These items remain local even under **iCloud**.
+3. Under **Passwords** or **All Items**, search for `app.cyan.markedit.extension-secrets.`.
+4. Open an item. Its service ends with the extension ID; **Account** contains its key. For custom `editor.js`, the service is `app.cyan.markedit.extension-secrets.local:editor.js`.
+5. Select **Show password** and authenticate if prompted to reveal the value—even tokens are labeled “password.” Choose **Delete** to remove it; the extension may request re-entry.
 
-1. Open Keychain Access using Spotlight.
-2. Select **Local Items** or **iCloud**, depending on your Mac's configuration—not the **login** keychain.
-3. Select **Passwords** or **All Items**, then search for `app.cyan.markedit.extension-secrets.`.
-4. Open an item to inspect it. Its service name ends with the extension ID, and its **Account** field is the key chosen by the extension. Select **Show password** and authenticate if prompted to view the saved value.
-5. To remove a credential, select its item and choose **Delete**. The extension may ask you to enter the credential again.
-
-For example, credentials saved by your custom `editor.js` script use the service name `app.cyan.markedit.extension-secrets.local:editor.js`.
-
-Keychain Access calls the value a **password**, even when it contains an API token. Items may appear under **iCloud**, but MarkEdit disables synchronization for them. If a new item does not appear, quit and reopen Keychain Access.
-
-Uninstalling an extension does not automatically remove its saved credentials. You can delete them here when they are no longer needed. Deleting a saved API token removes the local copy; to revoke the token itself, use the service that issued it.
+If items are missing, quit and reopen Keychain Access. Uninstalling extensions leaves credentials behind; delete unwanted items here. Deleting a token removes only its local copy—to revoke it, use the issuing service.
 
 ## System Extensions
 
