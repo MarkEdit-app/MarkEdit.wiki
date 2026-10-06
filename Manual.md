@@ -198,7 +198,7 @@ Every read requires approval. The dialog shows the extension, script location, a
 
 ### Managing Saved Credentials
 
-In **Keychain Access**, search for `app.cyan.markedit.extension-secrets` to find credentials saved by MarkEdit extensions. The service name ends with the extension ID, and **Account** contains the credential's key. You can view or delete these items there.
+In [**Keychain Access**](https://support.apple.com/guide/keychain-access/what-is-keychain-access-kyca1083/mac), search for `app.cyan.markedit.extension-secrets` to find credentials saved by MarkEdit extensions. The service name ends with the extension ID, and **Account** contains the credential's key. You can view or delete these items there.
 
 ## System Extensions
 
