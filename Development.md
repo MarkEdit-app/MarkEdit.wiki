@@ -16,7 +16,7 @@ yarn build
 
 > [!TIP]
 >
-> To test the editor in a development environment, run `yarn dev` instead. Web interfaces are exposed through `window.webModules`.
+> To test the editor in a development environment, run `yarn dev` instead.
 
 ### Building MarkEditMac
 
