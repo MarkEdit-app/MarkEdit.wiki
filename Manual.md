@@ -13,7 +13,7 @@ As a sandboxed app, MarkEdit cannot set itself as the default app for opening Ma
 
 Bookmarks let MarkEdit remember access to files and folders outside its sandbox. Manage them in `File` > `Bookmarks`:
 
-- `Add Bookmark…`: grant access to a file or folder.
+- `Add Bookmark…`: select one or more files or folders to grant access.
 - Choose a bookmark to `Reveal in Finder` or `Revoke Bookmark`.
 - `Revoke All`: remove all bookmarks.
 
