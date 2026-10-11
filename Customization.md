@@ -420,16 +420,4 @@ For more details, please check out [#537](https://github.com/MarkEdit-app/MarkEd
 
 ## Grant Folder Access
 
-MarkEdit is sandboxed and can access only user-selected folders. Although an [exception](https://github.com/MarkEdit-app/MarkEdit/blob/main/MarkEditMac/Info.entitlements#L13) is applied, it may not work reliably. This step is necessary when MarkEdit cannot access files outside its sandbox.
-
-<img alt="Grant Folder Access" width="510" src="https://github.com/user-attachments/assets/4ad9ffbb-d346-4d5d-b257-cd13657365fd">
-
-To revoke access to granted folders, open Terminal and run:
-
-```
-defaults delete app.cyan.markedit general.granted-folder-bookmark
-```
-
-> [!TIP]
->
-> The entry can also be found from the "File" menu.
+To grant or revoke access to files and folders, see [Managing File Bookmarks](https://github.com/MarkEdit-app/MarkEdit/wiki/Manual#managing-file-bookmarks).

@@ -9,6 +9,16 @@ As a sandboxed app, MarkEdit cannot set itself as the default app for opening Ma
 
 <img width="372" alt="Making MarkEdit the Default" src="https://user-images.githubusercontent.com/6745066/216829538-c08db76b-7251-4347-9d77-3002a14110b9.png">
 
+## Managing File Bookmarks
+
+Bookmarks let MarkEdit remember access to files and folders outside its sandbox. Manage them in `File` > `Bookmarks`:
+
+- `Add Bookmark…`: grant access to a file or folder.
+- Choose a bookmark to `Reveal in Finder` or `Revoke Bookmark`.
+- `Revoke All`: remove all bookmarks.
+
+Revoking bookmarks does not delete files.
+
 ## Preview Mode
 
 For HTML preview functionality, including side-by-side view, refer to the [MarkEdit-preview](https://github.com/MarkEdit-app/MarkEdit-preview) extension.
