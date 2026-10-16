@@ -9,6 +9,14 @@ As a sandboxed app, MarkEdit cannot set itself as the default app for opening Ma
 
 <img width="372" alt="Making MarkEdit the Default" src="https://user-images.githubusercontent.com/6745066/216829538-c08db76b-7251-4347-9d77-3002a14110b9.png">
 
+## Quick Search
+
+Press ⇧ ⌘ O or choose `File` > `Quick Search…` to search recent and bookmarked files, headings and text in the current document, and menu commands.
+
+Type to search, use ↑ / ↓ to select a result, and press Return to open it or run the command. Press Esc to dismiss. Use the filter menu to narrow your search.
+
+To include more files and folders, [add file bookmarks](#managing-file-bookmarks).
+
 ## Managing File Bookmarks
 
 Bookmarks let MarkEdit remember access to files and folders outside its sandbox. Manage them in `File` > `Bookmarks`:
@@ -73,13 +81,13 @@ After running `chmod 755` on this file, you can use `markedit /file/path.md` to 
 
 When working with large documents, you can navigate between section headings using these keyboard shortcuts:
 
-- ⇧ ⌘ O to open the menu (and arrow keys to navigate)
+- ⌥ ⌘ O to open the menu (and arrow keys to navigate)
 - ⌥ ⌘ ↑ to select the previous section
 - ⌥ ⌘ ↓ to select the next section
 
 > [!NOTE]
 >
-> The ⇧ ⌘ O shortcut requires the `Table of Contents` item to be available on the toolbar.
+> The ⌥ ⌘ O shortcut requires the `Table of Contents` item to be available on the toolbar.
 
 ## Multi-caret Editing
 
