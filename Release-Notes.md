@@ -1,3 +1,41 @@
+## [v1.37.0](https://github.com/MarkEdit-app/MarkEdit/releases/tag/v1.37.0) Release Notes
+
+### Quick Search
+
+Find files, navigate your document, and run menu commands from a single search panel.
+
+<img width="800" alt="Quick Search" src="https://github.com/user-attachments/assets/ab7624d3-2b62-4bbb-ac20-261abb00f39b" />
+
+Quick Search covers recent files, bookmarked folders, headings, document text, and menu commands, with filters by category. Manage bookmarks from the File menu, or choose Quick Search as the default new-window behavior in Settings.
+
+> [!TIP]
+>
+> See [Quick Search](https://github.com/MarkEdit-app/MarkEdit/wiki/Manual#quick-search) to learn more.
+
+### Extension APIs
+
+[MarkEdit-api](https://github.com/MarkEdit-app/MarkEdit-api) now supports opening documents, retrieving recent document paths, showing file-open panels, and printing.
+
+The new `secretStorage` API stores credentials in the system Keychain, scoped to each extension, with permission required when reading them. Scripts now receive their own API bindings to identify the calling extension.
+
+### Touch Devices
+
+Improved touch interaction with completion suggestions and gesture support for opening documents and dragging scrollbars in Quick Look.
+
+On macOS 27, you can also pull to refresh the extensions list.
+
+### macOS Compatibility
+
+MarkEdit now requires macOS Tahoe 26 or later. See [macos-15](https://github.com/MarkEdit-app/MarkEdit/releases/tag/macos-15) for the last version supporting macOS Sequoia 15.
+
+Continued macOS Golden Gate improvements address menu titles, context-menu separators, preview scrolling, and statistics layout. Enabled theme extensions now appear in Settings.
+
+### Quality Improvements
+
+Improved preview styling, nested-editor commands, and file-move error handling. Fixed keyboard shortcut conflicts, Select All focus issues, unintended completion dismissal, and a crash when printing from Finder.
+
+<br>
+
 ## [v1.34.0](https://github.com/MarkEdit-app/MarkEdit/releases/tag/v1.34.0) Release Notes
 
 ### Extensions Manager
