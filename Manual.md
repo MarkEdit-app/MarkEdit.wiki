@@ -13,6 +13,8 @@ As a sandboxed app, MarkEdit cannot set itself as the default app for opening Ma
 
 Press ⇧ ⌘ O or choose `File` > `Quick Search…` to search recent and bookmarked files, headings and text in the current document, and menu commands.
 
+<img width="800" alt="Quick Search" src="https://github.com/user-attachments/assets/b01bfae6-9749-4277-a0b5-98d42541f20c" />
+
 Type to search, use ↑ / ↓ to select a result, and press Return to open it or run the command. Press Esc to dismiss. Use the filter menu to narrow your search.
 
 To include more files and folders, [add file bookmarks](#managing-file-bookmarks).
