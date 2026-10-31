@@ -4,7 +4,7 @@
 
 Find files, navigate your document, and run menu commands from a single search panel.
 
-<img width="800" alt="Quick Search" src="https://github.com/user-attachments/assets/e3cc19f4-a403-4da9-92a6-cf91d5d29fab" />
+<img width="800" alt="Quick Search" src="https://github.com/user-attachments/assets/41bd5d9b-8862-4dcc-8813-f27d1ceee01c" />
 
 Quick Search covers recent files, bookmarked folders, headings, document text, and menu commands, with filters by category. Manage bookmarks from the File menu, or choose Quick Search as the default new-window behavior in Settings.
 
