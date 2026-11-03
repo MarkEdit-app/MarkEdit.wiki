@@ -119,6 +119,7 @@ The `~/Library/Containers/app.cyan.markedit/Data/Documents/settings.json` file p
   "editor.restoreLastSelection" : true,
   "editor.indentBehavior" : "never",
   "editor.writingToolsBehavior" : "limited",
+  "editor.writingToolsAffordance" : "systemDefault",
   "editor.undoGroupingInterval" : 300,
   "editor.headerFontSizeDiffs" : [5, 3, 1],
   "editor.visibleWhitespaceCharacter" : "·‌",
@@ -203,6 +204,14 @@ On macOS Sequoia and later, controls the behavior of [Writing Tools](https://www
 Possible values are (letter case matters): `complete` for an inline experience, `limited` for a panel experience, and `none` to disable Writing Tools.
 
 > If not provided, the system setting is used.
+
+### editor.writingToolsAffordance
+
+Controls the visibility of the floating Writing Tools button without disabling Writing Tools itself.
+
+Possible values are (letter case matters): `systemDefault` to follow the system behavior, `alwaysHidden` to always hide the button, and `completeModeOnly` to allow it only when Writing Tools is in `complete` mode.
+
+> If not provided, the system behavior is used.
 
 ### editor.undoGroupingInterval
 
