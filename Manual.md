@@ -232,7 +232,7 @@ The Quick Look extension is intentionally kept simple. It is much smaller than t
 
 > [!NOTE]
 >
-> It may not work in some cases, check [#448](https://github.com/MarkEdit-app/MarkEdit/issues/448) for details.
+> Use [Quick Look Doctor](https://markedapp.com/ql/doctor/) to ensure MarkEdit is set as the handler for Markdown files. This covers conflicts with both third-party apps and Apple's native Markdown preview introduced in macOS 27.3. See [#448](https://github.com/MarkEdit-app/MarkEdit/issues/448) and [#1863](https://github.com/MarkEdit-app/MarkEdit/issues/1863) for more details.
 >
 > With the latest [MarkEdit-preview](https://github.com/MarkEdit-app/MarkEdit-preview) extension, Quick Look can also render Markdown as HTML.
 
