@@ -124,6 +124,8 @@ If you rely on this feature heavily, it's recommended to enable `Suggest while t
 > [!TIP]
 >
 > MarkEdit also autocompletes internal anchors (type `#`), footnotes (type `^`), and files (type `.` or `/`) inside links.
+>
+> “Speak selection” also uses `option-esc`, see https://support.apple.com/guide/mac-help/mh27448/mac for details.
 
 ## Built-in Text Checker
 
