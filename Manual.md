@@ -19,6 +19,10 @@ Type to search, use ↑ / ↓ to select a result, and press Return to open it or
 
 To include more files and folders, [add file bookmarks](#managing-file-bookmarks).
 
+> [!TIP]
+>
+> In app settings, you can always set "New Window Behavior" to Quick Search.
+
 ## Managing File Bookmarks
 
 Bookmarks let MarkEdit remember access to files and folders outside its sandbox. Manage them in `File` > `Bookmarks`:
