@@ -34,6 +34,8 @@ They affect only the main app. The appearance and behavior of the [Quick Look ex
 
 To change the editor's appearance, open `editor.css` and add your custom style sheets.
 
+For color themes and semantic styling without relying on `!important`, see [Theming](https://github.com/MarkEdit-app/MarkEdit/wiki/Theming) (MarkEdit v1.38.0+).
+
 For example, this style sheet gives the editor a more readable width when editing files in full screen.
 
 ```css
@@ -95,7 +97,9 @@ For a complete example, refer to [Example (Markdown Table Editor)](https://githu
 
 To keep the app simple, we do not plan to add more built-in themes.
 
-If you want to build your own themes, the best way to do it is to rely on the [markedit-theming](https://github.com/MarkEdit-app/MarkEdit-theming) package.
+For new themes, prefer [native CSS theming](https://github.com/MarkEdit-app/MarkEdit/wiki/Theming), available in MarkEdit v1.38.0 or later.
+
+Existing CodeMirror/JavaScript themes remain supported through [markedit-theming](https://github.com/MarkEdit-app/MarkEdit-theming), which is also useful for customization beyond the semantic CSS controls.
 
 Refer to [MarkEdit Themes](https://markedit-app.github.io/extensions/#themes) for examples.
 

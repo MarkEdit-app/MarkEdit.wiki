@@ -18,7 +18,7 @@ For extension development, see the [MarkEdit API](https://github.com/MarkEdit-ap
 
 [Browse themes](https://markedit-app.github.io/extensions/#themes).
 
-For theme customization and usage, see [MarkEdit-theming](https://github.com/MarkEdit-app/MarkEdit-theming) and its [customization guide](https://github.com/MarkEdit-app/MarkEdit-theming/wiki#customization).
+For new CSS themes and semantic color customization, see [Theming](https://github.com/MarkEdit-app/MarkEdit/wiki/Theming) (MarkEdit v1.38.0+). Existing JavaScript themes remain supported by [MarkEdit-theming](https://github.com/MarkEdit-app/MarkEdit-theming) and its [customization guide](https://github.com/MarkEdit-app/MarkEdit-theming/wiki#customization).
 
 ### "Zero" Theme
 
