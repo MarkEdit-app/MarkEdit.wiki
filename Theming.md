@@ -293,9 +293,11 @@ Use **hex, `rgb()`, or `rgba()` for the editor background** to keep the native w
 
 **Restart MarkEdit after editing a stylesheet.** Animated or script-driven color changes may not update every popup or native surface immediately.
 
-### Variable Scope and WebKit
+<a name="variable-scope-and-webkit"></a>
 
-Declare semantic variables on `.cm-editor`, rather than on individual highlighted tokens. This works across supported macOS versions:
+### Variable Scope
+
+Declare semantic variables on `.cm-editor`, rather than on individual highlighted tokens:
 
 ```css
 .cm-editor {
