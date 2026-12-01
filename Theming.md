@@ -8,7 +8,11 @@ Customize a few colors or create a theme using CSS variables for Markdown, synta
 
 ## Getting Started
 
-Open MarkEdit's `Documents` folder from the app menu, as described in [Customization](https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#entries). Add this to `editor.css`:
+**Install a theme:** browse the [theme registry](https://markedit-app.github.io/extensions/#themes) and use its installation link to install through MarkEdit.
+
+**Manual installation:** download a theme's `.css` file and place it in MarkEdit's `Documents/styles` folder, then restart the app. Follow the theme author's recommended base theme and appearance.
+
+**Customize or create a theme:** open MarkEdit's `Documents` folder from the app menu, as described in [Customization](https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#entries). Add your personal overrides to `editor.css`:
 
 ```css
 @media (prefers-color-scheme: light) {
@@ -30,7 +34,7 @@ The file is located at:
 ~/Library/Containers/app.cyan.markedit/Data/Documents/editor.css
 ```
 
-You can also put a `.css` file in the adjacent `styles` folder. Keep related rules in one file rather than relying on the loading order of separate stylesheets.
+Keep installed theme files unchanged and put personal overrides in `editor.css`, so updating a theme does not overwrite your customizations.
 
 To undo a customization, remove its declaration or stylesheet and restart the app.
 
@@ -38,10 +42,19 @@ To undo a customization, remove its declaration or stylesheet and restart the ap
 
 - **Choose a built-in base theme.** Set only the values you want to change; unspecified values keep the base styling.
 - **Declare variables on `.cm-editor`.** This works for colors and typography without adding `!important`.
+- **Personal CSS loads last.** In v1.38.0+, `editor.css` loads after CSS files in `styles`, so its declarations win when selectors have equal specificity. Higher-specificity rules and `!important` still take precedence; JavaScript themes can also add their own rules.
 - **Specific controls win over automatic defaults.** For example, `--markedit-completion-background` overrides the popup background derived from the editor.
 - **Avoid competing themes.** Other stylesheets and JavaScript themes can override your rules.
 
 Changing the editor's foreground and background does not recolor every syntax token, selection, or search highlight. Use the reference tables below to customize those separately.
+
+For example, to change an installed CSS theme's comment color without editing the theme, add this to `editor.css`:
+
+```css
+.cm-editor {
+  --markedit-syntax-comment-color: #778899;
+}
+```
 
 ## Light and Dark Appearance
 
@@ -322,4 +335,4 @@ The repository includes [GitHub Light](https://github.com/MarkEdit-app/MarkEdit/
 
 Use them as examples, remembering that unspecified values still come from your chosen base. Wrap single-palette styles in a light/dark appearance query.
 
-To share your theme, provide the `.css` file, its intended base theme and appearance, and instructions to place it in the `styles` folder.
+To share your theme, [submit it to the registry](https://github.com/MarkEdit-app/MarkEdit-extensions#contributing), or provide the `.css` file with manual installation instructions. Include its intended base theme and appearance.

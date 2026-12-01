@@ -65,7 +65,9 @@ If you have lots of customizations and would like to manage them separately, the
 ~/Library/Containers/app.cyan.markedit/Data/Documents/scripts
 ```
 
-Place your `.css` and `.js` files in these folders. The order in which the code is injected is not guaranteed.
+For manual installation, place `.css` and `.js` files in these folders. You can also install themes from the [theme registry](https://markedit-app.github.io/extensions/#themes).
+
+In MarkEdit v1.38.0+, `editor.css` loads after CSS files in `styles`. Keep personal overrides there: they win at equal selector specificity, without changing installed theme files. Higher-specificity rules and `!important` can still win. This precedence applies to CSS files, not styles added by JavaScript.
 
 ## MarkEdit-api
 
