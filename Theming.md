@@ -14,7 +14,7 @@ Customize a few colors or create a theme using CSS variables for Markdown, synta
 
 **Customize or create a theme:** open MarkEdit's `Documents` folder from the app menu, as described in [Customization](https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#entries). Add your personal overrides to `editor.css`:
 
-```css
+~~~css
 @media (prefers-color-scheme: light) {
   .cm-editor {
     --markedit-editor-background-color: #fff4dc;
@@ -24,7 +24,7 @@ Customize a few colors or create a theme using CSS variables for Markdown, synta
     --markedit-selection-background-color: #ffd166;
   }
 }
-```
+~~~
 
 Restart MarkEdit. This changes a few colors in light appearance; everything else keeps its existing styling.
 
@@ -50,17 +50,17 @@ Changing the editor's foreground and background does not recolor every syntax to
 
 For example, to change an installed CSS theme's comment color without editing the theme, add this to `editor.css`:
 
-```css
+~~~css
 .cm-editor {
   --markedit-syntax-comment-color: #778899;
 }
-```
+~~~
 
 ## Light and Dark Appearance
 
 Use `prefers-color-scheme` to define separate palettes:
 
-```css
+~~~css
 @media (prefers-color-scheme: light) {
   .cm-editor {
     --markedit-editor-background-color: #faf8f3;
@@ -86,7 +86,7 @@ Use `prefers-color-scheme` to define separate palettes:
     --markedit-selection-background-color: #49415c;
   }
 }
-```
+~~~
 
 The query follows the **editor window's appearance**, including the theme selected in MarkEdit's settings. Setting a dark background alone does not switch the window to dark appearance.
 
@@ -103,13 +103,13 @@ The query follows the **editor window's appearance**, including the theme select
 | `--markedit-fold-placeholder-font-size` | Size of the folded-content placeholder |
 | `--markedit-markdown-heading1-font-size` through `--markedit-markdown-heading6-font-size` | Size for each heading level |
 
-```css
+~~~css
 .cm-editor {
   --markedit-editor-font-family: Georgia, "Times New Roman", serif;
   --markedit-editor-line-height: 1.6;
   --markedit-monospace-font-family: Menlo, monospace;
 }
-```
+~~~
 
 CSS typography overrides the corresponding app preferences; remove it to restore them. Heading and quote weight/style controls preserve Markdown bold and italic within those contexts.
 
@@ -117,14 +117,14 @@ CSS typography overrides the corresponding app preferences; remove it to restore
 
 Variable names follow `--markedit-<role>-<property>`. For example:
 
-```css
+~~~css
 .cm-editor {
   --markedit-markdown-bold-color: #a54a16;
   --markedit-markdown-quote-font-style: normal;
   --markedit-markdown-inline-code-color: #9b315e;
   --markedit-markdown-inline-code-background-color: rgba(155, 49, 94, 0.1);
 }
-```
+~~~
 
 Every role below supports these property suffixes:
 
@@ -172,21 +172,21 @@ Additional Markdown controls:
 
 Without a uniform override, a blue heading can contain a red link:
 
-```css
+~~~css
 .cm-editor {
   --markedit-markdown-heading-color: #2468a0;
   --markedit-markdown-link-color: #b03a48;
 }
-```
+~~~
 
 To make the whole heading blue, including its links and markers, add:
 
-```css
+~~~css
 .cm-editor {
   --markedit-markdown-heading-uniform-color: #2468a0;
   --markedit-markdown-heading-uniform-text-shadow: none;
 }
-```
+~~~
 
 There are four optional controls:
 
@@ -203,13 +203,13 @@ Uniform values override individual Markdown colors/shadows within that context. 
 
 Use translucent colors for source-block backgrounds:
 
-```css
+~~~css
 .cm-editor {
   --markedit-markdown-code-block-background-color: rgba(90, 120, 170, 0.1);
   --markedit-markdown-frontmatter-background-color: rgba(130, 100, 150, 0.1);
   --markedit-markdown-table-background-color: rgba(90, 130, 110, 0.1);
 }
-```
+~~~
 
 > [!WARNING]
 >
@@ -312,12 +312,12 @@ Use **hex, `rgb()`, or `rgba()` for the editor background** to keep the native w
 
 Declare semantic variables on `.cm-editor`, rather than on individual highlighted tokens:
 
-```css
+~~~css
 .cm-editor {
   --markedit-syntax-comment-color: #667466;
   --markedit-syntax-comment-font-style: normal;
 }
-```
+~~~
 
 You do not need to find the comment elements or target CodeMirror's generated class names.
 
