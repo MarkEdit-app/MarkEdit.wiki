@@ -8,7 +8,6 @@ CSS themes offer:
 
 - **Part of MarkEdit.** Choose installed CSS themes alongside built-in themes in Settings, with separate light and dark choices.
 - **Live switching.** Install and switch themes without restarting MarkEdit or reopening documents.
-- **Offline use.** Installed themes keep their files and palette metadata locally; using them does not depend on the registry or its cache.
 - **Simpler authoring.** One stylesheet, semantic variables, and no JavaScript or theming framework. Most color customizations need neither generated CodeMirror selectors nor `!important`.
 
 [Quick start](#getting-started) · [Typography](#typography) · [Markdown](#markdown-styling) · [Syntax colors](#syntax-highlighting) · [Editor controls](#editor-ui-reference)
