@@ -4,13 +4,24 @@
 
 Customize a few colors or create a theme using CSS variables for Markdown, syntax highlighting, and editor controls. For new themes, plain CSS is recommended over JavaScript.
 
+CSS themes offer:
+
+- **Part of MarkEdit.** Choose installed CSS themes alongside built-in themes in Settings, with separate light and dark choices.
+- **Live switching.** Install and switch themes without restarting MarkEdit or reopening documents.
+- **Offline use.** Installed themes keep their files and palette metadata locally; using them does not depend on the registry or its cache.
+- **Simpler authoring.** One stylesheet, semantic variables, and no JavaScript or theming framework. Most color customizations need neither generated CodeMirror selectors nor `!important`.
+
 [Quick start](#getting-started) · [Typography](#typography) · [Markdown](#markdown-styling) · [Syntax colors](#syntax-highlighting) · [Editor controls](#editor-ui-reference)
 
 ## Getting Started
 
-**Install a theme:** browse the [theme registry](https://markedit-app.github.io/extensions/#themes) and use its installation link to install through MarkEdit.
+**Install a CSS theme:** browse the [theme registry](https://markedit-app.github.io/extensions/#themes) and use its installation link. Choose your light and dark themes alongside built-ins in **Settings**. Switching takes effect immediately.
 
-**Manual installation:** download a theme's `.css` file and place it in MarkEdit's `Documents/styles` folder, then restart the app. Follow the theme author's recommended base theme and appearance.
+**Manual customization:** place a `.css` file in MarkEdit's `Documents/styles` folder, then restart the app. Files without a matching CSS theme in the registry remain ordinary stylesheets, with an enable checkbox in Extensions; they do not appear in the theme pickers.
+
+If an ordinary stylesheet is already loaded when it becomes a registry theme, relaunch once to remove its old styling. Fresh CSS theme installations and subsequent theme switching do not require a restart.
+
+**Updating a JavaScript theme to CSS:** MarkEdit v1.38.0+ automatically chooses the CSS release when the registry offers both formats. After updating, relaunch to retire the old script and automatically select the replacement for its supported appearances. Themes disabled in Extensions do not change your selections. If several enabled themes migrate together, the last eligible theme in installed order wins each appearance. Legacy appearance restrictions, flavors, and other theme-specific settings remain stored but are not transferred. CSS download or verification failures leave the JavaScript installation intact.
 
 **Customize or create a theme:** open MarkEdit's `Documents` folder from the app menu, as described in [Customization](https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#entries). Add your personal overrides to `editor.css`:
 
@@ -36,11 +47,11 @@ The file is located at:
 
 Keep installed theme files unchanged and put personal overrides in `editor.css`, so updating a theme does not overwrite your customizations.
 
-To undo a customization, remove its declaration or stylesheet and restart the app.
+To undo a personal customization, remove its declaration or stylesheet and restart the app. To stop using a registry CSS theme, simply select another theme in Settings.
 
 ## How Overrides Work
 
-- **Choose a built-in base theme.** Set only the values you want to change; unspecified values keep the base styling.
+- **Unspecified values keep the base styling.** Registry CSS themes use GitHub Light or GitHub Dark internally. Personal CSS customizes whichever theme you select.
 - **Declare variables on `.cm-editor`.** This works for colors and typography without adding `!important`.
 - **Personal CSS loads last.** In v1.38.0+, `editor.css` loads after CSS files in `styles`, so its declarations win when selectors have equal specificity. Higher-specificity rules and `!important` still take precedence; JavaScript themes can also add their own rules.
 - **Specific controls win over automatic defaults.** For example, `--markedit-completion-background` overrides the popup background derived from the editor.
@@ -57,6 +68,10 @@ For example, to change an installed CSS theme's comment color without editing th
 ~~~
 
 ## Light and Dark Appearance
+
+Choose one **Light Theme** and one **Dark Theme** in Settings. For example, use Ayu's light palette and another theme's dark palette. Installing a dual-palette CSS theme selects both; installing a dark-only theme changes only Dark Theme. Updates preserve your choices.
+
+Only the selected registry CSS theme applies. These themes have no enable checkbox in Extensions: choose another theme to stop using one, or uninstall it. Either setting can select a light or dark palette, just like the built-in choices; the editor window adopts that palette's appearance.
 
 Use `prefers-color-scheme` to define separate palettes:
 
@@ -89,6 +104,8 @@ Use `prefers-color-scheme` to define separate palettes:
 ~~~
 
 The query follows the **editor window's appearance**, including the theme selected in MarkEdit's settings. Setting a dark background alone does not switch the window to dark appearance.
+
+For a registry theme, declare its supported palettes using `colorScheme: light`, `dark`, or `both`. A single-palette stylesheet does not need a media query.
 
 ## Typography
 
@@ -290,7 +307,9 @@ Use a dedicated variable to override any of these defaults. Selection, search, c
 
 Existing JavaScript themes remain supported through [MarkEdit-theming](https://github.com/MarkEdit-app/MarkEdit-theming). Update them before combining them with CSS customizations; some of their rules may still take precedence.
 
-For the most predictable results when creating a CSS theme, use a built-in base rather than another theme extension.
+JavaScript themes continue to use their own settings, including `enabledMode` where offered by the theme; they are not switched by the CSS theme selection mechanism.
+
+Disable JavaScript theme extensions when testing a CSS theme to avoid competing styles.
 
 ### Preview and Interactive Tables
 
@@ -304,7 +323,7 @@ Separate preview panes, exported HTML, Quick Look, and other extension interface
 
 Use **hex, `rgb()`, or `rgba()` for the editor background** to keep the native window background consistent. Other formats may render correctly inside the editor without updating native surfaces.
 
-**Restart MarkEdit after editing a stylesheet.** Animated or script-driven color changes may not update every popup or native surface immediately.
+**Fresh CSS theme installations and switching take effect immediately.** Updating a JavaScript theme to CSS requires one relaunch to remove the old script's styling. Hand-edited stylesheets, including `editor.css`, are not watched for changes; restart MarkEdit after editing them. Animated or script-driven color changes may not update every popup or native surface immediately.
 
 <a name="variable-scope-and-webkit"></a>
 
@@ -323,16 +342,16 @@ You do not need to find the comment elements or target CodeMirror's generated cl
 
 ### Checking a Theme
 
-1. Use **v1.38.0+**, one stylesheet, and a built-in base theme.
-2. Check both appearances: headings with links/bold text, quotes, code, tables, and frontmatter.
+1. Use **v1.38.0+**. When developing an unregistered stylesheet, select GitHub Light or GitHub Dark to match the bases used by registry CSS themes.
+2. Check every supported palette: headings with links/bold text, quotes, code, tables, and frontmatter.
 3. Check selection/search contrast, completion popups, folds, and whitespace markers.
-4. Remove your overrides and confirm the original appearance returns.
-5. If a color does not change, temporarily disable theme extensions and inspect the element in Web Inspector for competing rules.
+4. For a registered CSS theme, switch to a built-in and confirm the theme's styles are removed. For manual customization, remove the stylesheet and restart.
+5. If a color does not change, temporarily disable JavaScript themes and other local stylesheets, check `editor.css`, and inspect the element in Web Inspector for competing rules.
 
 ## Reference Stylesheets
 
 The repository includes [GitHub Light](https://github.com/MarkEdit-app/MarkEdit/blob/main/CoreEditor/test/fixtures/github-light.css), [Nord](https://github.com/MarkEdit-app/MarkEdit/blob/main/CoreEditor/test/fixtures/nord.css), and [Noctis Lilac](https://github.com/MarkEdit-app/MarkEdit/blob/main/CoreEditor/test/fixtures/noctis-lilac.css) CSS references.
 
-Use them as examples, remembering that unspecified values still come from your chosen base. Wrap single-palette styles in a light/dark appearance query.
+Use them as examples, remembering that unspecified values in registry CSS themes come from GitHub Light or GitHub Dark. Dual-palette themes use light/dark media queries; single-palette themes do not need an outer appearance query.
 
-To share your theme, [submit it to the registry](https://github.com/MarkEdit-app/MarkEdit-extensions#contributing), or provide the `.css` file with manual installation instructions. Include its intended base theme and appearance.
+To share a theme that appears in Settings, [submit it to the registry](https://github.com/MarkEdit-app/extensions#contributing) with its supported palettes and color previews. You can also distribute a `.css` file for manual customization, but without registry metadata it will not appear in the theme pickers.

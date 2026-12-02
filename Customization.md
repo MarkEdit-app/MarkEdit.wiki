@@ -26,13 +26,17 @@ They affect only the main app. The appearance and behavior of the [Quick Look ex
 
 > [!TIP]
 >
-> After editing these files, restart the app for the changes to take effect. To debug editor customizations, right-click the editor and select `Inspect Element` to open the web inspector, or press `Option-Command-I`.
+> After editing these files, restart the app for the changes to take effect. Fresh registry CSS theme installations and switching in Settings do **not** require a restart (v1.38.0+). Updating a JavaScript theme to CSS requires one relaunch to remove the old script's styling.
+>
+> To debug editor customizations, right-click the editor and select `Inspect Element` to open the web inspector, or press `Option-Command-I`.
 >
 > For `pandoc.yaml` and `statistics-rules.json`, learn more [here](https://github.com/MarkEdit-app/MarkEdit/wiki/Manual).
 
 ## Editor Appearance and Behavior
 
-To change the editor's appearance, open `editor.css` and add your custom style sheets.
+In v1.38.0+, installed CSS themes appear alongside built-in themes in **Settings**. Choose your light and dark themes there; switching is immediate.
+
+For personal styling, open `editor.css` and add your custom style sheets.
 
 For color themes and semantic styling without relying on `!important`, see [Theming](https://github.com/MarkEdit-app/MarkEdit/wiki/Theming) (MarkEdit v1.38.0+).
 
@@ -65,7 +69,11 @@ If you have lots of customizations and would like to manage them separately, the
 ~/Library/Containers/app.cyan.markedit/Data/Documents/scripts
 ```
 
-For manual installation, place `.css` and `.js` files in these folders. You can also install themes from the [theme registry](https://markedit-app.github.io/extensions/#themes).
+For manual installation, place `.css` and `.js` files in these folders, then restart MarkEdit. CSS files without matching registry metadata remain ordinary customization, not selectable themes.
+
+To add a theme to Settings instead, install a CSS theme from the [theme registry](https://markedit-app.github.io/extensions/#themes). A fresh installation selects it automatically for its supported appearances, without restarting; future updates preserve your selections.
+
+When updating an existing JavaScript theme to CSS, relaunch to automatically select its replacement for the supported appearances. Themes disabled in Extensions do not change your selections. If several enabled themes migrate together, the last eligible theme in installed order wins each appearance. Legacy theme settings remain stored but are not applied to CSS.
 
 In MarkEdit v1.38.0+, `editor.css` loads after CSS files in `styles`. Keep personal overrides there: they win at equal selector specificity, without changing installed theme files. Higher-specificity rules and `!important` can still win. This precedence applies to CSS files, not styles added by JavaScript.
 
@@ -99,7 +107,7 @@ For a complete example, refer to [Example (Markdown Table Editor)](https://githu
 
 To keep the app simple, we do not plan to add more built-in themes.
 
-For new themes, prefer [native CSS theming](https://github.com/MarkEdit-app/MarkEdit/wiki/Theming), available in MarkEdit v1.38.0 or later.
+For new themes, prefer [native CSS theming](https://github.com/MarkEdit-app/MarkEdit/wiki/Theming), available in MarkEdit v1.38.0 or later. Registry CSS themes behave like built-ins in Settings, switch without restarting, and need only a stylesheet rather than JavaScript or a theming framework.
 
 Existing CodeMirror/JavaScript themes remain supported through [markedit-theming](https://github.com/MarkEdit-app/MarkEdit-theming), which is also useful for customization beyond the semantic CSS controls.
 
@@ -407,7 +415,7 @@ Markdown elements in MarkEdit generally have a class name with a `cm-md-` prefix
 | Front Matter    | cm-md-frontMatterWrapper, cm-md-frontMatter               |
 | Horizontal Rule | cm-md-horizontalRule                                      |
 
-You may need to use the [!important](https://developer.mozilla.org/en-US/docs/Web/CSS/important) syntax to give your style sheets priority over the built-in styles, although it is not always necessary.
+For colors and typography, prefer the [semantic CSS variables](https://github.com/MarkEdit-app/MarkEdit/wiki/Theming) instead of styling these classes directly. Direct selector overrides can still require higher specificity or [!important](https://developer.mozilla.org/en-US/docs/Web/CSS/important), depending on the competing rules.
 
 For example, to customize the font used for code blocks:
 
