@@ -104,7 +104,7 @@ Use `prefers-color-scheme` to define separate palettes:
 
 The query follows the **editor window's appearance**, including the theme selected in MarkEdit's settings. Setting a dark background alone does not switch the window to dark appearance.
 
-For a registry theme, declare its supported palettes using `colorScheme: light`, `dark`, or `both`. A single-palette stylesheet does not need a media query.
+For a registry theme, declare its supported palettes using `colorScheme: light`, `dark`, or `both`. Scope each palette with `prefers-color-scheme`, including single-palette themes.
 
 ## Typography
 
@@ -349,8 +349,8 @@ You do not need to find the comment elements or target CodeMirror's generated cl
 
 ## Reference Stylesheets
 
-The repository includes [GitHub Light](https://github.com/MarkEdit-app/MarkEdit/blob/main/CoreEditor/test/fixtures/github-light.css), [Nord](https://github.com/MarkEdit-app/MarkEdit/blob/main/CoreEditor/test/fixtures/nord.css), and [Noctis Lilac](https://github.com/MarkEdit-app/MarkEdit/blob/main/CoreEditor/test/fixtures/noctis-lilac.css) CSS references.
+Use these standalone CSS themes as complete examples: [Gruvbox](https://github.com/MarkEdit-app/MarkEdit-theme-gruvbox/blob/main/dist/markedit-theme-gruvbox.css) (light and dark), [Nord](https://github.com/MarkEdit-app/MarkEdit-theme-nord/blob/main/dist/markedit-theme-nord.css) (dark), and [Noctis Lilac](https://github.com/MarkEdit-app/MarkEdit-theme-noctis-lilac/blob/main/dist/markedit-theme-noctis-lilac.css) (light).
 
-Use them as examples, remembering that unspecified values in registry CSS themes come from GitHub Light or GitHub Dark. Dual-palette themes use light/dark media queries; single-palette themes do not need an outer appearance query.
+Unspecified values in registry CSS themes come from GitHub Light or GitHub Dark. Each example scopes its palettes with `prefers-color-scheme`.
 
 To share a theme that appears in Settings, [submit it to the registry](https://github.com/MarkEdit-app/extensions#contributing) with its supported palettes and color previews. You can also distribute a `.css` file for manual customization, but without registry metadata it will not appear in the theme pickers.

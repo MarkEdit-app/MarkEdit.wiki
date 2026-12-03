@@ -26,7 +26,7 @@ For CSS theme authoring and personal color customization, see [Theming](https://
 
 ### "Zero" Theme
 
-See [MarkEdit-theme-zero](https://github.com/MarkEdit-app/MarkEdit-theme-zero) for the unstyled theme and customization instructions.
+[Zero](https://github.com/MarkEdit-app/MarkEdit-theme-zero) is deprecated. For **MarkEdit v1.38.0+**, use [CSS theming](https://github.com/MarkEdit-app/MarkEdit/wiki/Theming) to customize colors instead.
 
 ### Ported Themes
 
