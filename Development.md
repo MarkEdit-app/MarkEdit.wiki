@@ -79,7 +79,6 @@ Hosted tests use isolated preferences and temporary files, run headlessly, and s
 - NPM packages: `CoreEditor/package.json`
 - Other 3rd-party code: `CoreEditor/src/@vendor`
 - JavaScript libraries:
-  - `CoreEditor/src/modules/preview/renderers`
   - `MarkEditMac/Modules/Sources/DiffKit/Resources`
 - SwiftLint: `MarkEditTools/Plugins/SwiftLint`
 
