@@ -321,7 +321,7 @@ Separate preview panes, exported HTML, Quick Look, and other extension interface
 
 ### Color Formats and Refresh
 
-Use **hex, `rgb()`, or `rgba()` for the editor background** to keep the native window background consistent. Other formats may render correctly inside the editor without updating native surfaces.
+Editor backgrounds support hex, `rgb()`/`rgba()`, and modern WebKit-supported colors such as `color()`, `oklch()`, and `color-mix()`. Native window backgrounds use 8-bit sRGB with the original alpha; out-of-gamut channels are clipped. The editor itself continues to render the original CSS color.
 
 **Fresh CSS theme installations and switching take effect immediately.** Updating a JavaScript theme to CSS requires one relaunch to remove the old script's styling. Hand-edited stylesheets, including `editor.css`, are not watched for changes; restart MarkEdit after editing them. Animated or script-driven color changes may not update every popup or native surface immediately.
 
