@@ -218,19 +218,31 @@ Uniform values override individual Markdown colors/shadows within that context. 
 
 ### Block Tints and Selection
 
-The source code-block, frontmatter, and table background variables paint behind the selection highlight, so both opaque and translucent colors are supported:
+The source code-block, frontmatter, and table background variables paint in a separate layer behind the selection highlight. Each block type can have its own color, including fully opaque colors:
 
 ~~~css
 .cm-editor {
-  --markedit-markdown-code-block-background-color: rgba(90, 120, 170, 0.1);
-  --markedit-markdown-frontmatter-background-color: rgba(130, 100, 150, 0.1);
-  --markedit-markdown-table-background-color: rgba(90, 130, 110, 0.1);
+  --markedit-markdown-code-block-background-color: #e0ecff;
+  --markedit-markdown-frontmatter-background-color: #ffe0ec;
+  --markedit-markdown-table-background-color: #e0ffe8;
 }
 ~~~
 
+**Scope requirement:** declare these variables on `.cm-editor` or a shared ancestor above it. The background layer is outside `.cm-content`, so values declared only on `.cm-content` or individual block wrappers do not reach it. This applies to both opaque and translucent values. Each value is shared by all source blocks of its type.
+
+**More specific styling:** use ordinary CSS backgrounds to target particular wrappers. For example, if an extension adds a `warning` class to a code-block wrapper:
+
+~~~css
+.cm-md-codeBlockWrapper.warning {
+  background-color: rgba(255, 140, 0, 0.12);
+}
+~~~
+
+These backgrounds paint directly on the content, above selection. Use translucent colors, starting around 10-15% opacity, and check selection contrast. If a layer background is also set, the wrapper's tint overlays it rather than replacing it.
+
 > [!WARNING]
 >
-> Opaque backgrounds applied directly to content through other CSS rules can still hide the **selection highlight**. This includes inserted/deleted token backgrounds. The source-block variables above avoid that limitation; rendered widgets keep their own styling.
+> The selection-safe layer covers only the three source-block variables above. Opaque inline-code backgrounds, inserted/deleted token backgrounds, and backgrounds applied directly through CSS can still hide the **selection highlight**. Rendered widgets keep their own styling.
 
 ## Syntax Highlighting
 
