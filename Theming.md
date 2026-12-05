@@ -7,7 +7,7 @@ Customize a few colors or create a theme using CSS variables for Markdown, synta
 CSS themes offer:
 
 - **Part of MarkEdit.** Choose installed CSS themes alongside built-in themes in Settings, with separate light and dark choices.
-- **Live switching.** Install and switch themes without restarting MarkEdit or reopening documents.
+- **Live switching.** Fresh CSS theme installs, CSS-to-CSS updates, and switching take effect immediately.
 - **Simpler authoring.** One stylesheet, semantic variables, and no JavaScript or theming framework. Most color customizations need neither generated CodeMirror selectors nor `!important`.
 
 [Quick start](#getting-started) · [Typography](#typography) · [Markdown](#markdown-styling) · [Syntax colors](#syntax-highlighting) · [Editor controls](#editor-ui-reference)
@@ -68,7 +68,7 @@ For example, to change an installed CSS theme's comment color without editing th
 
 ## Light and Dark Appearance
 
-Choose one **Light Theme** and one **Dark Theme** in Settings. For example, use Ayu's light palette and another theme's dark palette. Installing a dual-palette CSS theme selects both; installing a dark-only theme changes only Dark Theme. Updates preserve your choices.
+Choose one **Light Theme** and one **Dark Theme** in Settings. For example, use Ayu's light palette and another theme's dark palette. Installing a dual-palette CSS theme selects both; installing a dark-only theme changes only Dark Theme. CSS-to-CSS updates preserve your choices.
 
 Only the selected registry CSS theme applies. These themes have no enable checkbox in Extensions: choose another theme to stop using one, or uninstall it. Either setting can select a light or dark palette, just like the built-in choices; the editor window adopts that palette's appearance.
 
