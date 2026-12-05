@@ -181,6 +181,7 @@ Additional Markdown controls:
 | `--markedit-markdown-frontmatter-background-color` | Source frontmatter tint |
 | `--markedit-markdown-table-background-color` | Source Markdown-table tint, not rendered table widgets |
 | `--markedit-markdown-task-marker-color` | Task-list marker color |
+| `--markedit-markdown-task-marker-text-shadow` | Task-list marker shadow, or `none` to remove it |
 
 ### Uniform Headings and Quotes
 
