@@ -218,7 +218,7 @@ Uniform values override individual Markdown colors/shadows within that context. 
 
 ### Block Tints and Selection
 
-Use translucent colors for source-block backgrounds:
+The source code-block, frontmatter, and table background variables paint behind the selection highlight, so both opaque and translucent colors are supported:
 
 ~~~css
 .cm-editor {
@@ -230,7 +230,7 @@ Use translucent colors for source-block backgrounds:
 
 > [!WARNING]
 >
-> Opaque block backgrounds can hide the **selection highlight**. Start with 10-15% opacity and check contrast. This also applies to inserted/deleted token backgrounds.
+> Opaque backgrounds applied directly to content through other CSS rules can still hide the **selection highlight**. This includes inserted/deleted token backgrounds. The source-block variables above avoid that limitation; rendered widgets keep their own styling.
 
 ## Syntax Highlighting
 
