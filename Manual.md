@@ -11,7 +11,9 @@ As a sandboxed app, MarkEdit cannot set itself as the default app for opening Ma
 
 ## Language Packs
 
-Starting with MarkEdit v1.39.0, you can change the app's language without changing your macOS language preferences.
+Community language packs let you use MarkEdit in languages that aren't built into the app. Anyone can [add a language or improve a translation](https://github.com/MarkEdit-app/localizations#working-with-a-translation) without waiting for the next MarkEdit release.
+
+To install a pack in MarkEdit v1.39.0 or later:
 
 1. Choose `MarkEdit` > `Get Language Packs…` or visit the [language pack directory](https://markedit-app.github.io/localizations/).
 2. Download a pack and double-click the `.markeditlang` file.
