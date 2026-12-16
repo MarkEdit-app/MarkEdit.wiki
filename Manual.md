@@ -11,7 +11,7 @@ As a sandboxed app, MarkEdit cannot set itself as the default app for opening Ma
 
 ## Language Packs
 
-Community language packs let you use MarkEdit in languages that aren't built into the app. Anyone can [add a language or improve a translation](https://github.com/MarkEdit-app/localizations#working-with-a-translation) without waiting for the next MarkEdit release.
+Community language packs let you use MarkEdit in languages that aren't built into the app. Anyone can [add a language or improve a translation](https://github.com/MarkEdit-app/localizations#working-with-a-translation) without changing MarkEdit itself.
 
 To install a pack in MarkEdit v1.39.0 or later:
 
@@ -21,7 +21,7 @@ To install a pack in MarkEdit v1.39.0 or later:
 
 An installed pack takes priority over your macOS language preferences. To switch languages or update a translation, download and install a pack from the directory. It replaces the previous one.
 
-Once a pack is installed, `Get Language Packs…` changes to `Restore Default Language…`. To remove the pack, choose this command and confirm `Restore and Relaunch`. Look for the globe below Settings in the `MarkEdit` menu. The command uses your preferred built-in language, even when the rest of the app is in another language.
+To remove a pack, choose `MarkEdit` > `Restore Default Language…` (the globe below Settings), then click `Restore and Relaunch`.
 
 `MarkEdit` > `Developer` > `Launch Safe Mode` temporarily ignores the pack without removing it. To replace or remove it manually, quit MarkEdit, replace or delete `~/Library/Containers/app.cyan.markedit/Data/Documents/user.markeditlang`, then reopen MarkEdit.
 
