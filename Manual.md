@@ -9,6 +9,24 @@ As a sandboxed app, MarkEdit cannot set itself as the default app for opening Ma
 
 <img width="372" alt="Making MarkEdit the Default" src="https://user-images.githubusercontent.com/6745066/216829538-c08db76b-7251-4347-9d77-3002a14110b9.png">
 
+## Language Packs
+
+Starting with MarkEdit v1.39.0, you can change the app's language without changing your macOS language preferences.
+
+1. Choose `MarkEdit` > `Get Language Packs…` or visit the [language pack directory](https://markedit-app.github.io/localizations/).
+2. Download a pack and double-click the `.markeditlang` file.
+3. Choose `Install and Relaunch` to apply it, or `Cancel` to keep your current language.
+
+An installed pack takes priority over your macOS language preferences. To switch languages or update a translation, download and install a pack from the directory. It replaces the previous one.
+
+Once a pack is installed, `Get Language Packs…` changes to `Restore Default Language…`. To remove the pack, choose this command and confirm `Restore and Relaunch`. Look for the globe below Settings in the `MarkEdit` menu. The command uses your preferred built-in language, even when the rest of the app is in another language.
+
+`MarkEdit` > `Developer` > `Launch Safe Mode` temporarily ignores the pack without removing it. To replace or remove it manually, quit MarkEdit, replace or delete `~/Library/Containers/app.cyan.markedit/Data/Documents/user.markeditlang`, then reopen MarkEdit.
+
+> [!NOTE]
+>
+> If you use [custom toolbar items](https://github.com/MarkEdit-app/MarkEdit/wiki/Customization#editorcustomtoolbaritems), `actionName` and `menuName` must match the displayed menu titles. You may need to update them after changing languages.
+
 ## Quick Search
 
 Press ⇧ ⌘ O or choose `File` > `Quick Search…` to search recent and bookmarked files, headings and text in the current document, and menu commands.
